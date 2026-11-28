@@ -223,8 +223,26 @@ def canon_book(book, ch, v):
     return book
 
 
+# (edition to place, edition to place it by, book, chapter, why): see the loop in build().
+RENUMBERED_CHAPTERS = [
+    ("LXX-SWETE", "LXX-BRENTON", "1ES", "5", "Swete joins 1 Esdras 5:42-43"),
+    ("LXX-SWETE", "LXX-BRENTON", "1KI", "6", "Swete numbers 3 Kingdoms 6:1a-d as 6:2-5"),
+    ("LXX-SWETE", "LXX-BRENTON", "1KI", "10", "Swete numbers 3 Kingdoms 10:22a-c in sequence"),
+    ("LXX-SWETE", "LXX-BRENTON", "1KI", "12", "Swete letters 3 Kingdoms 12:24a-z differently"),
+    ("LXX-SWETE", "LXX-BRENTON", "2CH", "27", "Swete numbers 2 Chronicles 27:5-7 as 6-8"),
+    ("LXX-SWETE", "LXX-BRENTON", "EXO", "28", "Swete numbers Exodus 28 without the verses the Greek lacks"),
+    ("LXX-SWETE", "LXX-BRENTON", "EXO", "35", "Swete numbers Exodus 35 differently"),
+    ("LXX-SWETE", "LXX-BRENTON", "JOS", "9", "Swete numbers Joshua 9:2a-f in sequence"),
+    ("LXX-SWETE", "LXX-BRENTON", "PRO", "19", "Swete numbers Proverbs 19 without the verses the Greek lacks"),
+    ("LXX-SWETE", "LXX-BRENTON", "PRO", "20", "Swete numbers Proverbs 20 differently"),
+    ("LXX-SWETE", "LXX-BRENTON", "PRO", "24", "Swete numbers Proverbs 24 differently"),
+    ("LXX-BRENTON", "LXX-SWETE", "LEV", "8", "Brenton numbers Leviticus 8 differently"),
+    ("LXX-BRENTON", "LXX-SWETE", "JOS", "19", "Brenton swaps Joshua 19:47-48"),
+]
+
+
 def align_by_text(words, report, target, ref, book, ref_book=None, select=lambda std: True, why="",
-                  target_keys=lambda k: True, ref_keys=lambda k: True, fill=False, place=False):
+                  target_keys=lambda k: True, ref_keys=lambda k: True, fill=False, place=False, strict=False):
     """Map each `target` verse of `book` to the Standard refs of the `ref` edition verse whose
     text matches it best (similarity >= 0.5). Used only where the two Greek editions divide
     verses differently and TVTMS's positional rules can't see it.
@@ -234,8 +252,15 @@ def align_by_text(words, report, target, ref, book, ref_book=None, select=lambda
     one) goes, as a partial verse, to the ref verse that contains most of its words (>= 60%).
     With place=True, matching runs the other way only: each target verse takes the Standard refs
     of its best ref verse (for placing a few verses TVTMS left unplaced, where a ref-to-target
-    pass over repetitive text, like Exodus 35-40, could pull in unrelated verses)."""
+    pass over repetitive text, like Exodus 35-40, could pull in unrelated verses).
+    With strict=True (place only), a target verse moves only on a clear match (>= 0.7, and 0.1
+    better than the next ref verse); when several choose the same ref verse, the best match takes
+    it whole and the rest as partial verses; the others keep their mapping (fill is not used)."""
     sim = lambda a, b: difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+
+    def contained(a, b):                          # share of a's words found, in order, in b
+        sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+        return sum(x.size for x in sm.get_matching_blocks()) / max(len(a), 1)
     tgt = {k: ws for k, ws in words.items() if k[0] == target and k[1] == book and target_keys(k[2:])}
     rf = {k: ws for k, ws in words.items() if k[0] == ref and k[1] == (ref_book or book) and ref_keys(k[2:])}
     rmap = S.MAPS[(ref, ref_book or book)]
@@ -249,10 +274,48 @@ def align_by_text(words, report, target, ref, book, ref_book=None, select=lambda
         best = max(tgt, key=lambda b: sim(rf[k], tgt[b]))
         if sim(rf[k], tgt[best]) >= 0.5:
             new[best].extend(ref_stds[k])
+    chosen = defaultdict(list)                    # strict: ref verse -> [(similarity, target verse)]
     for tk in (tgt if place and ref_stds else []):
-        best = max(ref_stds, key=lambda k: sim(tgt[tk], rf[k]))
-        if sim(tgt[tk], rf[best]) >= 0.5:
+        ranked = sorted(ref_stds, key=lambda k: sim(tgt[tk], rf[k]), reverse=True)
+        best, top = ranked[0], sim(tgt[tk], rf[ranked[0]])
+        if strict:
+            if top >= 0.7 and (len(ranked) == 1 or top - sim(tgt[tk], rf[ranked[1]]) >= 0.1):
+                chosen[best].append((top, tk))
+        elif top >= 0.5:
             new[tk].extend(ref_stds[best])
+    for k, tks in chosen.items():
+        tks.sort(reverse=True)
+        new[tks[0][1]].extend(ref_stds[k])
+        for _, tk in tks[1:]:
+            new[tk].extend((r, "partial", note) for r, _, note in ref_stds[k])
+    if strict and new:
+        # verses without a clear match: place them between their matched neighbours, by text
+        # among the ref verses whose rows lie between the neighbours' rows (>= 0.4), or, when
+        # the gap has exactly as many rows as there are such verses, in order
+        row = lambda stds: min((int(r.ch), r.v) for r, *_ in stds)
+        order = sorted(tgt, key=lambda k: (int(k[2]), k[3], k[4]))
+        anchors = [i for i, k in enumerate(order) if k in new]
+        for a, b in zip([-1] + anchors, anchors + [len(order)]):
+            run = [order[i] for i in range(a + 1, b) if order[i][4] == ""]
+            if not run:
+                continue
+            lo = row(new[order[a]]) if a >= 0 else (0, 0)
+            hi = row(new[order[b]]) if b < len(order) else (10 ** 6, 0)
+            inside = sorted((k for k in ref_stds if lo < row(ref_stds[k]) < hi), key=lambda k: row(ref_stds[k]))
+            for tk in run:
+                cand = max(inside, key=lambda k: sim(tgt[tk], rf[k]), default=None)
+                if cand is not None and sim(tgt[tk], rf[cand]) >= 0.4:
+                    new[tk].extend(ref_stds[cand])
+                    inside.remove(cand)
+            left = [tk for tk in run if tk not in new]
+            if left and len(inside) == len(left):
+                for tk, k in zip(left, inside):
+                    new[tk].extend(ref_stds[k])
+            for tk in (tk for tk in run if tk not in new):
+                # half of a verse the ref edition prints as one: a partial verse of that one
+                best = max(ref_stds, key=lambda k: contained(tgt[tk], rf[k]))
+                if contained(tgt[tk], rf[best]) >= 0.6:
+                    new[tk].extend((r, "partial", note) for r, _, note in ref_stds[best])
     m = S.MAPS[(target, book)]
 
     def rel(tk, r, rl, n):
@@ -265,10 +328,7 @@ def align_by_text(words, report, target, ref, book, ref_book=None, select=lambda
         uniq = list({(r.book, r.ch, r.v): (r, rl, note) for r, rl, note in stds}.values())
         m[tk[2:]] = [(r, rel(tk, r, rl, len(uniq)), f"aligned to {ref} text ({why})", note) for r, rl, note in uniq]
     filled = 0
-    if fill:
-        def contained(a, b):                      # share of a's words found, in order, in b
-            sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
-            return sum(x.size for x in sm.get_matching_blocks()) / max(len(a), 1)
+    if fill and not strict:
         for tk, ws in tgt.items():
             if tk in new or not ws or not ref_stds:
                 continue
@@ -624,6 +684,9 @@ def build(report):
     align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "EXO", place=True,
                   target_keys=lambda k: k[0] == "36" and 10 <= k[1] <= 22,
                   ref_keys=lambda k: k[0] == "36", why="Swete's TVTMS rows misplace Exodus 36:10-22")
+    align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "EXO", place=True, strict=True,
+                  target_keys=lambda k: k[0] == "36" and k[1] >= 23, ref_keys=lambda k: k[0] == "36",
+                  why="Swete's TVTMS rows misplace Exodus 36:23-40, the rest of the priestly garments")
     exo = unplaced("LXX-BRENTON", "EXO")
     align_by_text(words, report, "LXX-BRENTON", "LXX-SWETE", "EXO", place=True,
                   target_keys=lambda k: (k in exo and k[0] in ("36", "37", "38", "39"))
@@ -632,8 +695,8 @@ def build(report):
                   why="Brenton divides Exodus 36-39 differently")
     # The other way round, where TVTMS's rules for Swete place verses that Brenton prints with
     # the same text and the Hebrew sides with Brenton (checked with the Hebrew-Greek equivalents):
-    # - Exodus 36:10-22, the priestly garments (Hebrew 39:3-15): Swete is put on 36:10-22, the
-    #   curtains, by a 'GreekUndivided: Keep verse' row (corrected above, before Brenton's);
+    # - Exodus 36:10-40, the priestly garments (Hebrew 39:3-31): Swete is put on 36:10-40, the
+    #   curtains, by 'GreekUndivided: Keep verse' rows (corrected above, before Brenton's);
     # - Psalm 91 (Hebrew 92): Swete prints the title alone as verse 1 in a 15-verse psalm, which
     #   TVTMS's Greek rows don't expect, so verses 2-15 land one verse late;
     # - 1 Kings (3 Kingdoms) 2:35a-o and 2:46a-n, the Greek 'miscellanies' parallel to verses later
@@ -651,6 +714,15 @@ def build(report):
     align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "1ES", place=True, fill=True,
                   target_keys=lambda k: k[0] == "2", ref_keys=lambda k: k[0] == "2",
                   why="Swete divides 1 Esdras 2 differently")
+    # Chapters where TVTMS has no rule for one edition, so it keeps its own verse numbers, but it
+    # numbers the chapter differently from the other edition (it skips, splits or joins verses), so
+    # the same text sits on different Standard rows. The Hebrew decides which edition is right (the
+    # Hebrew-Greek equivalents score each row; 1 Esdras 5 has no Hebrew: Swete's 5:42 holds both the
+    # servants and the camels, the WEB's and Brenton's 5:42-43). The other is placed by its text.
+    for target, ref, book, ch, why in RENUMBERED_CHAPTERS:
+        align_by_text(words, report, target, ref, book, place=True, strict=True,
+                      target_keys=lambda k, ch=ch: k[0] == ch, ref_keys=lambda k, ch=ch: k[0] == ch,
+                      why=why)
     correct_swete_ocr(units, report)
     report["t_versify"] = time.time() - t0
 
@@ -1317,6 +1389,43 @@ def verify(con, report):
     extra = sorted(x for x in split if x not in allowed)
     check(not extra, f"Swete and Brenton: the same text under the same verse number is on the same Standard row "
           f"({len(extra)} differ: {extra}; known differences: {sorted(set(split) & set(allowed))})")
+    # The same text under a *nearby* number (within 4 verses) on a different Standard row: one
+    # edition numbers the chapter differently (it skips, splits or joins verses) and TVTMS kept its
+    # numbers, as in Swete's 1 Kings 6 and Proverbs 19 and Brenton's Leviticus 8. A verse that is
+    # one of a repeated formula (Numbers 29's daily offerings) is not counted. The ones left are
+    # single verses where the editions divide a verse differently, and 4 Maccabees 8 and the Song
+    # of the Three, where the reader's sources don't settle the Standard (NRSV) numbering.
+    by_ch = defaultdict(dict)
+    for k, ws in W.items():
+        by_ch[(k[0], k[1], k[2])][(k[3], k[4])] = ws
+    drift = []
+    for (ed, bk, ch), sv in by_ch.items():
+        bv = by_ch.get(("LXX-BRENTON", bk, ch)) if ed == "LXX-SWETE" else None
+        if not bv:
+            continue
+        for (v, p), ws in sv.items():
+            if len(ws) < 5:
+                continue
+            ratio = lambda x: difflib.SequenceMatcher(None, ws, x, autojunk=False)
+            cands = [(k, x) for k, x in bv.items() if abs(k[0] - v) <= 4
+                     and ratio(x).real_quick_ratio() >= 0.8 and ratio(x).quick_ratio() >= 0.8]
+            if not cands:
+                continue
+            bk2, bx = max(cands, key=lambda kx: ratio(kx[1]).ratio())
+            r = ratio(bx).ratio()
+            if r < 0.8 or bk2 == (v, p):
+                continue
+            k1, k2 = ("LXX-SWETE", bk, ch, v, p), ("LXX-BRENTON", bk, ch) + bk2
+            if set(stds("LXX-SWETE", k1)) & set(stds("LXX-BRENTON", k2)):
+                continue
+            if (v, p) in bv and sim(ws, bv[(v, p)]) >= r - 0.05:
+                continue                          # a repeated formula: the same number fits too
+            if any(sim(sv[k], bx) > r + 0.02 for k in sv if k != (v, p) and abs(k[0] - v) <= 4):
+                continue
+            drift.append(f"{bk} {ch}:{v}{p}")
+    check(len(drift) <= 70, f"Swete and Brenton: the same text under a nearby verse number is on the same "
+          f"Standard row, apart from known single-verse differences ({len(drift)}, at most 70): "
+          f"{dict(Counter(x.split(':')[0] for x in drift))}")
     esg = []
     man = [s for s, k in worst if k[0] == "MAN"]
     check(man and sum(man) / len(man) > 0.6, f"Swete Ode {SWETE_MANASSEH_ODE} is the Prayer of Manasseh "
