@@ -223,28 +223,62 @@ def canon_book(book, ch, v):
     return book
 
 
-def align_by_text(words, report, target, ref, book, ref_book=None, select=lambda std: True, why=""):
+def align_by_text(words, report, target, ref, book, ref_book=None, select=lambda std: True, why="",
+                  target_keys=lambda k: True, ref_keys=lambda k: True, fill=False, place=False):
     """Map each `target` verse of `book` to the Standard refs of the `ref` edition verse whose
     text matches it best (similarity >= 0.5). Used only where the two Greek editions divide
-    verses differently and TVTMS's positional rules can't see it."""
+    verses differently and TVTMS's positional rules can't see it.
+
+    target_keys / ref_keys limit which verses take part ((ch, v, part) -> bool). With fill=True,
+    a target verse that no ref verse chose (typically half of a verse the ref edition prints as
+    one) goes, as a partial verse, to the ref verse that contains most of its words (>= 60%).
+    With place=True, matching runs the other way only: each target verse takes the Standard refs
+    of its best ref verse (for placing a few verses TVTMS left unplaced, where a ref-to-target
+    pass over repetitive text, like Exodus 35-40, could pull in unrelated verses)."""
     sim = lambda a, b: difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
-    tgt = {k: ws for k, ws in words.items() if k[0] == target and k[1] == book}
-    rf = {k: ws for k, ws in words.items() if k[0] == ref and k[1] == (ref_book or book)}
+    tgt = {k: ws for k, ws in words.items() if k[0] == target and k[1] == book and target_keys(k[2:])}
+    rf = {k: ws for k, ws in words.items() if k[0] == ref and k[1] == (ref_book or book) and ref_keys(k[2:])}
     rmap = S.MAPS[(ref, ref_book or book)]
     new = defaultdict(list)
+    ref_stds = {}                                 # ref verse -> [(std, relation, note)]
     for k, ws in rf.items():
-        stds = [r for r, *_ in rmap[k[2:]] if str(r.ch).isdigit() and select(r)]
-        if not stds:
-            continue
-        best = max(tgt, key=lambda b: sim(ws, tgt[b]))
-        if sim(ws, tgt[best]) >= 0.5:
-            new[best].extend(stds)
+        stds = [(r, rl, note) for r, rl, _, note in rmap[k[2:]] if str(r.ch).isdigit() and select(r)]
+        if stds:
+            ref_stds[k] = stds
+    for k in ([] if place or not tgt else ref_stds):
+        best = max(tgt, key=lambda b: sim(rf[k], tgt[b]))
+        if sim(rf[k], tgt[best]) >= 0.5:
+            new[best].extend(ref_stds[k])
+    for tk in (tgt if place and ref_stds else []):
+        best = max(ref_stds, key=lambda k: sim(tgt[tk], rf[k]))
+        if sim(tgt[tk], rf[best]) >= 0.5:
+            new[tk].extend(ref_stds[best])
     m = S.MAPS[(target, book)]
+
+    def rel(tk, r, rl, n):
+        if n > 1:
+            return "merged"
+        if rl == "partial":                       # e.g. a Greek passage copied from elsewhere
+            return "partial"
+        return "identical" if (r.book, str(r.ch), r.v) == (book, str(tk[2]), tk[3]) else "renumbered"
     for tk, stds in new.items():
-        uniq = list({(r.book, r.ch, r.v): r for r in stds}.values())
-        m[tk[2:]] = [(r, "merged" if len(uniq) > 1 else "renumbered", f"aligned to {ref} text ({why})", None)
-                     for r in uniq]
-    report.setdefault("text_aligned", {})[(target, book)] = len(new)
+        uniq = list({(r.book, r.ch, r.v): (r, rl, note) for r, rl, note in stds}.values())
+        m[tk[2:]] = [(r, rel(tk, r, rl, len(uniq)), f"aligned to {ref} text ({why})", note) for r, rl, note in uniq]
+    filled = 0
+    if fill:
+        def contained(a, b):                      # share of a's words found, in order, in b
+            sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+            return sum(x.size for x in sm.get_matching_blocks()) / max(len(a), 1)
+        for tk, ws in tgt.items():
+            if tk in new or not ws or not ref_stds:
+                continue
+            best = max(ref_stds, key=lambda k: contained(ws, rf[k]))
+            if contained(ws, rf[best]) >= 0.6:
+                uniq = list({(r.book, r.ch, r.v): (r, note) for r, _, note in ref_stds[best]}.values())
+                m[tk[2:]] = [(r, "partial", f"aligned to {ref} text ({why}; part of a verse)", note)
+                             for r, note in uniq]
+                filled += 1
+    report.setdefault("text_aligned", {})[(target, book)] = len(new) + filled
 
 
 # Spelling differences that are real Vaticanus/Swete orthography, not OCR errors: ει/ι and ε/αι
@@ -511,7 +545,8 @@ def build(report):
     plan = [("LXX-SWETE", abbr, target) for _, abbr, _, target in SWETE_BOOKS if target]
     plan += [("LXX-SWETE-OG", abbr, target) for abbr, target in OLD_GREEK.items()]
     for edition, abbr, target in plan:
-        tei = swete.book_text(data["f1k-swete"][abbr].decode("utf-8"), report["swete_log"])
+        tei = swete.book_text(data["f1k-swete"][abbr].decode("utf-8"), report["swete_log"],
+                              swete.LABEL_FIXES.get(abbr))
         rows = list(swete.morph_rows(data["qf-lxx-morph"][abbr].decode("utf-8")))
         index = swete.book_index(rows)
         rows_by_ch = defaultdict(list)
@@ -555,7 +590,8 @@ def build(report):
         rb = rule_book(book)
         view = inv[edition].view({rb: book} if rb != book else {})
         S.MAPS[(edition, book)], report["tvtms"][(edition, book)] = tvtms.map_edition(
-            rules, view, rb, prefer[edition])
+            rules, view, rb, prefer[edition],
+            relax=("Greek", "Grk", "Brenton") if edition.startswith("LXX") else ())
     tvtms.load_overrides(S.OVERRIDES, S.MAPS, report)
     # King James Apocrypha numbering (used by Wace's commentary) -> Standard, by the same rules
     S.KJVA_MAP = kjva_maps(data, rules, report)
@@ -566,8 +602,55 @@ def build(report):
                   why="Brenton divides Esther Additions C-F differently")
     # Letter of Jeremiah: Brenton = Standard Baruch 6 verse for verse; Swete prints the title as a
     # heading and divides 1:43-50 differently -> align Swete to Brenton.
-    align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "LJE",
+    align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "LJE", fill=True,
                   why="Swete divides the Letter of Jeremiah differently")
+    # Brenton's Jeremiah divides the oracles against the nations its own way (25 ends at 20,
+    # 29:1-7 is Philistia and 30 runs Edom, Ammon, Kedar, Damascus; 32 is numbered 15-38), which
+    # neither Greek tradition in TVTMS describes, so their tests fail for these chapters. Swete's
+    # are mapped by TVTMS: place Brenton's by text.
+    unplaced = lambda ed, bk: {k for k, rows in S.MAPS[(ed, bk)].items()
+                               if rows and rows[0][2] == "TVTMS: no rule (keep)"}
+    jer = unplaced("LXX-BRENTON", "JER")
+    align_by_text(words, report, "LXX-BRENTON", "LXX-SWETE", "JER", place=True,
+                  target_keys=lambda k: k in jer and (k[0] in ("30", "32", "36", "38") or (k[0] == "25" and k[1] >= 14)),
+                  ref_keys=lambda k: k[0] in ("25", "26", "29", "30", "32", "36", "38"),
+                  why="Brenton divides Jeremiah's oracles against the nations differently")
+    # Exodus 35-40 (the tabernacle built). Swete's 36:10-22 is corrected first (see the list
+    # below), since Brenton's 36-39 are then placed against Swete's. Brenton's chapter 36 ends at
+    # 38 where Swete's ends at 40, and TVTMS has no rule for a few of Brenton's verses in 36-39.
+    # Brenton's 39:13-20 is Swete's 39:13-20 verse for verse, but TVTMS's 'Greek' rows for it
+    # follow another verse order (they put the court hangings, Brenton 39:20, at 39:34, which is
+    # the rams' skins); Swete's rows match the Hebrew there.
+    align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "EXO", place=True,
+                  target_keys=lambda k: k[0] == "36" and 10 <= k[1] <= 22,
+                  ref_keys=lambda k: k[0] == "36", why="Swete's TVTMS rows misplace Exodus 36:10-22")
+    exo = unplaced("LXX-BRENTON", "EXO")
+    align_by_text(words, report, "LXX-BRENTON", "LXX-SWETE", "EXO", place=True,
+                  target_keys=lambda k: (k in exo and k[0] in ("36", "37", "38", "39"))
+                  or (k[0] == "39" and 13 <= k[1] <= 20),
+                  ref_keys=lambda k: k[0] in ("35", "36", "37", "38", "39", "40"),
+                  why="Brenton divides Exodus 36-39 differently")
+    # The other way round, where TVTMS's rules for Swete place verses that Brenton prints with
+    # the same text and the Hebrew sides with Brenton (checked with the Hebrew-Greek equivalents):
+    # - Exodus 36:10-22, the priestly garments (Hebrew 39:3-15): Swete is put on 36:10-22, the
+    #   curtains, by a 'GreekUndivided: Keep verse' row (corrected above, before Brenton's);
+    # - Psalm 91 (Hebrew 92): Swete prints the title alone as verse 1 in a 15-verse psalm, which
+    #   TVTMS's Greek rows don't expect, so verses 2-15 land one verse late;
+    # - 1 Kings (3 Kingdoms) 2:35a-o and 2:46a-n, the Greek 'miscellanies' parallel to verses later
+    #   in the book: Swete's chapter 4 runs to 33 (TVTMS's tests expect 19), so no rule fires for
+    #   them and each part was only filed under its base verse; and 4:17-19 (the governors).
+    align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "PSA", place=True, fill=True,
+                  target_keys=lambda k: k[0] == "91" and k[1] >= 1, ref_keys=lambda k: k[0] == "91",
+                  why="Swete prints Psalm 91's title as verse 1")
+    align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "1KI", place=True, fill=True,
+                  target_keys=lambda k: (k[0], k[1]) in (("2", 35), ("2", 46)) and k[2] or (k[0] == "4" and 17 <= k[1] <= 19),
+                  ref_keys=lambda k: (k[0], k[1]) in (("2", 35), ("2", 46)) and k[2] or (k[0] == "4" and 16 <= k[1] <= 19),
+                  why="Swete's 3 Kingdoms 2-4 isn't described by TVTMS's Greek rows")
+    # 1 Esdras 2: Swete divides the chapter its own way (25 verses; 2:1-5 as in English, then 2:6 =
+    # English 2:6-7), which TVTMS's Greek rows (2:1 = 2:1-2, ...) don't describe; Brenton is English.
+    align_by_text(words, report, "LXX-SWETE", "LXX-BRENTON", "1ES", place=True, fill=True,
+                  target_keys=lambda k: k[0] == "2", ref_keys=lambda k: k[0] == "2",
+                  why="Swete divides 1 Esdras 2 differently")
     correct_swete_ocr(units, report)
     report["t_versify"] = time.time() - t0
 
@@ -1161,8 +1244,12 @@ def verify(con, report):
     core = [c for c in clash if not c[0].startswith("LXX")]
     check(not core, f"WEB/WLC/SBLGNT: no Standard verse gets two whole verses of one book ({len(core)}) {core[:6]}")
     lxx = Counter(f"{c[0]} {c[1]}" for c in clash if c[0].startswith("LXX"))
-    say(f"- (known issue) Septuagint verses where a TVTMS rule didn't fire, so a verse sits on the wrong "
-        f"Standard row: {sum(lxx.values())} {dict(lxx)}")
+    check(not lxx, f"Septuagint: no Standard verse gets two whole verses of one book ({sum(lxx.values())}) "
+          f"{dict(lxx)}")
+    relaxed = {f"{ed} {bk} {ch}": f"{pick} (inconclusive: {', '.join(fails)})"
+               for (ed, bk), r in report["tvtms"].items() for ch, (pick, fails) in r.get("relaxed", {}).items()}
+    say(f"- (info) chapters where no TVTMS rule fired and rules failing only inconclusive tests were used "
+        f"({len(relaxed)}): {relaxed}")
     e2 = q("""SELECT v.verse, cv.verse FROM verse v JOIN verse_map m ON m.verse_id = v.id
               JOIN canon_verse cv ON cv.id = m.canon_verse_id
               WHERE v.edition_id = 'WEB' AND v.book_id = '2ES' AND v.chapter = 7 AND v.verse IN (36, 105, 106, 140)""")
@@ -1210,6 +1297,26 @@ def verify(con, report):
     check(ab and sum(s for s, _ in ab) / len(ab) > 0.8, f"Esther Additions A-B: Swete and Brenton agree "
           f"independently ({sum(s for s, _ in ab) / max(1, len(ab)):.2f} over {len(ab)} verses)")
     say(f"- (info) verses mapped by text alignment between the Greek editions: {report.get('text_aligned')}")
+    # Where the two editions print the same text under the same number, they must be on the same
+    # Standard row: otherwise one of them is misplaced (as Swete's Psalm 91 and Brenton's Exodus
+    # 39:13-20 were), which the collision check in section 3 can't see.
+    stds = lambda ed, k: sorted({(canon_book(r.book, int(r.ch), r.v), str(r.ch), r.v)
+                                 for r, *_ in S.MAPS[(ed, k[1])].get(k[2:], []) if str(r.ch).isdigit()})
+    split = []
+    for k, ws in W.items():
+        o = ("LXX-BRENTON",) + k[1:]
+        if k[0] == "LXX-SWETE" and o in W and len(ws) >= 4 and stds("LXX-SWETE", k) != stds("LXX-BRENTON", o) \
+                and sim(ws, W[o]) >= 0.9:
+            split.append(f"{k[1]} {k[2]}:{k[3]}{k[4]}")
+    allowed = {
+        "EZK 21:1": "Swete numbers Ezekiel 20-21 as the English, Brenton as the Hebrew; both verses are "
+                    "the same formula ('the word of the Lord came to me'), at English 21:1 and 20:45",
+        "EXO 39:10": "the Greek tabernacle account; the editions' rows differ in whether 39:10 also holds 39:32",
+        "EXO 39:12": "the Greek tabernacle account; TVTMS's two Greek traditions disagree on 39:12",
+    }
+    extra = sorted(x for x in split if x not in allowed)
+    check(not extra, f"Swete and Brenton: the same text under the same verse number is on the same Standard row "
+          f"({len(extra)} differ: {extra}; known differences: {sorted(set(split) & set(allowed))})")
     esg = []
     man = [s for s, k in worst if k[0] == "MAN"]
     check(man and sum(man) / len(man) > 0.6, f"Swete Ode {SWETE_MANASSEH_ODE} is the Prayer of Manasseh "

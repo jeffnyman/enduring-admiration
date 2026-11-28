@@ -2,7 +2,7 @@
 # One command to verify the project.
 #
 #   scripts/check.sh          sample pipeline test + web typecheck/lint/build + browser smoke test
-#   scripts/check.sh --full   also rebuilds db/bible.db and runs its 49 checks first (~2 min)
+#   scripts/check.sh --full   also rebuilds db/bible.db and runs its build checks first (~2 min)
 #
 # The smoke test runs against db/bible.db, so build it once with --full (or
 # .venv/bin/python pipeline/build_bible.py) before the quick mode.

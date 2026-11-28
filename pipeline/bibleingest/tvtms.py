@@ -234,14 +234,38 @@ def relation_for(rule: Rule, std: Ref) -> str:
     return "renumbered"
 
 
-def map_edition(rules: list[Rule], inv: Inventory, book: str, prefer: tuple):
+def soft_failure(test: str, inv: Inventory) -> bool:
+    """A failed test that is inconclusive rather than contrary: a verse-length comparison that
+    fails only because the two sides are equal ('v4 > v5' and 'v4 < v5' both fail), or whether a
+    psalm title is printed before verse 1 (an edition's layout choice, not its numbering)."""
+    if "TextBeforeV1" in test:
+        return True
+    parts = OPS.split(test.strip(), maxsplit=1)
+    if len(parts) != 3 or parts[1] not in "<>":
+        return False
+    try:
+        wa, a = _side(parts[0], None, inv)
+        wb, _ = _side(parts[2], a, inv)
+    except ValueError:
+        return False
+    return wa is not None and wa == wb
+
+
+def map_edition(rules: list[Rule], inv: Inventory, book: str, prefer: tuple, relax: tuple = ()):
     """-> {(ch, v, part): [(std_ref, relation, rule_label, note)]}, report dict.
 
     `prefer` lists SourceType substrings in priority order, used only to break
-    ties when rules from different traditions all pass their tests."""
+    ties when rules from different traditions all pass their tests.
+
+    `relax` (SourceType substrings): when no rule at all fires for a source chapter, rules of
+    these traditions whose other tests all pass but whose failures are all inconclusive (see
+    soft_failure) are used, taking the tradition that fails fewest. This covers ties in a length
+    comparison and an edition that prints a psalm title separately where TVTMS expects it in
+    verse 1, or the reverse."""
     report = defaultdict(int)
     report["traditions"] = defaultdict(int)
     candidates = defaultdict(list)
+    near = defaultdict(lambda: defaultdict(list))   # source ch -> tradition -> [(rule, soft fails)]
     for r in rules:
         if r.source.book != book or r.action == "IfEmpty verse":
             continue
@@ -249,6 +273,10 @@ def map_edition(rules: list[Rule], inv: Inventory, book: str, prefer: tuple):
         if None in results:
             report["rules with unevaluable tests"] += 1
             continue
+        if not all(results) and relax and any(p in r.source_type for p in relax):
+            fails = [t for t, ok in zip(r.tests, results) if not ok]
+            if all(soft_failure(t, inv) for t in fails):
+                near[r.source.ch][r.source_type].append((r, frozenset(fails)))
         if all(results):
             parts = inv.part_list(book, r.source.ch, r.source.v)
             # a summary 'Concatenation' row (whole verse -> several Standard verses) is for Bibles
@@ -261,6 +289,26 @@ def map_edition(rules: list[Rule], inv: Inventory, book: str, prefer: tuple):
             # otherwise it describes part of the undivided verse
             has_part = r.source.sub and r.source.sub in parts
             candidates[(r.source.ch, r.source.v, r.source.sub if has_part else "")].append(r)
+
+    fired = {ch for ch, v, _ in candidates if v != 0}       # a title rule alone does not place a psalm
+    relaxed = {}
+    for ch, by_type in near.items():
+        if ch in fired or not any(k[0] == ch for k in inv.entries(book) if (k[1], k[2]) != (0, "")):
+            continue
+        # fewest distinct failed tests; then the edition's preferred tradition
+        rank = lambda t: (len(set().union(*(f for _, f in by_type[t]))),
+                          next((i for i, p in enumerate(prefer) if p in t), len(prefer)), t)
+        pick = min(by_type, key=rank)
+        for r, _ in by_type[pick]:
+            parts = inv.part_list(book, r.source.ch, r.source.v)
+            if r.action == "Concatenation" and not r.source.sub and len(parts) > 1:
+                continue
+            if not inv.exists(Ref(book, r.source.ch, r.source.v)):
+                continue
+            has_part = r.source.sub and r.source.sub in parts
+            candidates[(r.source.ch, r.source.v, r.source.sub if has_part else "")].append(r)
+        relaxed[ch] = (pick, sorted(set().union(*(f for _, f in by_type[pick]))))
+    report["relaxed"] = relaxed
 
     mapping, conflicts = {}, []
     for ch, v, part in inv.entries(book):
@@ -293,7 +341,10 @@ def map_edition(rules: list[Rule], inv: Inventory, book: str, prefer: tuple):
                 key = (s.book, s.ch, s.v)
                 rel = relation_for(r, s)
                 if key not in rows or RELATION_RANK[rel] > RELATION_RANK[rows[key][1]]:
-                    rows[key] = (Ref(s.book, s.ch, s.v), rel, f"TVTMS {r.source_type}: {r.action}", r.note or None)
+                    label = f"TVTMS {r.source_type}: {r.action}"
+                    if ch in relaxed and r.source_type == relaxed[ch][0]:
+                        label += " (tests relaxed: " + ", ".join(relaxed[ch][1]) + ")"
+                    rows[key] = (Ref(s.book, s.ch, s.v), rel, label, r.note or None)
         mapping[(ch, v, part)] = list(rows.values())
         for _, rel, _, _ in rows.values():
             report[rel] += 1
@@ -312,7 +363,7 @@ def map_edition(rules: list[Rule], inv: Inventory, book: str, prefer: tuple):
 
 def load_overrides(path, mapping_by_edition, report):
     """Apply edition-specific corrections TVTMS does not cover.
-    TSV: edition, book, source, standard, reason.
+    TSV: edition, book, source, standard, reason[, relation (default 'renumbered')].
       source    'ch:v[part]' or a range 'ch:v1-v2[part]'
       standard  'ch:v' or 'ch:v1-v2' (same length as the source range), optionally 'BOOK ch:v'.
                 A single source verse may list several targets separated by ';'
@@ -322,7 +373,8 @@ def load_overrides(path, mapping_by_edition, report):
     for line in path.read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
             continue
-        ed, book, src, std, reason = line.split("\t")
+        ed, book, src, std, reason, *rest = line.split("\t")
+        relation = rest[0] if rest else "renumbered"
         m = re.fullmatch(r"(\w+):(\d+)(?:-(\d+))?([a-z]?)", src)
         targets = [target_re.fullmatch(t.strip()) for t in std.split(";")]
         if not m or not all(targets):
@@ -354,7 +406,7 @@ def load_overrides(path, mapping_by_edition, report):
             if key not in mapping_by_edition[(ed, book)]:
                 report.setdefault("override_misses", []).append(f"{line}  (no verse {s_ch}:{v}{part})")
                 continue
-            mapping_by_edition[(ed, book)][key] = [(Ref(t_book, t_ch, t_lo + i), "renumbered",
+            mapping_by_edition[(ed, book)][key] = [(Ref(t_book, t_ch, t_lo + i), relation,
                                                     "override: " + reason, None)]
             applied.append((ed, book, f"{s_ch}:{v}{part}", f"{t_book} {t_ch}:{t_lo + i}"))
     report["overrides_applied"] = applied

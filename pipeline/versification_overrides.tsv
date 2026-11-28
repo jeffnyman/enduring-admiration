@@ -1,6 +1,6 @@
 # Edition-specific numbering that TVTMS does not cover. Each row is verified by
 # pipeline/sample_ingest.py against a parallel edition's text before it is trusted.
-# edition	book	source ch:v[part]	standard ch:v	reason
+# edition	book	source ch:v[part]	standard ch:v	reason	[relation, default renumbered]
 # Brenton part letters are stored by position (TVTMS letters a..z without gaps); Brenton's own
 # labels (which skip j and v) are kept in verse.source_ref.
 
@@ -84,3 +84,30 @@ WEB	ESG	8:13	ESG 16:1-24; EST 8:13	WEB Greek Esther 8:13 includes Addition E
 # (The King James Apocrypha's 7:36-70, used by Wace's commentary, is mapped to 7:106-140 in
 # build_bible.kjva_maps.)
 WEB	2ES	7:36-140	7:36-140	WEB 2 Esdras 7 = NRSV numbering, with the missing fragment as 7:36-105
+
+# Swete Jeremiah 30:1-5 (the oracle on Ammon, Hebrew 49:1-5). TVTMS's Greek rows for it give the
+# source as Jer.30:17-21, but in that tradition chapter 30 ends at verse 16 (its tests say so), so
+# the rows never fire. The neighbouring rows (29:8-23 = 49:7-22, 30:6-16 = 49:28-33, 49:23-27) show
+# the intended 30:1-5; the Ammon heading opens Swete 30:1 and Brenton's 30:17 alike.
+LXX-SWETE	JER	30:1-5	49:1-5	Swete Jer 30:1-5 = 49:1-5 (TVTMS rows misnumbered as 30:17-21)
+
+# Brenton numbers Tob 13:8-10 as 13:7a-c (as with 4:7a-k); the text is Swete's 13:8-10.
+LXX-BRENTON	TOB	13:7a	13:8	Brenton Tob 13:8-10 printed as 13:7a-c
+LXX-BRENTON	TOB	13:7b	13:9	Brenton Tob 13:8-10 printed as 13:7a-c
+LXX-BRENTON	TOB	13:7c	13:10	Brenton Tob 13:8-10 printed as 13:7a-c
+
+# Song of the Three (Greek Daniel 3:80-81): the Greek blesses the birds (80) before the beasts (81);
+# Standard (NRSV) has beasts at 58 and birds at 59, as Brenton is mapped. Swete takes TVTMS's
+# Latin rows here, which keep the Greek order.
+LXX-SWETE	DAG	3:80	S3Y 1:59	Swete Song of the Three: birds = Standard 59
+LXX-SWETE	DAG	3:81	S3Y 1:58	Swete Song of the Three: beasts = Standard 58
+
+# Esther 3:13 and 4:17: the plain verses. Swete prints Addition B separately (3:1a-7a above), so its
+# 3:13 doesn't also hold it; Brenton's 4:17 is the same text as Swete's (Hebrew 4:17), not the end
+# of Addition C. (Checked against the Hebrew with the Hebrew-Greek equivalents.)
+LXX-SWETE	ESG	3:13	EST 3:13	Swete Esther 3:13 is the plain verse (Addition B printed separately)
+LXX-BRENTON	ESG	4:17	EST 4:17	Brenton Esther 4:17 is the plain verse
+
+# Exodus 25:35: Swete (Vaticanus) repeats a clause of 25:34 as its own verse 35; TVTMS's Greek rows
+# put 25:34 on Standard 25:35 and leave 25:35 as an 'IfEmpty' verse. It is part of Standard 25:35.
+LXX-SWETE	EXO	25:35	25:35	Swete Exo 25:35 repeats a clause of 25:34 (Vaticanus)	partial

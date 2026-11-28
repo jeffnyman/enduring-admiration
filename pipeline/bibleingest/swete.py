@@ -36,8 +36,15 @@ def _walk(el, parts):
 
 VERSE_N = re.compile(r"^(\d+)([a-z]?)(\d*)$")
 
+# Verse labels the transcription gets wrong in ways no general rule can see, by Swete book
+# abbreviation: {abbr: {(chapter, label): corrected label}}. The build's check that Swete and
+# Brenton put the same text on the same Standard row confirms each one against Brenton.
+LABEL_FIXES = {
+    "Jdt": {(9, "19"): "14"},          # Judith 9 ends at 14; the last verse is labelled 19
+}
 
-def book_text(xml: str, log: Counter | None = None) -> dict:
+
+def book_text(xml: str, log: Counter | None = None, fixes: dict | None = None) -> dict:
     """{chapter_key: {(verse, part): text}} in document order. chapter_key is an int,
     or the TEI label for non-numeric chapters ('prologue', 'iva'). Verse 'n' values like
     '7a' become (7, 'a'); the transcription typo '1a1' (between 10a and 12a) becomes (11, 'a')."""
@@ -65,7 +72,10 @@ def book_text(xml: str, log: Counter | None = None) -> dict:
         for v in ch.iter(TEI + "div"):
             if v.get("subtype") != "verse":
                 continue
-            m = VERSE_N.match(v.get("n", ""))
+            label = (fixes or {}).get((key, v.get("n", "")), v.get("n", ""))
+            if label != v.get("n", "") and log is not None:
+                log["verse labels corrected (LABEL_FIXES)"] += 1
+            m = VERSE_N.match(label)
             if not m:
                 if log is not None:
                     log["unparseable verse numbers skipped"] += 1
@@ -73,6 +83,14 @@ def book_text(xml: str, log: Counter | None = None) -> dict:
             vn, part = int(m[1] + m[3]), m[2]
             if m[3] and log is not None:
                 log["verse-number typos repaired"] += 1
+            # digits transposed ('84' between 47 and 49 in Ps 88): out of sequence, and its
+            # reverse is the verse that should come next
+            prev = max((k[0] for k in verses), default=0)
+            rev = int(str(vn)[::-1])
+            if not part and prev and vn > prev + 1 and rev == prev + 1 and (rev, "") not in verses:
+                vn = rev
+                if log is not None:
+                    log["transposed verse numbers repaired"] += 1
             parts = []
             _walk(v, parts)
             verses[(vn, part)] = "".join(parts)
