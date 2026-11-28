@@ -245,6 +245,13 @@ try {
   await page.goto(`${BASE}/read/GEN/1`);
   await page.locator('[id="GEN-1-1"] [data-tok]').first().click();
   check((await present(drawer.getByText("Language notes on this word"))) === 1, "a word's details include language notes on it");
+  await page.goto(`${BASE}/read/TOB/5`);
+  await page.locator('[id="TOB-5-3"] [data-commentary]').click();
+  await drawer.getByRole("tab", { name: /Wace/ }).click();
+  check((await present(drawer.getByText("Made by OCR from scans"))) === 1 && (await drawer.locator("[data-entry]").count()) > 0,
+    "Tobit 5:3 has Wace's commentary on the Apocrypha, labelled as OCR text");
+  await page.goto(`${BASE}/intro/TOB`);
+  check((await present(page.getByRole("heading", { name: /Apocrypha/ }))) === 1, "Tobit's introduction page includes Wace's introduction");
   await page.goto(`${BASE}/intro/RUT`);
   check((await present(page.getByRole("heading", { name: "Tyndale Open Study Notes" }))) === 1, "Ruth's introduction page shows Tyndale's introduction");
   await page.goto(`${BASE}/about`);

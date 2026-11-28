@@ -54,7 +54,7 @@ export function CommentaryEntryView({ e, commentary }: { e: CommentaryEntry; com
       {e.title && <span>{e.refLabel}</span>}
       {e.kind !== "note" && <span className="rounded bg-stone-100 px-1 uppercase dark:bg-stone-800">{e.kind}</span>}
       {commentary === "uw" && NOTE_TYPE(e.label) && <span className="italic">{NOTE_TYPE(e.label)}</span>}
-      {commentary === "catena" && e.label && <span className="italic">{e.label}</span>}
+      {(commentary === "catena" || commentary === "wace") && e.label && <span className="italic">{e.label}</span>}
     </div>
   );
   const quote = e.quote && (
@@ -107,6 +107,12 @@ function Group({ g }: { g: CommentaryGroup }) {
           {g.license}. {g.attribution}
         </p>
       </details>
+      {g.id === "wace" && (
+        <p className="rounded bg-amber-50 p-2 text-xs text-amber-900 dark:bg-amber-950 dark:text-amber-200">
+          Made by OCR from scans of the 1888 printing, so it may contain errors. [Greek] and [Hebrew] mark words the
+          scan didn&apos;t capture.
+        </p>
+      )}
       <ul className="space-y-3">
         {shown.map((e) => (
           <CommentaryEntryView key={e.id} e={e} commentary={g.id} />

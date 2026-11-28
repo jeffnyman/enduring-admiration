@@ -72,6 +72,16 @@ COMMENTARIES = [
                      "readings, history, customs and the science of his day, as well as doctrine. Some of its "
                      "history and science is long out of date. In this edition its Hebrew is unpointed and its "
                      "Greek mostly lacks accents."),
+    dict(id="wace", source_id="wace-vol1", title="The Apocrypha, with an Explanatory and Critical Commentary",
+         short_title="Wace (Apocrypha)",
+         author="ed. Henry Wace; J. H. Lupton, J. M. Fuller, C. J. Ball, F. W. Farrar",
+         written="1888 (the 'Speaker's Commentary')",
+         tradition="Church of England scholarship of the 19th century",
+         description="The one full commentary on the deuterocanonical books here: introductions and verse-by-verse "
+                     "notes by Anglican scholars on the Greek, Latin and Hebrew versions, history and interpretation. "
+                     "So far 1 and 2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom (volume 1). It comments on the "
+                     "King James Apocrypha, so its quoted phrases are the KJV's. This text was made from scanned pages "
+                     "by OCR and may contain errors; [Greek] and [Hebrew] mark words the scan didn't capture."),
     dict(id="kd", source_id="crosswire-kd", title="Biblical Commentary on the Old Testament", short_title="Keil & Delitzsch",
          author="C. F. Keil and F. Delitzsch", written="German 1860s–70s; English translation (T&T Clark)",
          tradition="Conservative German Lutheran scholarship of the 19th century",
@@ -200,6 +210,7 @@ class Entry:
     occurrence: int = 1
     sort: int = 0
     words: list[int] = field(default_factory=list)   # token ids, filled by the build
+    spans: list[tuple[int, int]] | None = None        # Standard (first, last) ids, when the parser knows them
 
 
 # ------------------------------------------------------------------------------ Tyndale
@@ -553,6 +564,73 @@ def church_fathers(tar_bytes: bytes, allowlist: list[tuple[str, str, int, str]],
                 when = c.get("time") if isinstance(c.get("time"), int) and c.get("time") != 9999 else year
                 entries.append(Entry("fathers", "note", [ref], body, title=work or None, label=father,
                                      sort=when if isinstance(when, int) and when != 9999 else 9999))
+    return entries
+
+
+# ------------------------------------------------------------------------------ Wace (Speaker's Commentary)
+_MARKER = re.compile(r"\[(Greek|Hebrew|\?)\]")
+
+
+def _wace_para(text: str) -> str:
+    return _MARKER.sub(lambda m: f'<span class="note">[{m[1]}]</span>', esc(text))
+
+
+def wace(data: dict, kjva: dict, stats) -> list[Entry]:
+    """Notes from pipeline/wace/wace_vol1.json (made by curate_wace.py), keyed in King James
+    Apocrypha numbering and mapped to Standard here. Notes on the 2 Esdras 'missing fragment'
+    (printed 7:36*-105*) are Standard 2 Esdras 7:36-105."""
+    from .books import canon_verse_id
+    entries = []
+
+    def span(book, ref):
+        c1, v1, c2, v2 = ref
+        m = kjva.get(book, {})
+        v1 = v1 or 1
+        if v2 is None:
+            v2 = max((v for (c, v) in m if c == c2), default=v1)
+        a, b = m.get((c1, v1)), m.get((c2, v2))
+        if not a or not b:
+            return None
+        return min(a), max(max(b), min(a))
+
+    for bk in data["books"]:
+        book = bk["book"]
+        first = span(book, (1, 1, 1, 1))
+        if bk.get("introduction") and first:
+            parts = []
+            for sec in bk["introduction"]:
+                if sec.get("heading"):
+                    parts.append(f"<h4>{_wace_para(sec['heading'])}</h4>")
+                parts += [f"<p>{_wace_para(t)}</p>" for t in sec.get("paragraphs", [])]
+                parts += [f'<p><span class="note">{_wace_para(t)}</span></p>' for t in sec.get("footnotes", [])]
+            entries.append(Entry("wace", "intro", [(book, 1, 1, 1, 1)], "".join(parts), title=f"{bk['title']}: introduction",
+                                 label=bk["contributor"], sort=0, spans=[first]))
+        for kind_list, extra in ((bk.get("notes", []), False), (bk.get("additional_notes", []), True)):
+            for n in kind_list:
+                if n.get("fragment"):
+                    c1, v1, c2, v2 = n["fragment"]
+                    sp = (canon_verse_id(book, c1, v1), canon_verse_id(book, c2, v2))
+                    ref = (book, c1, v1, c2, v2)
+                elif n.get("kjv") and n["kjv"][0]:
+                    sp = span(book, n["kjv"])
+                    c1, v1, c2, v2 = n["kjv"]
+                    ref = (book, c1, v1 or 1, c2, v2 or v1 or 1)
+                else:
+                    sp = None
+                if not sp:
+                    stats["wace: note without a usable verse (skipped)"] += 1
+                    continue
+                paras = list(n.get("paragraphs", []))
+                body = ""
+                if n.get("lemma"):
+                    head = paras.pop(0) if paras else ""
+                    body = f"<p><strong>{_wace_para(n['lemma'].rstrip(' ].'))}</strong>] {_wace_para(head)}</p>"
+                body += "".join(f"<p>{_wace_para(t)}</p>" for t in paras)
+                if not text_of(body):
+                    continue
+                title = n.get("title") if extra else ("On the missing fragment" if n.get("fragment") else None)
+                entries.append(Entry("wace", "note", [ref], body, title=title, label=bk["contributor"],
+                                     sort=len(entries), spans=[sp]))
     return entries
 
 

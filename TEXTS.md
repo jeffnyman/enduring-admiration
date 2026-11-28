@@ -160,14 +160,14 @@ Catholic and Orthodox Bibles read Daniel and Esther with their Greek material in
 
 ## The commentaries
 
-The ¶ button beside a verse opens seven commentaries, spanning about 1,800 years. They were chosen to cover a spectrum: they come from different centuries, traditions and purposes, and they often disagree. That is deliberate. A student learns more from hearing several careful voices and asking why they differ than from one voice that sounds final. Each commentary's tab says where it comes from, and the Sources page has the full attribution.
+The ¶ button beside a verse opens eight commentaries, spanning about 1,800 years. They were chosen to cover a spectrum: they come from different centuries, traditions and purposes, and they often disagree. That is deliberate. A student learns more from hearing several careful voices and asking why they differ than from one voice that sounds final. Each commentary's tab says where it comes from, and the Sources page has the full attribution.
 
-### The seven voices
+### The eight voices
 
 **Tyndale Open Study Notes** (Tyndale House Publishers, 2022; CC BY-SA). *A modern evangelical Protestant study Bible.*
 
 - **What it is:** notes for general readers on nearly every verse and passage, plus book introductions, about 300 theme articles and about 120 profiles of people.
-- **Its strengths:** it is the most readable of the seven, and it is good on historical background and on how a passage fits the whole Bible.
+- **Its strengths:** it is the most readable of them, and it is good on historical background and on how a passage fits the whole Bible.
 - **What to watch:** it reads the Bible from within one theological tradition, so where Christians disagree (on creation, the sacraments or the end times, for example) it gives one view, not a survey. The phrases it quotes come from the New Living Translation, which is why they won't always match the WEB's wording.
 
 **Translation Notes** (unfoldingWord, release v92; CC BY-SA). *Evangelical, and written for Bible translators.*
@@ -217,10 +217,20 @@ The ¶ button beside a verse opens seven commentaries, spanning about 1,800 year
   - **Its Hebrew and Greek are rough in this edition:** the Hebrew is unpointed and the Greek mostly lacks accents. Check any word in the reader's own columns.
   - **Each book's preface sits with its comment on the opening verse.**
 
+**Wace (ed.), *The Apocrypha*, the "Speaker's Commentary"** (1888; public domain). *Church of England scholarship of the 19th century.*
+
+- **What it is:** the one full commentary on the deuterocanonical books in the reader. It has a long introduction to each book, then verse-by-verse notes on the text, the ancient versions (Greek, Latin, Syriac, Hebrew and Aramaic), history and interpretation. The contributors are J. H. Lupton (1 and 2 Esdras), J. M. Fuller (Tobit and the Rest of Esther), C. J. Ball (Judith) and F. W. Farrar (Wisdom). So far the reader has volume 1: 1 and 2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom.
+- **Its strengths:** serious scholarship on books that most commentaries skip. Its notes on 2 Esdras include the "missing fragment" of chapter 7 (found in 1875 and absent from the King James Version).
+- **What to watch:**
+  - **It was made from scanned pages by OCR.** The English is mostly accurate, but expect occasional misread words and garbled reference lists. `[Greek]` and `[Hebrew]` mark words the scan didn't capture.
+  - **It comments on the King James Apocrypha,** so its quoted phrases are the KJV's, and its verse numbers are the KJV's. The reader converts them: for example, the KJV's 2 Esdras 7:36–70 is the NRSV's 7:106–140, and the KJV's Tobit 7:11–18 is Standard 7:11–16.
+  - **Its Anglican scholarship is of its time.** Its judgements on dates and authorship are 19th-century ones.
+- **How it was made:** `pipeline/curate_wace.py` reads the scans' OCR, separates the notes from the KJV text printed above them, and keys each note to its verse. It then checks the phrase each note quotes against the KJV text of that verse; the phrase is found there for 96–99% of notes. Everything a person should check against the page images is listed in `pipeline/wace/review_vol1.tsv`.
+
 **Keil & Delitzsch, *Biblical Commentary on the Old Testament*** (German 1860s–70s, English translation published by T&T Clark; public domain). *Conservative German Lutheran scholarship of the 19th century.*
 
 - **What it is:** a detailed commentary on the Hebrew text of the whole Old Testament: grammar, word meanings, history and theology, written by two of the most learned Hebraists of their day. It was written in conscious argument with the historical criticism of its time. It defends the traditional authorship and unity of the books, so you'll often see it answering critics.
-- **Its strengths:** for depth on the Hebrew it is still valuable, and it is the most technical of the seven.
+- **Its strengths:** for depth on the Hebrew it is still valuable, and it is the most technical of them.
 - **What to watch:**
   - **It is dated.** It predates modern archaeology, the Ugaritic texts (1929) and the Dead Sea Scrolls (1947). Its comparative philology is that of its century, and modern commentaries often disagree with it.
   - **Its Hebrew is unreliable in this edition.** The digital transcription has no vowel points and has systematic letter errors (ת typed as ח, for example). Read its Hebrew as a pointer and check the word in the Hebrew column.
@@ -235,12 +245,13 @@ The ¶ button beside a verse opens seven commentaries, spanning about 1,800 year
 | Matthew Henry | 1706–21 | Nonconformist (Puritan heritage) | what does this teach us to believe and do? | all 66 books |
 | Adam Clarke | 1810–26 | Wesleyan Methodist | what do the words, history and customs show? | all 66 books |
 | Keil & Delitzsch | 1860s–70s | Lutheran | what does the Hebrew say, and is the tradition right? | the Old Testament |
+| Wace (Apocrypha) | 1888 | Church of England | what do the versions and history show about these books? | 1–2 Esdras, Tobit, Judith, Rest of Esther, Wisdom |
 | Tyndale | 2022 | evangelical Protestant | what does it mean, in its world and the whole Bible? | all 66 books |
 | Translation Notes | current release 2026 | evangelical | what do these Hebrew/Greek words do? | 61 books (not yet 1–2 Chronicles, Isaiah, Jeremiah, Ezekiel) |
 
-The deuterocanonical books are still a gap for Catholic and Orthodox readers. Only the Church Fathers comment on them at all, and only a little: about a hundred excerpts, mostly on Sirach and Wisdom. The only full open commentary on them we found, Wace's *Speaker's Commentary* on the Apocrypha (1888), survives only as rough scans. It is on the list for later.
+The deuterocanonical books are covered by Wace for 1 and 2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom, and by about a hundred excerpts from the Fathers (mostly on Sirach and Wisdom). Sirach, Baruch, the additions to Daniel, the Prayer of Manasseh and 1–2 Maccabees are in Wace's second volume, whose scans need to be read by OCR again before they can be used. That is planned.
 
-The spectrum has limits too. Five of the seven are Protestant, and there is no open modern Catholic or Orthodox commentary we could include. The Fathers and the Catena are the voices Catholic and Orthodox readers will recognise as their own.
+The spectrum has limits too. Six of the eight are Protestant or Anglican, and there is no open modern Catholic or Orthodox commentary we could include. The Fathers and the Catena are the voices Catholic and Orthodox readers will recognise as their own.
 
 ### Reading them well
 
@@ -251,7 +262,7 @@ The spectrum has limits too. Five of the seven are Protestant, and there is no o
 
 ### How they are attached to verses
 
-All seven number verses the English way, which matches the reader's Standard numbering almost everywhere. Notes are attached to the Standard verses they cover. A note on a passage (Tyndale often comments on a whole section, and Keil & Delitzsch on several verses at once) appears on every verse in it. Translation Notes are also tied to the Hebrew or Greek words they quote. Those links were made by matching the quoted words against the WLC and SBLGNT: 100% of the Hebrew notes and 99.6% of the Greek notes found their words. Where a Greek note's words aren't in the SBLGNT, the note stays on its verse. Where Hebrew numbering differs (English Jonah 1:17 is Hebrew Jonah 2:1), the link still points to the right Hebrew words.
+All eight number verses the English way (Wace by the King James Apocrypha's numbering, which the reader converts), which matches the reader's Standard numbering almost everywhere. Notes are attached to the Standard verses they cover. A note on a passage (Tyndale often comments on a whole section, and Keil & Delitzsch on several verses at once) appears on every verse in it. Translation Notes are also tied to the Hebrew or Greek words they quote. Those links were made by matching the quoted words against the WLC and SBLGNT: 100% of the Hebrew notes and 99.6% of the Greek notes found their words. Where a Greek note's words aren't in the SBLGNT, the note stays on its verse. Where Hebrew numbering differs (English Jonah 1:17 is Hebrew Jonah 2:1), the link still points to the right Hebrew words.
 
 ## A checklist before you rely on something
 
@@ -269,7 +280,7 @@ The app is meant for serious reading, and it tries hard to say where its data is
 | Hebrew–Greek equivalents | statistics over aligned verses | a lead to follow up |
 | Cross-references (OpenBible.info) | crowd-sourced, ranked by votes | a starting point |
 | Lexicons | public-domain classics, 1889–1940 | valuable, dated — compare with a modern lexicon |
-| Commentaries | seven voices, 2nd–21st century | voices to weigh, not authorities; Keil & Delitzsch's Hebrew is unreliable in this edition |
+| Commentaries | eight voices, 2nd–21st century | voices to weigh, not authorities; Keil & Delitzsch's Hebrew is unreliable in this edition |
 | Language notes linked to words | quotes matched to the WLC/SBLGNT by the build | high for Hebrew; a few Greek notes only partly match |
 
 ## Further reading

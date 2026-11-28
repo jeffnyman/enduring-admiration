@@ -36,6 +36,12 @@ async function Intro({ params }: { params: PageProps<"/intro/[book]">["params"] 
           <p className="mb-3 text-xs italic text-stone-500">
             {g.tradition} · {g.written}
           </p>
+          {g.id === "wace" && (
+            <p className="mb-3 rounded bg-amber-50 p-2 text-xs text-amber-900 dark:bg-amber-950 dark:text-amber-200">
+              Made by OCR from scans of the 1888 printing, so it may contain errors. [Greek] and [Hebrew] mark words the
+              scan didn&apos;t capture.
+            </p>
+          )}
           <div className="space-y-6">
             {g.entries.map((e) => (
               <article key={e.id}>

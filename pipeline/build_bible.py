@@ -18,6 +18,7 @@ Usage:  .venv/bin/python pipeline/build_bible.py      (writes data/build_report.
 """
 import bisect
 import difflib
+import hashlib
 import io
 import json
 import re
@@ -741,7 +742,8 @@ def load_commentaries(con, data, report):
                + C.keil_delitzsch(data["crosswire-kd"], kjv, stats)
                + C.sword_commentary(data["crosswire-mhc"], kjv, "henry", stats)
                + C.sword_commentary(data["crosswire-clarke"], kjv, "clarke", stats)
-               + C.church_fathers(data["hcf-commentaries"], fathers_allowlist(), stats))
+               + C.church_fathers(data["hcf-commentaries"], fathers_allowlist(), stats)
+               + C.wace(wace_data(con), S.KJVA_MAP, stats))
     con.executemany("INSERT INTO commentary VALUES (:id,:source_id,:title,:short_title,:author,:written,"
                     ":tradition,:description,:sort)", [dict(c, sort=i) for i, c in enumerate(C.COMMENTARIES)])
     ids = defaultdict(list)
@@ -771,7 +773,7 @@ def load_commentaries(con, data, report):
 
     rows, refs, keep = [], [], []
     for e in entries:
-        spans = [s for s in (resolve(r) for r in e.refs) if s]
+        spans = e.spans or [s for s in (resolve(r) for r in e.refs) if s]
         if not spans:
             stats[f"{e.commentary}: reference not in Standard numbering (skipped)"] += 1
             continue
@@ -812,6 +814,26 @@ def load_commentaries(con, data, report):
     con.executemany("INSERT OR IGNORE INTO commentary_word VALUES (?,?)", links)
     report["commentary"] = dict(stats)
     report["t_commentary"] = time.time() - t0
+
+
+WACE = HERE / "wace" / "wace_vol1.json"
+
+
+def wace_data(con):
+    """The committed Wace volume 1 notes (pipeline/curate_wace.py), recorded as a source."""
+    raw = WACE.read_bytes()
+    data = json.loads(raw)
+    con.execute("INSERT INTO source VALUES (?,?,?,?,?,?,?,?)", (
+        "wace-vol1", "Wace (ed.), The Holy Bible ... Apocrypha, vol. 1 (1888): OCR of the University of Toronto scan, "
+        "parsed by pipeline/curate_wace.py",
+        "https://archive.org/details/holybibleaccordi01waceuoft",
+        next(f["sha256"] for f in data["source"]["files"] if "hocr.leaves" in f["name"]), "Public Domain",
+        "Henry Wace (ed.), The Holy Bible according to the Authorized Version, with an Explanatory and Critical "
+        "Commentary: Apocrypha, vol. 1 (London: John Murray, 1888), public domain. Text from the University of "
+        "Toronto scan on archive.org by OCR, cleaned by this project's pipeline; it may contain errors, and "
+        "[Greek]/[Hebrew] mark words the scan didn't capture.",
+        hashlib.sha256(raw).hexdigest(), S.now()))
+    return data
 
 
 def fathers_allowlist():
@@ -1295,7 +1317,7 @@ def verify(con, report):
     say(f"- {cs}")
     per = dict(q("SELECT commentary_id, COUNT(*) FROM commentary_entry GROUP BY 1"))
     for cid, least in (("tyndale", 17000), ("uw", 90000), ("catena", 800), ("kd", 8500), ("henry", 5000),
-                       ("clarke", 20000), ("fathers", 21000)):
+                       ("clarke", 20000), ("fathers", 21000), ("wace", 3700)):
         check(per.get(cid, 0) >= least, f"{cid}: {per.get(cid, 0)} entries (expected {least}+)")
     skipped = sum(v for k, v in cs.items() if "skipped" in k)
     check(skipped <= 0.005 * sum(per.values()), f"references outside Standard numbering: {skipped}")
@@ -1317,7 +1339,9 @@ def verify(con, report):
                               ("JHN", 1, 1, {"fathers", "catena", "henry", "clarke", "tyndale", "uw"}),
                               ("JON", 1, 17, {"tyndale", "uw", "kd", "henry", "clarke"}),
                               ("PSA", 23, 1, {"tyndale", "uw", "kd", "henry", "clarke", "fathers"}),
-                              ("SIR", 10, 9, {"fathers"}), ("WIS", 7, 26, {"fathers"})):
+                              ("SIR", 10, 9, {"fathers"}), ("WIS", 7, 26, {"fathers", "wace"}),
+                              ("TOB", 5, 3, {"wace"}), ("JDT", 8, 1, {"wace"}), ("1ES", 3, 1, {"wace"}),
+                              ("ESG", 13, 9, {"wace"}), ("2ES", 7, 60, {"wace"}), ("2ES", 7, 111, {"wace"})):
         cid = S.canon_verse_id(book, ch, v)
         got = {r[0] for r in q("""SELECT DISTINCT e.commentary_id FROM commentary_ref r JOIN commentary_entry e
                                   ON e.id = r.entry_id WHERE r.start_canon <= ? AND r.end_canon >= ?
@@ -1328,6 +1352,16 @@ def verify(con, report):
                JOIN verse v ON v.id = t.verse_id JOIN commentary_ref r ON r.entry_id = w.entry_id
                WHERE r.start_canon = ? AND v.edition_id = 'WLC'""", S.canon_verse_id("JON", 1, 17))
     check(heb == [(2, 1)], f"Jonah 1:17 language notes link to WLC Jonah 2:1 (got {heb})")
+    wace_books = dict(q("SELECT book_id, COUNT(*) FROM commentary_entry WHERE commentary_id = 'wace' GROUP BY 1"))
+    check(all(wace_books.get(b, 0) >= n for b, n in (("1ES", 400), ("2ES", 400), ("TOB", 300), ("JDT", 900),
+                                                       ("ESG", 120), ("WIS", 1200))),
+          f"Wace volume 1 notes for each book: {wace_books}")
+    wskip = cs.get("wace: note without a usable verse (skipped)", 0)
+    check(wskip <= 0.01 * sum(wace_books.values()), f"Wace notes whose verse couldn't be mapped: {wskip}")
+    frag = q("""SELECT MIN(r.start_canon), MAX(r.end_canon) FROM commentary_ref r JOIN commentary_entry e ON e.id = r.entry_id
+                WHERE e.commentary_id = 'wace' AND e.title = 'On the missing fragment'""")[0]
+    check(frag[0] and frag[0] >= S.canon_verse_id("2ES", 7, 36) and frag[1] <= S.canon_verse_id("2ES", 7, 105),
+          f"Wace's notes on the 2 Esdras missing fragment sit on Standard 7:36-105 ({frag})")
     say(f"- (info) unfoldingWord notes marked as translation technique (hidden by default): "
         f"{q('SELECT COUNT(*) FROM commentary_entry WHERE minor = 1')[0][0]}")
 
