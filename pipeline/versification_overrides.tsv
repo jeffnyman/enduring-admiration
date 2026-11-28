@@ -76,3 +76,11 @@ WEB	ESG	4:18-28	ESG 13:8-18	WEB Greek Esther 4:18-47 = Addition C
 WEB	ESG	4:29-47	ESG 14:1-19	WEB Greek Esther 4:18-47 = Addition C
 WEB	ESG	8:12	EST 8:12	WEB Greek Esther 8:12 is the plain verse
 WEB	ESG	8:13	ESG 16:1-24; EST 8:13	WEB Greek Esther 8:13 includes Addition E
+
+# 2 Esdras 7: Standard numbering follows the NRSV, which prints the "missing fragment" (found by
+# Bensly in 1875; absent from the KJV) as 7:36-105 and the KJV's 7:36-70 as 7:106-140. The WEB is
+# numbered the same way. TVTMS keeps KJV numbering for this chapter and only partly applies its
+# rule for Bibles that have the fragment, which put two WEB verses on each of Standard 7:38-70.
+# (The King James Apocrypha's 7:36-70, used by Wace's commentary, is mapped to 7:106-140 in
+# build_bible.kjva_maps.)
+WEB	2ES	7:36-140	7:36-140	WEB 2 Esdras 7 = NRSV numbering, with the missing fragment as 7:36-105

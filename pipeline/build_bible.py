@@ -171,6 +171,11 @@ def sources():
                     "dedication), from the Ante-Nicene Fathers and Nicene and Post-Nicene Fathers, ed. Philip "
                     "Schaff, public domain. Only excerpts whose words were matched against Schaff's text are "
                     "included (pipeline/curate_fathers.py).")
+    src["ebible-kjva"] = dict(
+        title="King James Version with Apocrypha, USFM (used only for the Apocrypha's verse numbering, which "
+              "Wace's commentary follows)",
+        url="https://ebible.org/Scriptures/eng-kjv_usfm.zip", file="eng-kjv_usfm.zip", version=None,
+        license="Public Domain", attribution="King James Version with Apocrypha, eBible.org (public domain)")
     src["ebible-kjv"] = dict(
         title="King James Version, USFM (used only for the KJV verse counts that index the K&D module)",
         url="https://ebible.org/Scriptures/eng-kjv2006_usfm.zip", file="eng-kjv2006_usfm.zip", version=None,
@@ -326,6 +331,34 @@ def correct_swete_ocr(units, report):
                     t["ocr_original"], t["surface"], t["surface_norm"] = t["surface"], new, target
                     t["tag"], t["tag_status"] = {"lemma": lemma, "code": code, "src": "morpheus"}, "inferred"
     report["ocr_fixed"], report["ocr_skipped_orthographic"] = fixed, skipped_ortho
+
+
+KJVA_BOOKS = ("1ES", "2ES", "TOB", "JDT", "WIS", "SIR", "BAR", "S3Y", "SUS", "BEL", "MAN", "1MA", "2MA")
+
+
+def kjva_maps(data, rules, report):
+    """{book: {(ch, v): [Standard ids]}} for the King James Apocrypha, from TVTMS evaluated on the
+    KJV's own verse inventory (as for every edition). The KJV's 'Rest of Esther' (10:4-16:24) is
+    numbered exactly like Standard Greek Esther (ESG), so it maps one to one."""
+    from bibleingest.fetch import zip_member
+    out, stats = {}, {}
+    for book in KJVA_BOOKS:
+        inv = S.inv_usfm(zip_member(data["ebible-kjva"], f"{book}eng-kjv.usfm"), book)
+        m, _rep = tvtms.map_edition(rules, inv, book, ("Eng-KJV", "Eng-NRSV", "AllBibles"))
+        out[book] = {(int(ch), v): sorted({S.canon_verse_id(r.book, int(r.ch), r.v) for r, *_ in targets})
+                     for (ch, v, _part), targets in m.items() if targets}
+        moved = sum(1 for (ch, v), ids in out[book].items() if ids != [S.canon_verse_id(book, ch, v)])
+        stats[book] = {"verses": len(out[book]), "renumbered": moved}
+    # The KJV lacks the 'missing fragment' of 2 Esdras 7 (NRSV 7:36-105), so its 7:36-70 are the
+    # NRSV's (and Standard's) 7:106-140 (see versification_overrides.tsv)
+    for v in range(36, 71):
+        out["2ES"][(7, v)] = [S.canon_verse_id("2ES", 7, v + 70)]
+    esg = S.inv_usfm(zip_member(data["ebible-kjva"], "ESGeng-kjv.usfm"), "ESG")
+    out["ESG"] = {(int(ch), v): [S.canon_verse_id("ESG", int(ch), v)]
+                  for (b, ch), vs in esg.verses.items() for v in vs}
+    stats["ESG"] = {"verses": len(out["ESG"]), "renumbered": 0}
+    report["kjva_map"] = stats
+    return out
 
 
 def rule_book(book):
@@ -523,6 +556,8 @@ def build(report):
         S.MAPS[(edition, book)], report["tvtms"][(edition, book)] = tvtms.map_edition(
             rules, view, rb, prefer[edition])
     tvtms.load_overrides(S.OVERRIDES, S.MAPS, report)
+    # King James Apocrypha numbering (used by Wace's commentary) -> Standard, by the same rules
+    S.KJVA_MAP = kjva_maps(data, rules, report)
     # Esther Additions C-F: Brenton merges verses, so TVTMS's positional mapping drifts; Swete
     # numbers each addition verse explicitly (TVTMS A-F table overrides) -> align Brenton to Swete.
     align_by_text(words, report, "LXX-BRENTON", "LXX-SWETE", "ESG",
@@ -1089,6 +1124,29 @@ def verify(con, report):
     say(f"- canonical verses: {tot}")
     say(f"- (info) books where WEB covers <97% or the original language <90% of Standard verses "
         f"({len(low)}): " + "; ".join(low[:25]))
+
+    # Two whole verses of one book landing on the same Standard verse as 'identical'/'renumbered'
+    # means a rule didn't fire and a verse kept its own number on the wrong row (as 2 Esdras 7 did).
+    # Multi-verse Hebrew psalm titles (Standard verse 0) are legitimate.
+    clash = q("""SELECT v.edition_id, v.book_id, cv.chapter, cv.verse, COUNT(DISTINCT v.id) FROM verse_map m
+                   JOIN verse v ON v.id = m.verse_id JOIN canon_verse cv ON cv.id = m.canon_verse_id
+                   WHERE m.relation IN ('identical', 'renumbered') AND v.part = '' AND cv.verse > 0
+                   GROUP BY v.edition_id, v.book_id, m.canon_verse_id HAVING COUNT(DISTINCT v.id) > 1""")
+    core = [c for c in clash if not c[0].startswith("LXX")]
+    check(not core, f"WEB/WLC/SBLGNT: no Standard verse gets two whole verses of one book ({len(core)}) {core[:6]}")
+    lxx = Counter(f"{c[0]} {c[1]}" for c in clash if c[0].startswith("LXX"))
+    say(f"- (known issue) Septuagint verses where a TVTMS rule didn't fire, so a verse sits on the wrong "
+        f"Standard row: {sum(lxx.values())} {dict(lxx)}")
+    e2 = q("""SELECT v.verse, cv.verse FROM verse v JOIN verse_map m ON m.verse_id = v.id
+              JOIN canon_verse cv ON cv.id = m.canon_verse_id
+              WHERE v.edition_id = 'WEB' AND v.book_id = '2ES' AND v.chapter = 7 AND v.verse IN (36, 105, 106, 140)""")
+    check(sorted(e2) == [(36, 36), (105, 105), (106, 106), (140, 140)],
+          f"2 Esdras 7 follows the NRSV, with the missing fragment as 7:36-105 (WEB -> Standard: {sorted(e2)})")
+    k = S.KJVA_MAP["2ES"].get((7, 36))
+    check(k == [S.canon_verse_id("2ES", 7, 106)], f"King James 2 Esdras 7:36 -> Standard 7:106 (got {k})")
+    tob = S.KJVA_MAP["TOB"].get((7, 18))
+    check(tob == [S.canon_verse_id("TOB", 7, 16)], f"King James Tobit 7:18 -> Standard 7:16 (got {tob})")
+    say(f"- (info) King James Apocrypha -> Standard: {report.get('kjva_map')}")
 
     say("\n## 4. Swete vs Brenton by Standard reference (same Greek tradition: should agree)")
     sim = lambda a, b: difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
