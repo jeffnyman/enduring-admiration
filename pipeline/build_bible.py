@@ -546,7 +546,7 @@ def build(report):
     plan += [("LXX-SWETE-OG", abbr, target) for abbr, target in OLD_GREEK.items()]
     for edition, abbr, target in plan:
         tei = swete.book_text(data["f1k-swete"][abbr].decode("utf-8"), report["swete_log"],
-                              swete.LABEL_FIXES.get(abbr))
+                              swete.LABEL_FIXES.get(abbr), swete.APPARATUS_LEAKS.get(abbr))
         rows = list(swete.morph_rows(data["qf-lxx-morph"][abbr].decode("utf-8")))
         index = swete.book_index(rows)
         rows_by_ch = defaultdict(list)
@@ -1391,6 +1391,20 @@ def verify(con, report):
                          WHERE v.edition_id=? AND {where}""", lex, ed)[0]
         check(hit / tot >= need, f"{ed} words with a {lex} entry: {hit}/{tot} ({hit / tot:.1%})")
     say(f"- (info) Swete cleanup: {dict(report['swete_log'])}")
+    # transcription artefacts that must not reach the reader: verse numbers (Greek numerals are
+    # letters, so a digit is never text), code-point escapes, and leftover apparatus (its sigla,
+    # a lone 'A' for Codex Alexandrinus, between readings)
+    junk = q("""SELECT v.book_id || ' ' || v.chapter || ':' || v.verse FROM verse v
+                WHERE v.edition_id LIKE 'LXX-SWETE%' AND (v.text GLOB '*[0-9]*' OR v.text LIKE '%U+%'
+                   OR v.text GLOB '*[⁰¹²³⁴⁵⁶⁷⁸⁹]*')""")
+    check(not junk, f"Swete: no verse shows a verse number, superscript or 'U+' escape ({len(junk)}) "
+          f"{[r[0] for r in junk[:10]]}")
+    sigla = q("""SELECT v.book_id || ' ' || v.chapter || ':' || v.verse, COUNT(*) FROM token t
+                 JOIN verse v ON v.id = t.verse_id WHERE v.edition_id LIKE 'LXX-SWETE%'
+                 AND t.surface IN ('Α', 'A') GROUP BY v.id HAVING COUNT(*) >= 3""")
+    check(not sigla, f"Swete: no verse holds apparatus (3+ lone 'A' sigla) ({len(sigla)}) {sigla[:10]}")
+    stale = report["swete_log"].get("APPARATUS_LEAKS rule that no longer matches", 0)
+    check(not stale, f"every APPARATUS_LEAKS rule still matches its verse ({stale} don't)")
 
     say("\n## 7. Glosses and Hebrew-Greek equivalents")
     # Ketiv words are excluded: TAHOT glosses the Qere (what is read) and the Qere token carries it

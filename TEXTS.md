@@ -73,6 +73,8 @@ Two parts of the Greek Old Testament data are made by machine, and you should tr
 
    That last test matters. Vaticanus spells some words in ways a modern editor would "fix", and those spellings are real evidence, not errors. On this basis 1,636 words were corrected, and 248 candidates were left alone because they looked like Vaticanus spelling. Every corrected word keeps its original transcription, and the word drawer shows it.
 
+   The transcription also has layout debris, which is removed: verse numbers left in the text (where one marks a verse break the transcription missed, the break is restored), characters written as code points, and in three verses (Judges 18:8, 1 Kingdoms 11:11 and 4 Kingdoms 23:31) part of Swete's footnoted apparatus of Codex A readings that had slipped into the verse. Where that apparatus displaced words, as in 4 Kingdoms 23:31, whose opening clause the transcription lacks, nothing is supplied. The verse shows what the source has.
+
 The Septuagint gloss line is different from the Hebrew and New Testament ones. No in-context English glossing of the LXX exists under an open license, so the Greek OT glosses are short **dictionary** glosses from LSJ, shown in *italics* to mark the difference. They tell you what a word can mean, not what it means here.
 
 ### Books that exist in two Greek forms

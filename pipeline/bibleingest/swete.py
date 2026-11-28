@@ -43,8 +43,26 @@ LABEL_FIXES = {
     "Jdt": {(9, "19"): "14"},          # Judith 9 ends at 14; the last verse is labelled 19
 }
 
+# Swete's critical apparatus that the transcription left in the verse text, outside any <note>:
+# {abbr: {(chapter, verse number label): [(regex, replacement), ...]}}, applied to the verse's
+# text. Only apparatus (variant readings of Codex A, in Swete's 'lemma] reading A |' notation)
+# is removed; nothing is added except where noted. The patterns avoid spelling out Greek words
+# (the transcription's accents are oxia, U+1F71..., not the tonos most keyboards type).
+APPARATUS_LEAKS = {
+    # Judges 18:8: the footnote for 17:13-18:8 runs into the verse between its last words; the
+    # transcription also reads 'Τί' as 'Tt' (Brenton: 'τί ὑμεῖς κάθησθε').
+    "Judg": {(18, "8"): [(r"\bTt\b.*\bΑ\s+(?=\S+\s+\S+\s*;\s*$)", "T\u1f77 ")]},
+    # 4 Kingdoms (2 Kings) 23:31: three apparatus entries stand where the verse's opening clause
+    # should be; that clause is missing from the transcription and is not supplied here.
+    "4Kgdms": {(23, "31"): [(r"^.*\][^\]]*?\bA\b\s*", "")]},
+    # 1 Kingdoms (1 Samuel) 11:11: Codex A's readings for chapter 11 (from the roman 'XI' to the
+    # footnote) sit inside the verse; the word they interrupt is left as the transcription has it.
+    "1Kgdms": {(11, "11"): [(r"\bXI\b.*\bΑ\s+Α\s*", "")]},
+}
 
-def book_text(xml: str, log: Counter | None = None, fixes: dict | None = None) -> dict:
+
+def book_text(xml: str, log: Counter | None = None, fixes: dict | None = None,
+              leaks: dict | None = None) -> dict:
     """{chapter_key: {(verse, part): text}} in document order. chapter_key is an int,
     or the TEI label for non-numeric chapters ('prologue', 'iva'). Verse 'n' values like
     '7a' become (7, 'a'); the transcription typo '1a1' (between 10a and 12a) becomes (11, 'a')."""
@@ -93,7 +111,14 @@ def book_text(xml: str, log: Counter | None = None, fixes: dict | None = None) -
                     log["transposed verse numbers repaired"] += 1
             parts = []
             _walk(v, parts)
-            verses[(vn, part)] = "".join(parts)
+            text = "".join(parts)
+            for pattern, repl in (leaks or {}).get((key, v.get("n", "")), []):
+                text, n = re.subn(pattern, repl, text, count=1, flags=re.S)
+                if log is not None:
+                    log["apparatus left in the text removed (APPARATUS_LEAKS)"] += n
+                    if not n:
+                        log["APPARATUS_LEAKS rule that no longer matches"] += 1
+            verses[(vn, part)] = text
     return out
 
 
@@ -110,11 +135,17 @@ def clean_chapter(raw: dict, log: Counter):
     verses: dict = {}
     for (vnum, part) in raw:
         text = raw[(vnum, part)]
-        # alternative numbering in parentheses: (⁶) (23) -> drop
-        text, n = re.subn(r"\(\s*[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+\s*\)", " ", text)
+        # characters the transcription writes as code points ('ἱερεύU+03F2', lunate sigma)
+        text, n = re.subn(r"U\+([0-9A-Fa-f]{4})", lambda m: chr(int(m[1], 16)), text)
+        log["U+ escapes decoded"] += n
+        # lunate sigma -> the ordinary sigma the rest of the text uses (final form at word end)
+        text = re.sub(r"[ϲϹ](?![^\W\d_])", lambda m: "ς" if m[0] == "ϲ" else "Σ", text)
+        text = text.replace("ϲ", "σ").replace("Ϲ", "Σ")
+        # alternative numbering in parentheses: (⁶) (23) (5,6) (17b-19), or left unclosed: (2 -> drop
+        text, n = re.subn(r"\(\s*[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+[a-z]?(?:\s*[,–-]\s*[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+[a-z]?)*\s*\)?", " ", text)
         log["alt-numbering removed"] += n
-        # words glued by punctuation ('πόλιν,καὶ', 'τέταρτος.²⁴Οζειὴλ'): split after the mark
-        text, n = re.subn(r"(?<=[^\W\d_])([,.·;—])(?=[^\W\d_]|[⁰¹²³⁴⁵⁶⁷⁸⁹])", r"\1 ", text)
+        # words glued by punctuation ('πόλιν,καὶ', 'τέταρτος.²⁴Οζειὴλ', 'ἡμῖν;43'): split after the mark
+        text, n = re.subn(r"(?<=[^\W\d_])([,.·;—;·])(?=[^\W\d_]|[0-9⁰¹²³⁴⁵⁶⁷⁸⁹])", r"\1 ", text)
         log["glued words split"] += n
         # section / pilcrow / bullet marks, stray backslashes
         text, n = re.subn(r"[§¶•|*\\]", " ", text)
@@ -129,16 +160,19 @@ def clean_chapter(raw: dict, log: Counter):
         cur = (vnum, part)
         verses.setdefault(cur, [])
         for chunk in text.split():
-            # bare superscript verse number = verse break missed in transcription
-            m = re.match(r"^([⁰¹²³⁴⁵⁶⁷⁸⁹]+)(.*)$", chunk)
+            # a verse number in the text (plain or superscript digits; Greek numerals are letters)
+            m = re.match(r"^([0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+)(.*)$", chunk)
             if m:
-                new = int(m.group(1).translate(SUP))
-                if not part and new == cur[0] + 1 and (new, "") not in raw:
-                    cur = (new, "")
+                digits = m.group(1).translate(SUP)
+                new = int(digits)
+                if cur == (vnum, part) and not verses[cur] and str(vnum).endswith(digits):
+                    log["verse's own number removed"] += 1      # '8λεγέτωσαν' at 13:8, '0' at 3:60
+                elif not part and new == cur[0] + 1 and (new, "") not in raw:
+                    cur = (new, "")                             # verse break missed in transcription
                     verses.setdefault(cur, [])
                     log["missed verse breaks restored"] += 1
                 else:
-                    log["stray superscripts removed"] += 1
+                    log["stray verse numbers removed"] += 1
                 chunk = m.group(2)
                 if not chunk:
                     continue
@@ -148,9 +182,18 @@ def clean_chapter(raw: dict, log: Counter):
             # apostrophe + l/1/i read for capital iota with breathing: '’lσραὴλ' -> 'Ἰσραὴλ'
             chunk, n = re.subn(r"^[’ʼ'][l1i](?=[^\W\d_])", "Ἰ", chunk)
             log["iota-with-breathing repaired"] += n
-            # stray digits inside a word ('θρό9νου')
+            # stray digits inside a word ('θρό9νου') or glued to its end ('Κελμωναίους20')
             chunk, n = re.subn(r"(?<=[^\W\d_])\d+(?=[^\W\d_])", "", chunk)
             log["digits inside words removed"] += n
+            # any other number left on the word or its punctuation ('Κελμωναίους20', '·,23)',
+            # 'ᵃ³τίς'), with its ordinal mark or sub-verse letter; Greek numerals are letters
+            chunk, n = re.subn(r"[ᵃᵇᶜ]?[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+[ᵃᵇᶜ°]?", "", chunk)
+            log["stray verse numbers removed"] += n
+            if n and not re.search(r"[^\W\d_]", chunk):
+                continue                            # nothing but the number's own punctuation
+            if n:                                   # punctuation the number left behind
+                chunk = re.sub(r"^[,.;·)]+(?=[^\W\d_])|\(\)", "", chunk)
+                chunk = re.sub(r"([^\w\s])[,()]+$", r"\1", chunk)
             lead, word, trail = split_punct(chunk)
             if not word:
                 if verses[cur]:
