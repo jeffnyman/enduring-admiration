@@ -159,8 +159,7 @@ book	note_id	page	kjv	problem	detail
 1ES	1ES-0508	69	9:13	lemma-not-found	making...tounderstand.
 1ES	1ES-0511	69	9:51	greek-replaced	part.
 1ES	1ES-A001	69	4:52	garbled-text	No satisfactory account of the number seventeen has been proposed. The best MSS. (A and B)
-1ES	1ES-intro	1		intro:garbled-refs	‘ticle, it is called the ‘Third Book of - Jras.’ This difference corresponds, in I main, t
-1ES	1ES-intro	1		intro:uncertain	Esdras’ is denoted the present Apoyphal Book, and by ‘Second of Esdras’ ur canonical Ezra 
+1ES	1ES-intro	1		intro:uncertain,garbled-refs	(] see name and position assigned to this book have varied at different times. In our Auth
 1ES	1ES-intro	1		intro:hebrew-replaced	1 How abrupt and unexpected the transition is, can hardly be understood, except by a trans
 1ES	1ES-intro	3		intro:garbled-text	tion it has hitherto-held. In the preface to his version of Esdras (Ezra) and Nehemiah, ad
 1ES	1ES-intro	4		intro:garbled-text	The decision of the Council of Trent on the subject was promulgated during the fourth sess
@@ -180,9 +179,9 @@ book	note_id	page	kjv	problem	detail
 1ES	1ES-intro	9		intro:uncertain	As for the short passage v. 1-6, that need not trouble us long. There is a Hebrew cast of 
 1ES	1ES-intro	9		intro:garbled-text	2 This is pointed out by Fritzsche, who instances the expression μετ᾽ εἰρήνης, = piovia. r
 1ES	1ES-intro	11		intro:greek-replaced	4 iii, [Greek] yap δώσει Θεὸς ἔννυχον ἁγνὸν ὄνειρον. Καὶ τότε δὴ ναὺς πάλιν ἔσσεται, ὧς πά
+1ES	1ES-intro	11		intro:uncertain	But, in particular, an event related by Josephus as occurring about this time, or a little
 1ES	1ES-intro	12		intro:uncertain	‘Bell. Jud.’ vii. 10, [?] 4 (ad fix.), where the temple is said to have stood 343 years to
 1ES	1ES-intro	12		intro:uncertain	4 “Antiqgq.’ xiii. 3, § 1. The author of the art. ONIAS, City [?], in the “Dict. of the Bi
-1ES	1ES-intro	12		intro:uncertain	this we learn, that he had seen with regret the divisions growing up among his countrymen 
 1ES	1ES-intro	12		intro:greek-replaced	1 The language used should be noted: [Greek].’ xiii. 3, § I.
 1ES	1ES-intro	12		intro:greek-replaced,hebrew-replaced	2 This is the rendering of the A. V., except that the words in capitals embody the margina
 1ES	1ES-intro	12		intro:garbled-refs	3 μικρότερον δὲ καὶ πενιχρότερον. * Antiqq.’ xiii. 3, § 3. The account has to be combined 
@@ -191,6 +190,8 @@ book	note_id	page	kjv	problem	detail
 1ES	1ES-intro	14		intro:greek-replaced	* The peculiar word ἐκωθωνίζοντο, iv. 63, is noticed below. The use of it recalls the grea
 1ES	1ES-intro	14		intro:greek-replaced	1 Esdras ‘* Coele-Syria and Pheenicia” [Greek]; comp. viii. 23); the term used in Onias’s 
 1ES	1ES-intro	14		intro:uncertain	Authorities.—The chief of these have been cited in the Introduction, or will be found in t
+1ES	1ES-intro	15		intro:possible-footnote-in-text	* It has not been thought necessary to furnish such comparisons of numbers for the present
+1ES	1ES-intro	1		intro:possible-lost-drop-cap	(| see name and position assigned to this book have varied a
 1ES		16		possible-dropped-line	temple, city, and people are destroyed. 56
 1ES		18		possible-dropped-line	cir. 623 .
 1ES		18		possible-dropped-line	- - cir. 623.
@@ -658,28 +659,27 @@ TOB	TOB-intro	153		intro:garbled-text	1 Published separately by Reusch, ‘Libel
 TOB	TOB-intro	154		intro:greek-replaced	* He states that he also translated the three books of Solomon in three days (see Pref. in
 TOB	TOB-intro	154		intro:greek-replaced	(4) A Syriac Version is given in Walton’s Polyglott.! It is based upon two MSS., and follo
 TOB	TOB-intro	155		intro:greek-replaced	([Greek]) The second school, declining to consider the authenticity of any details matters
-TOB	TOB-intro	156		intro:uncertain	(A.D. 113) in the reign of Trajan. The country was soon after agitated by revolt while Med
-TOB	TOB-intro	156		intro:greek-replaced	] Gratz, [Greek] 137 &c. Kindly, or not unfriendly, feeling on the part of Hadrian could n
+TOB	TOB-intro	155		intro:uncertain	To Hitzig? the crucial passage indicative of date is xiv. 4, 5. He considers that the writ
+TOB	TOB-intro	156		intro:greek-replaced	1 €Vier apokryph. Biicher,’ p. 135. ? See the events in Gritz, ‘Geschichte d. Juden,’? iv.
 TOB	TOB-intro	156		intro:greek-replaced	Nebuchadnezzar. The language of [Greek] is that of well-known prophetic expectation; xXxil
-TOB	TOB-intro	157		intro:uncertain	1 *Etwas iiber d. Moral u. d. Abfassungzeit [?]. B. Tobias,’ pp. 19-21.
+TOB	TOB-intro	157		intro:uncertain	1 *Etwas iiber d. Moral u. d. Abfassungzeit [?]. B. Tobias,’ pp. 19-21. ? “Monatschrift,’ 
 TOB	TOB-intro	157		intro:uncertain	3 On fasting, see xii. [?] (note). Observe that the Vulgate alone mentions Sarah’s fasting
 TOB	TOB-intro	158		intro:greek-replaced	An examination of the language employed both by Tobit and Raphael will, perhaps, remove so
 TOB	TOB-intro	158		intro:uncertain	Historically, the view presented on both these points is that of the period to which so mu
+TOB	TOB-intro	159		intro:possible-footnote-in-text	2 Gratz, p. 4473 cp. his ‘Geschichte d. Juden,’? iii. pp. 120, 475-6. Preiss and Rosenthal
+TOB	TOB-intro	159		intro:greek-replaced,garbled-text	(1.) Lxternal evidence.—A large number of critics decide in favour of the 2nd or 1st centu
 TOB	TOB-intro	159		intro:uncertain	4 #.g. Vaihinger (Herzog, ‘R. E.’! s. 2. Tobias), czvc. Ist cent. B.c.; Herzfeld (‘Gesch. 
-TOB	TOB-intro	160		intro:uncertain	1 Written, according to many critics, between the Assyrian and Babylonian captivities. See
-TOB	TOB-intro	160		intro:greek-replaced	yp Pooh Te so [Greek]
+TOB	TOB-intro	160		intro:greek-replaced,uncertain	1 Written, according to many critics, between the Assyrian and Babylonian captivities. See
 TOB	TOB-intro	160		intro:greek-replaced	9 XXiv. 33. ay [Greek] I Sam. ii. 6. 9) Vil. 16, Vili. 2.
 TOB	TOB-intro	160		intro:greek-replaced,uncertain	2 Kings xix. 19. Vili. 17. [?] 39 Psalm xvii. 1 Bs Say [Greek]
 TOB	TOB-intro	160		intro:greek-replaced,uncertain	5 IXxxxvi. 15. 5» sty OF [Greek] 6. [Greek] »» CXXIX. 5. 3» ] Xia Le Prov. lil. I, 3, 4. [
-TOB	TOB-intro	160		intro:greek-replaced,garbled-text	gathered from the general tone of the narrative, and slight and unobtrusive indications. A
 TOB	TOB-intro	161		intro:hebrew-replaced	The Book Ecclesiasticus, a work composed in Palestine and originally written in Hebrew, [H
+TOB	TOB-intro	161		intro:uncertain	(2.) Tobit’s inculcation of almsgiving (p. 158) has been adduced as an indication of late 
 TOB	TOB-intro	161		intro:greek-replaced	‘Dictionary of the Bible,’ s. 7. Afpoc.—Vol. [Greek]
-TOB	TOB-intro	161		intro:uncertain	“deliverance” of which Ecclesiasticus (xl. 24) speaks throws light upon the “deliverance” 
 TOB	TOB-intro	161		intro:greek-replaced,garbled-refs	9 [Greek], 75 145) 172. Cp. LACClUSSa lye ans 5)5 xi, 4; SAVIO S6SaE 2}; [Greek] fife, lin
 TOB	TOB-intro	162		intro:uncertain	Most critics are agreed that the Book is didactic in character, but the difference of opin
 TOB	TOB-intro	162		intro:uncertain	* Pp. 114, 123. Cp. Milman, ‘Hist. of the Jews,’ ii. 427. ® ‘Gesch. d. V. I.’ iv. 233. I 6
-TOB	TOB-intro	162		intro:uncertain	prayer, fasting, almsgiving, and righteousness. On the other hand, a more general scope is
-TOB	TOB-intro	162		intro:uncertain	iysee Grimms): [?] tid.) we Lh. (ison) speyes
+TOB	TOB-intro	162		intro:uncertain	Was this in or out of Palestine? This is usually answered in accordance with the date and 
 TOB	TOB-intro	163		intro:uncertain	5 Cp. Westcott in ‘Dict. of the Bible,’ s. 7. Tobit (Book of), [?] 6; Lightfoot, * Apostol
 TOB	TOB-intro	163		intro:greek-replaced,uncertain	1 For the authorities which follow, see Westcott in ‘Dict. of the Bible,’ Book of Tobit; F
 TOB	TOB-intro	164		intro:uncertain	*R. E/”? [?] vi. 7. His preference for a Greek original is more strongly expressed in ‘Ges
@@ -700,13 +700,7 @@ TOB	TOB-intro	166		intro:uncertain	(v.) X. 5, οὐ μέλει μοι, τέκν�
 TOB	TOB-intro	167		intro:hebrew-replaced	(c) <Achiacharus (i. 21). The name can of course be put into Hebrew letters (7P*PS), but i
 TOB	TOB-intro	167		intro:uncertain	(a) The birthplace of Tobit (i. 2; see note) has always been a crux to critics. Three neig
 TOB	TOB-intro	167		intro:greek-replaced,uncertain	([Greek] Gee: note). Phe Greek text’ ([?] adds καὶ ἦλθον εἰς Καισάρειαν, ἣ ἐστι ἀπέναντι τ
-TOB	TOB-intro	168		intro:greek-replaced,garbled-text	(a) The fluctuations in the text of A (supported in its first half by a very literal Syria
-TOB	TOB-intro	168		intro:greek-replaced,uncertain	oe tel <— —ow = Sia [?] petal as os [Greek]
-TOB	TOB-intro	168		intro:greek-replaced	WY --. [Greek]:
-TOB	TOB-intro	168		intro:greek-replaced	a [Greek]
-TOB	TOB-intro	168		intro:uncertain	> n [?] oH [?] —58 Spe ae oy gs = +6
-TOB	TOB-intro	168		intro:greek-replaced	AS) fe! [Greek]
-TOB	TOB-intro	168		intro:greek-replaced	[Greek] Ors
+TOB	TOB-intro	168		intro:greek-replaced,uncertain,garbled-text	(a) The fluctuations in the text of A (supported in its first half by a very literal Syria
 TOB	TOB-intro	168		intro:greek-replaced	Se [Greek] (4) On internal grounds, however, Fritzsche and Néldeke unite in concluding tha
 TOB	TOB-intro	169		intro:uncertain	i. What are these texts? Some details have been given already (see Introduction, [?] II.);
 TOB	TOB-intro	169		intro:hebrew-replaced,uncertain	(a) Gratz (p. 387) does not consider the Bodleian Chaldee an original text at all, but an 
@@ -722,36 +716,41 @@ TOB	TOB-intro	172		intro:uncertain	(2.) The teaching of the Apocrypha is a devel
 TOB	TOB-intro	173		intro:uncertain	1 Cp. Delitzsch “5. 2. ENGEL in Riehm’s “[?]. W. B.,’ and the Excursus on Angelology in th
 TOB	TOB-intro	173		intro:greek-replaced,uncertain	[Greek] Halévy, ‘Documents religieux de l’Assyrie et de la Babylonie,’ p. 19. Cp. also the
 TOB	TOB-intro	173		intro:greek-replaced	* Lenormant, pp.17, 18; Halé. 19, 20 one » Pp. 17, 10; [Greek]. 10;.20;
-TOB	TOB-intro	173		intro:greek-replaced	(4.) Among Pseudepigraphic writings which are of value in the history of the development o
+TOB	TOB-intro	173		intro:possible-footnote-in-text	* Lenormant, pp.17, 18; Halé. 19, 20 one » Pp. 17, 10; [Greek]. 10;.20;
+TOB	TOB-intro	173		intro:possible-footnote-in-text	5 Halévy, p. 83. § Tbid., pp. 36, 41. (Assyr. Allat), Tourtak, Announa-ge, Davkina, the Su
+TOB	TOB-intro	173		intro:greek-replaced	Curiously enough, a cognate title “prince of fire” is found assigned to Gabriel. An inscri
 TOB	TOB-intro	174		intro:uncertain	1 Ch. xiv. Cp. with Dan. vii. [?], 10, and Part II. § 3 of this Excursus.
 TOB	TOB-intro	174		intro:greek-replaced	3 Ch, Ixxxvii. 2. [Greek].
 TOB	TOB-intro	174		intro:uncertain	* Syncellus, quoting in his Chronography the fragments of the Greek ‘Enoch,’ gives twice t
 TOB	TOB-intro	174		intro:uncertain	2 See ch. xxxvii. I and Dillmann’s note. J City ibe, SN @hiaps. xxx1X. 57x. 5. ppm 3 [?]. 
 TOB	TOB-intro	175		intro:greek-replaced,uncertain	God is conceived as more and more isolated, “the Only One in His world” OY 1)" [?] His sph
+TOB	TOB-intro	175		intro:possible-footnote-in-text	2 Circa A.D. 81-96. Cp. Schiirer, ii.? p. 657. In iv. 36 the name Uriel is replaced in som
 TOB	TOB-intro	175		intro:uncertain	‘Neuhebrdisches u. Chaldaisches Worterbuch ib. die Talmudim [?]. Midraschim,’ s. 27.
 TOB	TOB-intro	175		intro:uncertain	From amongst this “family of God” stand forward prominently certain classes and chiefs. In
 TOB	TOB-intro	175		intro:greek-replaced,uncertain,garbled-refs	1 Brecher, pp. 12, 13. The later Jewish theology environs God with at least 90,000 myriads
 TOB	TOB-intro	176		intro:greek-replaced	3 Brecher, [Greek]
 TOB	TOB-intro	176		intro:garbled-text	2 Cp. for what follows, Halévy, pp. 55 &c., 83 &c.; Lenormant, ‘La Magie,’ p. 3 &c.; Jense
-TOB	TOB-intro	177		intro:greek-replaced	king.” They attack kings and men, though they are defeated by the good deities.* Another t
-TOB	TOB-intro	177		intro:garbled-text	pollution.” 2 Of the means employed to expel them, that of fire and of smoke caused by ing
-TOB	TOB-intro	177		intro:garbled-text	injicitur, Flamma comburens comburit (eam),... Sicut lana caprina ista carpitur et in igne
-TOB	TOB-intro	177		intro:garbled-text	injicitur, Flamma comburens comburit (eam)... Morbus, qui in corpore meo, carne mea,
-TOB	TOB-intro	177		intro:hebrew-replaced,uncertain	away immediately.” [?] As a substitute for lamb’s wool, a kid’s skin might be used. Someti
+TOB	TOB-intro	177		intro:greek-replaced	All these seven are the agents of An, the king.” They attack kings and men, though they ar
+TOB	TOB-intro	177		intro:garbled-text	May the spirits of heaven remember, may the spirits of earth remember.” The indication her
+TOB	TOB-intro	177		intro:hebrew-replaced,uncertain	Bind it round the neck of the sick man. The demon in the body of that man will go away imm
 TOB	TOB-intro	178		intro:garbled-text	A rough kind of hierarchy is to be traced in Accadian and Assyrian demonology,® and classe
 TOB	TOB-intro	178		intro:greek-replaced	7 See above, Part I., [Greek],
+TOB	TOB-intro	178		intro:possible-footnote-in-text	1 Ch. vi. This interpretation of Gen. vi. I &c. is found in Philo, ‘De Gig.’ i. 2; Josephu
 TOB	TOB-intro	178		intro:hebrew-replaced,uncertain	2 [?] or [Hebrew] (see Buxtorf, ‘Lex. Chald. et Talm.’s. 2.), the Samgasai of the Targ. of
 TOB	TOB-intro	178		intro:garbled-refs	7 Cp. Oecehler,. ‘Theology of the O. T.’ §§ 140, 201. Schultz,* pp. 437, 608. Griinbaum, ‘
-TOB	TOB-intro	179		intro:greek-replaced	[Greek]:
-TOB	TOB-intro	179		intro:greek-replaced	[Greek] The subject is very obscure. See ch. xvi. and the notes of Dillmann and Schodde,
+TOB	TOB-intro	179		intro:greek-replaced	In the ‘Parables’ the presentment of demonology, if not dissimilar,® is less detailed, and
+TOB	TOB-intro	179		intro:possible-footnote-in-text	3 Ch. Ixxxviii. Cp. ch. Ixxxvi. Commentators are agreed that in these chapters the binder 
+TOB	TOB-intro	179		intro:greek-replaced	[Greek] The subject is very obscure. See ch. xvi. and the notes of Dillmann and Schodde, b
 TOB	TOB-intro	179		intro:uncertain	1 Ch. xl. See above, Part I. [?] 4.
 TOB	TOB-intro	179		intro:greek-replaced	* ppd. Cp. Part I. § 5; Buxtorf’s and Levy’s Lexx. s. 2. It is the word given in their quo
 TOB	TOB-intro	179		intro:hebrew-replaced	6 [Hebrew] (κατήγοροΞ). τ NID JNO. Cp. Kohut, pp. 68, 69. The Rabbinic history of Abraham 
 TOB	TOB-intro	180		intro:uncertain	* Sometimes they were arranged into four classes; morning- spirits, mid - day - spirits, e
 TOB	TOB-intro	180		intro:greek-replaced	the attributes affirmed of the latter lend support to the assumption that Ashmedai as the 
+TOB	TOB-intro	180		intro:possible-footnote-in-text	1 Kohut, p. 80.
+TOB	TOB-intro	181		intro:possible-footnote-in-text	1 Shamir is variously represented to have been @ worm, a plant, and a mineral (Griinbaum, 
 TOB	TOB-intro	181		intro:uncertain	? The moor-cock, or, according to others, the lapwing or the eagle (Griinbaum, ‘Z. 4. [?].
-TOB	TOB-intro	181		intro:greek-replaced	[Greek] and 58; Weber, p. 166,
-TOB	TOB-intro	181		intro:hebrew-replaced	5. [Hebrew], Taw, ndpp. Mekalle. Two others, perhaps the most terrible, Abaddon and Maveth
+TOB	TOB-intro	181		intro:possible-footnote-in-text	* Solomon is said to have been ever afterwards afraid of demons (Griinbaum, ‘Z. d. D. M. G
+TOB	TOB-intro	181		intro:greek-replaced,hebrew-replaced	[Greek] and 58; Weber, p. 166, 5. [Hebrew], Taw, ndpp. Mekalle. Two others, perhaps the mo
 TOB	TOB-intro	181		intro:uncertain	1 [?] and nid.
 TOB	TOB-intro	181		intro:greek-replaced	4 Cp. Brecher, pp. 171, n. 89 (and Tobit ii. 10, note), 177; Griinbaum, ‘Z. [Greek]. M. G!
 TOB	TOB-intro	182		intro:garbled-text	(2) The second remedy is one based upon the imagined possibility of transferring disease o
@@ -1464,34 +1463,34 @@ JDT	JDT-0957	359	16:23	garbled-reference	But she increased more and more in hono
 JDT	JDT-0958	359	16:23	greek-replaced	an hundred and five years.
 JDT	JDT-0962	360	16:24	garbled-reference	she did distribute her goods.
 JDT	JDT-intro	241		intro:greek-replaced	Πολλαὶ γυναῖκες ἐνδυναμωθεῖσαι διὰ τῆς χάριτος τοῦ Θεοῦ ἐπετελέσαντο πολλὰ ἀνδρεῖα. ᾿Ιουδε
-JDT	JDT-intro	241		intro:uncertain	supply the historical narrative of a series of events which occurred in Palestine soon aft
-JDT	JDT-intro	241		intro:garbled-text	soton mbna dy) Pirgé Abéth, i. 2.)
+JDT	JDT-intro	241		intro:uncertain,garbled-text	ai BE Book of Judith professes to supply the historical narrative of a series of events wh
 JDT	JDT-intro	242		intro:greek-replaced,garbled-text	[Greek] ‘EBpator) [Greek]. Origen, therefore, had ascertained from the Jews that a Hebrew 
+JDT	JDT-intro	242		intro:possible-footnote-in-text	1 The Greek of the LXX. is the source of the Syriac and Old Latin versions.
 JDT	JDT-intro	242		intro:garbled-text	Volkmar is right in his remarks upon the value of Cod. 58, which presents many acute emend
 JDT	JDT-intro	242		intro:uncertain,garbled-text	1 He thus paraphrases the plain statement that the book was written in Chaldee: “Diess Buc
+JDT	JDT-intro	242		intro:possible-footnote-in-text	1 He thus paraphrases the plain statement that the book was written in Chaldee: “Diess Buc
 JDT	JDT-intro	243		intro:hebrew-replaced	1 This Chaldee version may even have been made from a Greek or Latin text; as appears to h
+JDT	JDT-intro	243		intro:possible-footnote-in-text	1 This Chaldee version may even have been made from a Greek or Latin text; as appears to h
 JDT	JDT-intro	244		intro:greek-replaced	I have said that the Greek of the LXX. —the oldest existing form of the narrative —is not 
 JDT	JDT-intro	244		intro:greek-replaced,uncertain	In spite of this, I should myself say, “especially in the Vulgate:” cf. notes at v. 13; [?
+JDT	JDT-intro	244		intro:possible-footnote-in-text	1 The writer, therefore, was a Palestinian, not an Alexandrian Jew; as is also indicated b
 JDT	JDT-intro	244		intro:uncertain	? An important point is the comparative infrequency of Greek partieles. Thus μὲν occurs bu
-JDT	JDT-intro	244		intro:garbled-text	Ewald wrote oracularly: “Von Philon oder Josephus eine Anspielung auf dieses Buch erwarten
+JDT	JDT-intro	244		intro:garbled-text	1 Volkmar urges that the book must be later than Domitian, as Josephus does not mention it
 JDT	JDT-intro	245		intro:greek-replaced,garbled-text	2 Zunz, ‘Gottesdienstliche Vortrage der Juden,’ p. 124. As this work has become scarce, I 
+JDT	JDT-intro	245		intro:possible-footnote-in-text	2 Zunz, ‘Gottesdienstliche Vortrage der Juden,’ p. 124. As this work has become scarce, I 
 JDT	JDT-intro	245		intro:garbled-text	The book can hardly be older than the First Book of Maccabees, which was for the present s
 JDT	JDT-intro	247		intro:greek-replaced	In weaving his didactic romance, the author draws freely upon such historical knowledge as
-JDT	JDT-intro	247		intro:greek-replaced	Again, if Judith be supposed to have been 23 when she killed Holofernes-Nicanor in I61 B.C
-JDT	JDT-intro	247		intro:greek-replaced,hebrew-replaced	1 The Syriac has 7arst, i.e. perhaps “shield-bearer,” from Chald. [Hebrew], ¢érés, ““[Gree
-JDT	JDT-intro	247		intro:greek-replaced,hebrew-replaced,uncertain	“[Greek] Apphus,” the surname of Jonathan, is in the Syr. Happis, which may be compared wi
-JDT	JDT-intro	247		intro:uncertain,garbled-refs	“‘Maccabeus,” the most famous of these epithets, has been variously derived. The Syriac ha
-JDT	JDT-intro	251		intro:greek-replaced,uncertain	especially ch. v. 18, 19). But this is merely a literary device or caprice, and does not e
-JDT	JDT-intro	251		intro:uncertain	1 The style of Θεὸς, adopted by the Seleucid sovereigns, and the profanation of the Temple
+JDT	JDT-intro	247		intro:greek-replaced,uncertain,garbled-refs	Again, if Judith be supposed to have been 23 when she killed Holofernes-Nicanor in I61 B.C
+JDT	JDT-intro	247		intro:greek-replaced,hebrew-replaced,uncertain	1 The Syriac has 7arst, i.e. perhaps “shield-bearer,” from Chald. [Hebrew], ¢érés, ““[Gree
+JDT	JDT-intro	250		intro:greek-replaced,uncertain	Holofernes, the “chief captain” of the Assyrians, bears a name which resembles Medo-Persic
 JDT	JDT-intro	252		intro:greek-replaced,hebrew-replaced,uncertain,garbled-text	“The story goes that the king of the Gentiles came against Jerusalem with forty thousand m
 JDT	JDT-intro	253		intro:greek-replaced,uncertain	1 Reading [?]. Dr. M772, “in her bosom.” 1 [Greek] has printed
 JDT	JDT-intro	254		intro:greek-replaced,hebrew-replaced,uncertain	Of the next piece, the Midrash [Greek], Dr. Jellinek observes: The Midrash, here printed f
 JDT	JDT-intro	254		intro:uncertain,garbled-refs	“The Rabbis have handed down as follows. In the days of the kingdom of the wicked Javan, t
 JDT	JDT-intro	255		intro:uncertain	1 This one sentence is in Aramaic, not Hebrew. It seems to be borrowed from Sota ix. 13 (T
-JDT	JDT-intro	255		intro:uncertain	heard that Israel had killed his governor, he gathered all his people, and came before Jer
-JDT	JDT-intro	256		intro:greek-replaced	“[Greek] Their sword shall go into their own heart, and their bows shall be broken.’ Said 
+JDT	JDT-intro	256		intro:greek-replaced	* * * * * “[Greek] Their sword shall go into their own heart, and their bows shall be brok
 JDT	JDT-intro	256		intro:greek-replaced,uncertain	? Called Rashbai; lived about A.D. 120. Reputed author of the book Zohar. mourn, and in th
-JDT	JDT-intro	257		intro:garbled-text	(2) That he made his version in the greatest hurry, snatching time from other pressing eng
+JDT	JDT-intro	257		intro:garbled-text	S. Jerome tells us in his preface to Judith— (1) That he had and used a Chaldee text's (2)
 JDT	JDT-intro	257		intro:garbled-text	(3) That he did not trouble about verbal precision, but was content with an equivalent sen
 JDT	JDT-intro	257		intro:garbled-text	(4) That he summarily dismissed from consideration the various readings of MSS., instead o
 JDT	JDT-intro	257		intro:garbled-text	1. ‘* Arphaxad itaque rex Medorum subjugaverat multas gentes imperio suo, et ipse aedifica
@@ -1505,13 +1504,22 @@ JDT	JDT-intro	259		intro:garbled-text	4 Ad exitum quadrigarum suarum.
 JDT	JDT-intro	259		intro:uncertain	The readings /adason for Hydaspes, Elicorum for Elymaeorum, Cedar for Galaad, Jesse for Ge
 JDT	JDT-intro	259		intro:garbled-text	1 Arphaxad itaque, rex Medorum, subjugaverat multas gentes imperio suo, et ipse aedificavi
 JDT	JDT-intro	260		intro:uncertain	7 Et misit Nabuchodonosor rex Assyriorum ad omnes inhabitantes Jamnae, Persidis, et Cilici
+JDT	JDT-intro	260		intro:possible-footnote-in-text	7 Et misit Nabuchodonosor rex Assyriorum ad omnes inhabitantes Jamnae, Persidis, et Cilici
 JDT	JDT-intro	260		intro:greek-replaced	[Greek] Et qui sunt in nationibus Carmeli et Galaad, et superiori Galileae in campo magno 
 JDT	JDT-intro	260		intro:uncertain	9 [?] ad omnes qui erant in Samaria, et in civitatibus ejus, et trans Jordanem usque Hieru
 JDT	JDT-intro	260		intro:garbled-text	1 Et contempserunt omnes _inhabitantes terram illam, verbum Nabuchodonosor regis Assyrioru
+JDT	JDT-intro	260		intro:possible-footnote-in-text	1 Et contempserunt omnes _inhabitantes terram illam, verbum Nabuchodonosor regis Assyrioru
+JDT	JDT-intro	260		intro:possible-footnote-in-text	12 Et iratus est rex Nabuchodonosor ad omnem terram illam vehementer, et juravit per sedem
+JDT	JDT-intro	260		intro:possible-footnote-in-text	* Et praeparavit se in virtute sua adversus regem Arfaxath in anno septimo decimo: et inva
 JDT	JDT-intro	260		intro:greek-replaced	[Greek] Et abiit usque Ecbatham, et obtinuit turres ejus, et praedatus est plateas ejus, e
-JDT	JDT-intro	260		intro:greek-replaced	AUTHORITIES. Constit. Apost. viii. 2 (ἐπὶ Δαρείου). Julius Africanus, afud Suidas, 1774 [G
-JDT	JDT-intro	260		intro:garbled-text	10 Ad hos omnes misit nuntios Nabuchodonosor rex Assyriorum;
+JDT	JDT-intro	260		intro:uncertain	AUTHORITIES. Constit. Apost. viii. 2 (ἐπὶ Δαρείου). Julius Africanus, afud Suidas, 1774 [?
+JDT	JDT-intro	260		intro:possible-footnote-in-text	7 Tunc exaltatum est regnum Nabuchodonosor, et cor ejus elevatum est; et misit ad omnes qu
+JDT	JDT-intro	260		intro:possible-footnote-in-text	8 Et ad gentes quae sunt in Carmelo et Cedar et inhabitantes Galilaeam in campo magno Esdr
+JDT	JDT-intro	260		intro:garbled-text	10 Ad hos omnes misit nuntios Nabuchodonosor rex Assyriorum; II Qui omnes uno animo contra
+JDT	JDT-intro	260		intro:possible-footnote-in-text	10 Ad hos omnes misit nuntios Nabuchodonosor rex Assyriorum; II Qui omnes uno animo contra
+JDT	JDT-intro	260		intro:possible-footnote-in-text	12 Tunc indignatus Nabuchodonosor rex adversus omnem terram illam juravit per thronum et r
 JDT	JDT-intro	260		intro:greek-replaced,uncertain,garbled-text	891). [Zemp. Darius.] Concil. Hippon. 36 (Mansi, iii. 924). Innocentii Epist. ad Exsuperiu
+JDT	JDT-intro	241		intro:possible-lost-drop-cap	ai BE Book of Judith professes to supply the historical narr
 JDT		270		possible-dropped-line	charged to spare none that will not yield.
 JDT		270		possible-dropped-line	which he won and wasted as he went.
 JDT		271		possible-dropped-line	came to pass when he had finished speaking
@@ -1718,29 +1726,31 @@ ESG	ESG-0121	400	16:24	greek-replaced	which shall not do according to these thin
 ESG	ESG-0121	400	16:24	garbled-text	which shall not do according to these things
 ESG	ESG-A019	401	16:18	greek-replaced	The Rabbinical reflections connected with the hanging of Haman on the gallows he had erect
 ESG	ESG-A019	401	16:18	uncertain-word	The Rabbinical reflections connected with the hanging of Haman on the gallows he had erect
-ESG	ESG-intro	361		intro:uncertain	Book of Esther stand in the English Apocrypha in a but slightly connected form. Their cont
+ESG	ESG-intro	361		intro:uncertain	THESE ‘Additions’ to the canonical Book of Esther stand in the English Apocrypha in a but 
 ESG	ESG-intro	361		intro:uncertain	Whence come these ‘Additions’ ? They are found in the Greek, but not in the Hebrew, text o
 ESG	ESG-intro	361		intro:uncertain	1 See ‘Speaker’s Commentary,’ vol. iii. Introduction to Esther, [?] 7. Few Jewish authorit
 ESG	ESG-intro	362		intro:uncertain	i. A Hebrew original. Those who maintain this for the ‘Additions’ do so on the following g
 ESG	ESG-intro	362		intro:uncertain	But if this be the case, how is it that the present Hebrew text does not contain the ‘Addi
 ESG	ESG-intro	362		intro:garbled-text	‘Zusatzen’ verhalt sich zu dem _ hebraischen Texte dieses Buches wie das zweite im griechi
 ESG	ESG-intro	362		intro:greek-replaced	* Cp. the Persian practice in Herod. i. [Greek]: Rawlinson, ‘Ancient Monarchies,’ iv. 195.
-ESG	ESG-intro	362		intro:garbled-text	1 This disgusting excess, as well as some practices once connected with the religious port
+ESG	ESG-intro	362		intro:garbled-text	‘The British Jews,’ &c. pp. 189-90). Buxtorf (‘Synagoga Judaica,’ p. 453), commenting upon
 ESG	ESG-intro	363		intro:uncertain	(4) Some of the ‘Additions’ are found in the (so-called) history of Josephus ben Gorion, a
 ESG	ESG-intro	363		intro:uncertain	1 See the list in Kaulen, ‘Einl.’ [?] 271.
 ESG	ESG-intro	363		intro:uncertain	(4) The main stay, however, of the opinion in favour of a Hebrew or Chaldee original corre
 ESG	ESG-intro	363		intro:uncertain,garbled-text	‘Cp. the fragments printed in ‘Daniel secundum LXX.’ p. 434 &c. (Rom. 1772); in De Rossi, 
 ESG	ESG-intro	364		intro:garbled-text	(a.) St. Jerome in his Preface to the Book of Esther writes: “‘Librum Esther variis transl
 ESG	ESG-intro	364		intro:greek-replaced	* Cp. ix. 20, [Greek].
-ESG	ESG-intro	364		intro:garbled-text	revelans, verbum e verbo expressius transtuli. Quem librum editio Vulgata, laciniosis hinc
 ESG	ESG-intro	364		intro:greek-replaced	The subscription noted above (/) drew from St. Jerome this comment, “Hoc quoque principium
 ESG	ESG-intro	364		intro:uncertain	8 Kaulen, ‘Einl.’ [?] 260; and in Wetzer u. Welte, ‘K.-L.’?
+ESG	ESG-intro	365		intro:possible-footnote-in-text	* Cp., for example, the Greek of the royal decrees given in the LXX. of Esther iii. 14-21,
 ESG	ESG-intro	365		intro:uncertain	il. A Greek original for the ‘Additions’ seems of necessity the sequence from the previous
 ESG	ESG-intro	365		intro:uncertain	2 The Gk. A represents the text of the Vatican, Alexandrine, and Sinaitic MSS.; the Gk. B 
 ESG	ESG-intro	366		intro:greek-replaced,uncertain	* Cp. Fritzsche, p. 72; Schiirer,? ii. p. 715; Westcott in ‘Dictionary of the Bible,’ 5. 2
 ESG	ESG-intro	366		intro:greek-replaced,uncertain	2 Amongst these are to be noted the following: (a) Mordecai becomes (xi. 2) “[?] great man
+ESG	ESG-intro	367		intro:hebrew-replaced	This divergent tone and practice is illustrated in the few Patristic passages which quote 
 ESG	ESG-intro	367		intro:uncertain	2 Cp. Diestel, ‘Geschichte d. A. T. in der christlichen Kirche,’ p. 22. 3. ¢y Ep. ad Cor.’
-ESG	ESG-intro	368		intro:hebrew-replaced	list of canonical Books with the help of Jewish teachers, omitted the ‘Additions;’ but his
+ESG	ESG-intro	369		intro:possible-footnote-in-text	1 “This fatal decree... was ratified by 53 prelates, among whom there was notone German, n
+ESG	ESG-intro	361		intro:drop-cap-restored:HESE→THESE	
 ESG		377		possible-dropped-line	entertained by the king, and rewarded.
 ESG		378		possible-dropped-line	Jews. ὃ The prayer of Mardocheus for them.
 ESG		386		possible-dropped-line	The prayer of queen Esther for herself and
@@ -2167,10 +2177,9 @@ WIS	WIS-1304	532	19:11	verse-number-ocr:ll→11	a new generation of fowls.
 WIS	WIS-1322	533	19:17	garbled-text	with horrible darkness.
 WIS	WIS-1330	534	19:21	greek-replaced	On the other side.
 WIS	WIS-1332	534	19:21	uncertain-word	neither melted they.
-WIS	WIS-intro	403		intro:uncertain	2 10) [?] dom is the true secret of power, the greatest of all earthly blessings, and the 
-WIS	WIS-intro	404		intro:uncertain	the four last chapters he develops a series of elaborate parallels between the fortunes of
+WIS	WIS-intro	403		intro:greek-replaced	2 10) [Greek]
+WIS	WIS-intro	404		intro:uncertain	After these high eulogies of Wisdom as the source of immortality and of every blessing, th
 WIS	WIS-intro	404		intro:greek-replaced	(x.) The Hebraic colouring is due to the use of Old Testament phrases and conceptions, of 
-WIS	WIS-intro	404		intro:greek-replaced	1 See further Grimm, ‘Einl.’ 5. connecting particles, and _ those the simplest (such as [G
 WIS	WIS-intro	405		intro:greek-replaced	(2.) The writer uses such thoroughly classical phrases as ἀγῶνα νικᾶν (iv. 2) and διεβίβασ
 WIS	WIS-intro	405		intro:hebrew-replaced	21; ἀπότομος (Vv. 20, 22; vi. 5, EL 3 ΧΙ Ἐπ ἘΠῚ 93 XVill. 1s); κνώδαλα, ΧΙ τε: 16; G@paros
 WIS	WIS-intro	405		intro:greek-replaced	[Greek]. He is familiar with such Greek customs as initiation into the mysteries (viii. 4)
@@ -2183,41 +2192,38 @@ WIS	WIS-intro	406		intro:uncertain	GENERAL CHARACTER.—I. The method of treatme
 WIS	WIS-intro	406		intro:greek-replaced	1 41] touche [Greek] tout, il ne développe rien. La Sapience de Salomon n/affecte pas les 
 WIS	WIS-intro	407		intro:greek-replaced	[Greek]. Yet, though thus saturated with Greek culture, the writer remains a rigidly ortho
 WIS	WIS-intro	407		intro:garbled-text	1 On this last passage see Gfrorer, ‘Philo,’ ii. 212: “ἘΠῚ schones Bild das schon fiir sic
-WIS	WIS-intro	408		intro:uncertain	iii. He has used expressions which are so full of value that they are freely adopted, whet
+WIS	WIS-intro	408		intro:greek-replaced,uncertain	iii. He has used expressions which are so full of value that they are freely adopted, whet
 WIS	WIS-intro	408		intro:greek-replaced,uncertain	* On his partial approximation to the allegoric method (as in 1. 13, 14; xvi. 6, 73 xviii.
-WIS	WIS-intro	408		intro:greek-replaced	train of thought which they suggest, are found in Heb. i. 1-3, and could only have been de
-WIS	WIS-intro	408		intro:uncertain	iv. Lastly, the book marks the highest point of religious knowledge attained by ithe Jews 
 WIS	WIS-intro	408		intro:greek-replaced	1 Nachtigal and others have supposed a reference to the Book of Wisdom in Luke xi. 49, ἡ σ
 WIS	WIS-intro	409		intro:garbled-text	vi. In one respect, however, the Book of Wisdom shews retrogression rather ~ than progress
 WIS	WIS-intro	410		intro:uncertain	2 In Philo the conception of the Logos supersedes that of the Messiah. Perhaps the nearest
 WIS	WIS-intro	411		intro:uncertain	1 Similarly St. Augustine sometimes quotes it as Scripture (‘De Civ. Dei,’ xi. 10, [?] 1),
-WIS	WIS-intro	412		intro:greek-replaced	condition of the Jews under Ptolemy Philometor accord with the general tone of a book whic
+WIS	WIS-intro	412		intro:greek-replaced	4. Lutterbeck suggested that the author was the philosophic and Hellenising Jew AriIsTOBUL
 WIS	WIS-intro	412		intro:garbled-text	5. Nor: again can the book be by PHILO, as was conjectured by “nonnulli scriptorum veterum
 WIS	WIS-intro	413		intro:hebrew-replaced,uncertain	(6.) The terminology of the writers is different. In pseudo-Solomon the word ‘Logos’ has n
-WIS	WIS-intro	413		intro:uncertain	? See especially Philo, ‘De Vict. offerent.’ 13. Writer 3) }ASUAM [?] 23° Vill. 29; ΧΙ τοὶ
+WIS	WIS-intro	413		intro:uncertain	Writer 3) }ASUAM [?] 23° Vill. 29; ΧΙ τοὶ xvii. 14. Both writers deal ably with the origin
 WIS	WIS-intro	413		intro:uncertain	6. Little need be said about the supposition of Drusius, Wernsdorf, &c., that the Book of 
 WIS	WIS-intro	414		intro:greek-replaced	[Greek]. Nor can we infer that he belonged to the sect of the Therapeutae.! No such infere
-WIS	WIS-intro	414		intro:uncertain	towards idolatry from that which breathes through the courteous and noble speech of St. Pa
+WIS	WIS-intro	414		intro:uncertain	y. Nor can it be held that he was a Christian.2 There is no trace in the book of any knowl
 WIS	WIS-intro	414		intro:greek-replaced	1 See Ewald, ‘Gesch.’ iii. 553. It is clear that the passages chiefly referred to (iii. 5;
-WIS	WIS-intro	416		intro:uncertain	in accordance with the current religion+ —ism, can alone explain the crushing incidence of
+WIS	WIS-intro	416		intro:uncertain	2. It was impossible that this era should last long. Its fundamental hypothesis was out of
 WIS	WIS-intro	416		intro:uncertain	3. Then followed the era _of guiescence. —The disharmony between theory and experience was
-WIS	WIS-intro	417		intro:greek-replaced	though under different conditions and in [Greek] forms. In the Apocrypha, the Baoks of Wis
-WIS	WIS-intro	418		intro:greek-replaced	of Jerusalem, the Theosophists of Alex-andria firmly believed that Greek [Greek] were in n
+WIS	WIS-intro	416		intro:greek-replaced	After the close of the Old Testament canon, Sapiential literature still survives, though u
+WIS	WIS-intro	417		intro:greek-replaced	On the other hand, the moral and religious ‘¢houghts of the Alexandrian Jews became deeply
 WIS	WIS-intro	418		intro:uncertain	We have already seen that the author of Wisdom was familiar with the thoughts of Greek phi
 WIS	WIS-intro	418		intro:uncertain	* Philo,’ i. 71; Ewald, «Gesch.’ [?] (335. Fragments of his book on the Pentateuch (.Syzgr
 WIS	WIS-intro	418		intro:greek-replaced	1 Wisd. i. 15; iil. I-10; viii. 17. Se 1:6: 1: [Greek] Comp. Jobe [Greek] XxXvlii. 23; Pro
 WIS	WIS-intro	419		intro:uncertain	We may therefore sum up by saying _ that, on the Divine side, Wisdom is the Y Spirit of Go
 WIS	WIS-intro	419		intro:garbled-text	2 ‘¢Sapientia est rerum humanarum divinarumque scientia.” (Cic. ‘De Off.’ i. 43; ii. 2.) P
-WIS	WIS-intro	419		intro:greek-replaced	a ae a3 3 oes 2 seEu] 8 [Greek] > [Greek]
-WIS	WIS-intro	419		intro:greek-replaced	Ohms - [Greek]
+WIS	WIS-intro	419		intro:greek-replaced	poetic figure of speech. But gradually the language reacted on the conception, and Wisdom 
 WIS	WIS-intro	419		intro:greek-replaced,uncertain	Lost [?] aA— {oi a.9 [Greek] ire pi Bs Oe |e -G Ay [Greek] ] <= “as One ee! an nea -— ] uo
-WIS	WIS-intro	419		intro:greek-replaced	[Greek] »
 WIS	WIS-intro	419		intro:greek-replaced,uncertain	— _—eo —ee ais “= 22) [?] Bos AQ Sree lec aN [?]) sees &:4 [50 = cos o- i). Sea [Greek] = 
 WIS	WIS-intro	419		intro:uncertain	25 [?] holy saint, who is made immortal by righteousness, becomes in this book, no less th
 WIS	WIS-intro	420		intro:uncertain	1. It was ortatory. The righteous man”—z.e. the Jewish people, and the religious Jew of th
-WIS	WIS-intro	421		intro:uncertain	inferred from vi. 73 [?]: 4; xu. 8; xvi 22; XIX. 21, it is proved by xv. 10, where the wri
+WIS	WIS-intro	420		intro:uncertain	The zerminus a quo is the date of the Septuagint version. The writer could not have known 
 WIS	WIS-intro	422		intro:greek-replaced	If we pass over as indecisive the passages in the New Testament which have been compared w
-WIS	WIS-intro	422		intro:garbled-text	calamo temperavi; tantummodo canonicas Scripturas vobis emendare destderans;” the Syriac, 
+WIS	WIS-intro	422		intro:garbled-text	The chief versions are the ITara, which St. Jerome admitted into the Vulgate without any i
+WIS	WIS-intro	403		intro:drop-cap-restored:N→IN	
 WIS		424		possible-dropped-line	herself. © An evil speaker cannot lie hid.
 WIS		430		possible-dropped-line	the just. 21% What that ts which doth blind
 WIS		431		possible-dropped-line	; pressed,

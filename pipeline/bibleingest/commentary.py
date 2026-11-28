@@ -575,6 +575,26 @@ def _wace_para(text: str) -> str:
     return _MARKER.sub(lambda m: f'<span class="note">[{m[1]}]</span>', esc(text))
 
 
+def apply_wace_corrections(data: dict, rows: list[tuple[str, str, str, str]]) -> int:
+    """Apply hand corrections (pipeline/wace/corrections_vol1.tsv). Each find text must occur
+    exactly once in its place, so a correction that no longer matches fails loudly."""
+    books = {b["book"]: b for b in data["books"]}
+    for book, where, find, repl in rows:
+        b = books[book]
+        if where == "intro":
+            fields = [(sec, "heading") for sec in b["introduction"]] + [
+                (sec[k], i) for sec in b["introduction"] for k in ("paragraphs", "footnotes") for i in range(len(sec.get(k, [])))]
+        else:
+            note = next(n for n in b["notes"] + b["additional_notes"] if n["id"] == where)
+            fields = [(note, "lemma")] + [(note["paragraphs"], i) for i in range(len(note["paragraphs"]))]
+        hits = [(obj, key) for obj, key in fields if isinstance(obj[key], str) and find in obj[key]]
+        if len(hits) != 1 or hits[0][0][hits[0][1]].count(find) != 1:
+            raise RuntimeError(f"Wace correction doesn't match exactly once ({len(hits)} places): {book} {where} {find!r}")
+        obj, key = hits[0]
+        obj[key] = obj[key].replace(find, repl)
+    return len(rows)
+
+
 def wace(data: dict, kjva: dict, stats) -> list[Entry]:
     """Notes from pipeline/wace/wace_vol1.json (made by curate_wace.py), keyed in King James
     Apocrypha numbering and mapped to Standard here. Notes on the 2 Esdras 'missing fragment'

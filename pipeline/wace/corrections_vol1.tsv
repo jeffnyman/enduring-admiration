@@ -1,0 +1,29 @@
+# Hand corrections to pipeline/wace/wace_vol1.json, each checked against the scanned page
+# (archive.org holybibleaccordi01waceuoft). Applied by the build (bibleingest/commentary.py);
+# the build fails if a "find" text no longer occurs exactly once, so a stale line can't hide.
+#
+# Columns: book, where (intro = the book's introduction, or a note id such as TOB-0006), find,
+# replace, reason. Letters lost from the scan itself (not just misread) are supplied in
+# [square brackets], the usual editorial convention; [x?] marks a conjecture.
+1ES	intro	§ I. Tire Anp Reception of the Work	§ I. Title and Reception of the Work	OCR misread small capitals (p. 1)
+1ES	intro	(] see name and position	THE name and position	drop cap misread (p. 1)
+1ES	intro	as in ‘he Genevan	as in [t]he Genevan	left edge of the column lost in the scan (p. 1)
+1ES	intro	it is called ie ‘First	it is called [th]e ‘First	left edge lost in the scan (p. 1)
+1ES	intro	and is placed: the head	and is placed [a]t the head	left edge lost in the scan (p. 1)
+1ES	intro	Books. it in the list	Books. [Bu]t in the list	left edge lost in the scan (p. 1)
+1ES	intro	the sixth ‘ticle	the sixth [Ar]ticle	left edge lost in the scan (p. 1)
+1ES	intro	Third Book of - Jras.’	Third Book of [Es]dras.’	left edge lost in the scan (p. 1)
+1ES	intro	corresponds, in I main	corresponds, in [the] main	left edge lost in the scan (p. 1)
+1ES	intro	in the arrange-8:: of the	in the arrange[ment] of the	left edge lost in the scan (p. 1)
+1ES	intro	Latin Bibles reively.	Latin Bibles [respect]ively.	left edge lost in the scan (p. 1)
+1ES	intro	as it may be to remark	as it may be [well?] to remark	left edge lost in the scan; the missing word is a conjecture (p. 1)
+1ES	intro	the present Apoyphal Book	the present Apo[cr]yphal Book	left edge lost in the scan (p. 1)
+1ES	intro	of Esdras’ ur canonical	of Esdras’ [o]ur canonical	left edge lost in the scan (p. 1)
+1ES	intro	Nehemiah to-ether.	Nehemiah to[g]ether.	left edge lost in the scan (p. 1)
+1ES	intro	as they appear (4) in the oldest MSS., (6) in early	as they appear (a) in the oldest MSS., (b) in early	OCR misread italic letters (p. 1)
+1ES	intro	([?]) in printed editions	(d) in printed editions	OCR misread italic letter (p. 1)
+1ES	intro	Sinaiticus,! it [5 ποῖ found	Sinaiticus, it is not found	OCR misread a footnote mark and three words as Greek (p. 1)
+1ES	intro	fault of a transcriber.. The	fault of a transcriber. The	OCR doubled a full stop (p. 1)
+JDT	intro	anayn Sys atins Sy soy odyn 2 mwoy by	[Hebrew]	the Hebrew epigraph was read as Latin letters (p. 241)
+JDT	intro	ai BE Book of Judith professes	THE Book of Judith professes	drop cap misread (p. 241)
+JDT	intro	the restoration of the @emple	the restoration of the Temple	OCR misread a capital (p. 241)

@@ -437,6 +437,21 @@ def footnote_start(col_lines, page_h=3400):
     return None
 
 
+def footnote_start_intro(col_lines, page_h=3400):
+    """Introduction pages: footnotes are set 4-8 px smaller than the column's body type, sit at the
+    column foot and start with a numeral or reference mark."""
+    if len(col_lines) < 3:
+        return None
+    body_h = st.median([l['h'] for l in col_lines])
+    for i, l in enumerate(col_lines):
+        if l['y0'] < page_h * 0.45 or not FN_START.match(l['text']) or HEADING.match(l['text']):
+            continue
+        rest = st.median([r['h'] for r in col_lines[i:]])
+        if (l['h'] <= body_h - 4 and rest <= body_h - 4.5) or (l['h'] <= body_h - 3 and rest <= body_h - 7):
+            return i
+    return None
+
+
 def paragraphs(stream):
     groups = []
     for l in stream:
@@ -445,7 +460,11 @@ def paragraphs(stream):
         groups[-1].append(l)
     paras = []
     for g in groups:
-        fs = footnote_start(g)
+        if g[0]['kind'] == 'intro':
+            cand = [x for x in (footnote_start(g), footnote_start_intro(g)) if x is not None]
+            fs = min(cand) if cand else None
+        else:
+            fs = footnote_start(g)
         for i, l in enumerate(g):
             fn = fs is not None and i >= fs
             heading = bool(HEADING.match(l['text'])) and len(l['text']) < 70
@@ -468,6 +487,7 @@ def paragraphs(stream):
     for p in paras:
         p['text'] = join_lines([l['text'] for l in p['lines']])
         p['indent0'] = p['lines'][0]['indent']
+        p['h'] = st.median([l['h'] for l in p['lines']])
     # a heading set on two lines ("§ II. ORIGINAL LANGUAGE AND" / "VERSIONS."; "ADDITIONAL" / "NOTE ON IV. 52.")
     out = []
     for p in paras:
@@ -624,7 +644,7 @@ def segment(paras, counts, first_ch, pageno, diag):
         if not t or p.get('kjv_summary'):
             continue
         if p['kind'] == 'intro':
-            intro.append({'page': page, 'heading': p['heading'], 'fn': p['fn'], 'text': t})
+            intro.append({'page': page, 'heading': p['heading'], 'fn': p['fn'], 'text': t, 'h': p['h'], 'nlines': len(p['lines'])})
             continue
         if p['fn']:
             if cur:
@@ -1221,6 +1241,135 @@ def latin_mask(text):
     return toks, mask
 
 
+# ============================================================================ introduction repair
+
+CORPUS_BIGRAM = collections.Counter()
+SENT_END = re.compile(r'[.!?:;”"’)\]]$')
+FUNC_END = re.compile(r'\b(of|the|and|to|in|on|its|or|with|from|OF|THE|AND|TO|IN|ON|OR)$')
+
+
+def drop_cap(text):
+    """Restore a drop-cap initial lost by the OCR: 'N the Middle Ages' -> 'IN the', 'HESE' -> 'THESE'.
+    The first word is set in small caps after the initial; try each initial A-Z in front of it and
+    keep the one whose (word, next word) pair is most frequent in this volume's own text."""
+    m = re.match(r'^([A-Z]{1,6})(?=[\s,;:’\'])(\s+)(\S+)', text)
+    if not m:
+        return text, None
+    tok, nxt = m.group(1), re.sub(r'[^a-z]', '', m.group(3).lower())
+    def score(w):
+        return CORPUS_BIGRAM[(w.lower(), nxt)] if w.lower() in WORDS or w.lower() in ('a', 'i') else -1
+    keep = score(tok) if len(tok) > 1 else -1
+    if len(tok) > 1 and tok.lower() not in WORDS:
+        # the small-caps word alone is not a word ('HESE'): take the most frequent completion
+        cands = sorted(((CORPUS_FREQ[(L + tok).lower()], L + tok) for L in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+                        if (L + tok).lower() in WORDS and CORPUS_FREQ[(L + tok).lower()] >= 5), reverse=True)
+        if cands:
+            return cands[0][1] + text[len(tok):], f'{tok}→{cands[0][1]}'
+    best = None
+    for L in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
+        sc = score(L + tok)
+        if sc >= 3 and sc > 3 * max(keep, 0) and (best is None or sc > best[0]):
+            best = (sc, L + tok)
+    if best is None:
+        return text, None
+    return best[1] + text[len(tok):], f'{tok}→{best[1]}'
+
+
+def repair_intro(raw, diag):
+    """Introductions only: move heading continuations into the heading, rejoin paragraphs split at
+    column/page breaks (skipping footnotes set between the two halves), keep short verse-like lines
+    inside their paragraph, and restore drop-cap initials at the start of the book and of sections."""
+    c = diag.setdefault('intro_repairs', collections.Counter())
+    # footnotes the column-foot test missed: a paragraph opening with a note marker, set in
+    # smaller type than the body text of its page
+    body_h = {}
+    for p in raw:
+        if not p['heading'] and not p['fn'] and p['nlines'] >= 3:
+            body_h.setdefault(p['page'], []).append(p['h'])
+    raw = [dict(p) for p in raw]
+    for p in raw:
+        bh = st.median(body_h[p['page']]) if p['page'] in body_h else None
+        if not p['heading'] and not p['fn'] and bh and p['h'] <= bh - 2.5 \
+                and re.match(r'^\s*(\d{1,2}|[*†‡°=])\s+[A-Z‘“(]', p['text']):
+            p['fn'] = True
+            c['footnotes moved'] += 1
+    out = []
+    for p in raw:
+        p = dict(p)
+        prev_h = next((q for q in reversed(out) if not q['fn']), None)
+        if not p['heading'] and not p['fn'] and prev_h is not None and prev_h['heading'] and not re.search(r'[.:]$', prev_h['text']):
+            # heading continued in small caps on the next line(s): "…OF THE BOOK" / "TO ANCIENT HISTORY."
+            m = re.match(r'^((?:\S+\s+){0,6}?\S+\.)(?=\s|$)', p['text'])
+            letters = [ch for ch in (m.group(1) if m else '') if ch.isalpha()]
+            if m and letters and sum(ch.isupper() for ch in letters) >= 0.6 * len(letters):
+                prev_h['text'] = prev_h['text'].rstrip() + ' ' + m.group(1)
+                p['text'] = p['text'][m.end():].lstrip()
+                c['heading continuation moved'] += 1
+            elif FUNC_END.search(prev_h['text']):
+                m = re.match(r'^([A-Z][a-z]+[.,]?)(?=\s)', p['text'])
+                if m:
+                    prev_h['text'] = prev_h['text'].rstrip() + ' ' + m.group(1)
+                    p['text'] = p['text'][m.end():].lstrip()
+                    c['heading continuation moved'] += 1
+            if not p['text']:
+                continue
+        # rejoin with the previous body paragraph (only footnotes may stand between them)
+        j = len(out) - 1
+        while j >= 0 and out[j]['fn'] and not p['fn']:
+            j -= 1
+        q = out[j] if j >= 0 else None
+        if q is not None and not p['heading'] and not p['fn'] and not q['heading'] and not q['fn']:
+            a, b = q['text'].rstrip(), p['text'].lstrip()
+            joined = None
+            if re.search(r'[A-Za-z][-¬]$', a) and re.match(r'[a-z]', b):
+                joined = join_lines([a, b])
+                c['hyphenated paragraphs joined'] += 1
+            elif (not SENT_END.search(a) and re.match(r'^[a-z(\[]', b)) \
+                    or (re.search(r'[A-Za-z]$', a) and re.match(r'^[‘“]?[a-z]', b)) \
+                    or (re.search(r'\s[‘“]\s?[A-Z][a-z]+$', a) and not SENT_END.search(a)):
+                joined = a + ' ' + b
+                c['paragraphs joined'] += 1
+            elif not re.search(r'[.!?]$', a) and (len(b) < 70 or len(a) < 70) and not re.match(r'^(\d+|[*†‡])\s', b):
+                joined = a + ' ' + b          # short verse-like lines stay inside their paragraph
+                c['short lines joined'] += 1
+            if joined is not None:
+                q['text'] = joined
+                continue
+        out.append(p)
+    # Farrar's run-in sub-headings ("FIRST SECTION. A. CHAPTERS I.—V.— Wisdom the Guide ...") get
+    # their own paragraph instead of trailing the previous one
+    split = []
+    for p in out:
+        if p['heading'] or p['fn']:
+            split.append(p); continue
+        m = re.search(r'\s((?:First|Second|Third|Fourth|FIRST|SECOND|THIRD|FOURTH)\s+SECTION\.\s.*|[A-D]\.\s+CHAPTERS?\s+[IVXL].*)$', p['text'])
+        if m and m.start() > 0:
+            split.append(dict(p, text=p['text'][:m.start()].rstrip()))
+            split.append(dict(p, text=m.group(1).strip()))
+            c['sub-headings split off'] += 1
+        else:
+            split.append(p)
+    out = split
+    # drop caps: first body paragraph of the book and of each section
+    first = True
+    for i, p in enumerate(out):
+        if p['heading']:
+            first = True
+            continue
+        if p['fn']:
+            continue
+        if first:
+            new, how = drop_cap(p['text'])
+            if how:
+                p['text'] = new
+                c['drop caps restored'] += 1
+                diag.setdefault('drop_caps', []).append((p['page'], how))
+            elif re.match(r'^\W{0,2}[a-z]{0,2}\W*\s', p['text']) or re.match(r'^(?![AI]\s)[A-Z]{1,2}\s+[a-z]', p['text']):
+                diag.setdefault('drop_caps_unresolved', []).append((p['page'], p['text'][:60]))
+        first = False
+    return out
+
+
 # ============================================================================ book assembly
 
 def build_book(cfg, pages, pageno, kjv, diag_all):
@@ -1242,6 +1391,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
     entries = recover(entries, counts, M)
 
     # ---- introduction: sections
+    intro_raw = repair_intro(intro_raw, diag)
     sections, intro_review = [], []
     for p in intro_raw:
         if p['heading'] and not p['fn']:
@@ -1255,6 +1405,8 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
         if probs:
             intro_review.append([cfg['book'], f"{cfg['book']}-intro", str(p['page']), '', 'intro:' + ','.join(x.replace(' ', '-') for x in probs), txt[:90]])
         (sections[-1]['footnotes'] if p['fn'] else sections[-1]['paragraphs']).append(txt)
+        if not p['fn'] and re.match(r'^(\d{1,2}|[*†‡])\s+[A-Z‘“(]', txt) and not re.match(r'^\*\s\*', txt):
+            intro_review.append([cfg['book'], f"{cfg['book']}-intro", str(p['page']), '', 'intro:possible-footnote-in-text', txt[:90]])
         for k in ('greek replaced', 'hebrew replaced'):
             diag_all[cfg['book']][k] += st_[k]
 
@@ -1367,6 +1519,10 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
             snippet = (lemma or (paras_clean[0] if paras_clean else ''))[:90]
             review.append([cfg['book'], oid, str(page), f"{kjvref[0]}:{kjvref[1]}" if kjvref[1] else str(kjvref[0]), f, snippet])
     review.extend(intro_review)
+    for pg_, how in diag.get('drop_caps', []):
+        review.append([cfg['book'], f"{cfg['book']}-intro", str(pg_), '', f'intro:drop-cap-restored:{how}', ''])
+    for pg_, txt in diag.get('drop_caps_unresolved', []):
+        review.append([cfg['book'], f"{cfg['book']}-intro", str(pg_), '', 'intro:possible-lost-drop-cap', txt])
     for leaf, text in diag['maybe_dropped']:
         review.append([cfg['book'], '', str(pageno[leaf]), '', 'possible-dropped-line', text[:90]])
     for leaf, text in diag['maybe_kjv_leak']:
@@ -1402,6 +1558,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
         'reference_numerals': {'ok': stats['roman ok'], 'auto_fixed': stats['roman fixed'], 'still_bad': stats['roman bad']},
         'ocr_nondictionary_rate_english': round(ocr['junk'] / eng_like, 4) if eng_like else None,
         'tokens': dict(sorted(ocr.items())),
+        'intro_repairs': dict(sorted(diag.get('intro_repairs', {}).items())),
         'intro': {'sections': len(sections), 'paragraphs': sum(len(s['paragraphs']) for s in sections),
                   'footnotes': sum(len(s['footnotes']) for s in sections),
                   'words': sum(len(x.split()) for s in sections for x in s['paragraphs'])},
@@ -1470,6 +1627,9 @@ def main():
         for l in pg['lines']:
             for w in re.findall(r'[A-Za-z]{3,}', l['text']):
                 CORPUS_FREQ[w.lower()] += 1
+            ws = re.findall(r'[A-Za-z]+', l['text'].lower())
+            for a_, b_ in zip(ws, ws[1:]):
+                CORPUS_BIGRAM[(a_, b_)] += 1
     kjv = load_kjv(os.path.join(a.cache, kz['name']))
     wanted = a.books.split(',')
     books, metrics, review = [], {}, []

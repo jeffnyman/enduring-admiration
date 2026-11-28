@@ -833,6 +833,10 @@ def wace_data(con):
         "Toronto scan on archive.org by OCR, cleaned by this project's pipeline; it may contain errors, and "
         "[Greek]/[Hebrew] mark words the scan didn't capture.",
         hashlib.sha256(raw).hexdigest(), S.now()))
+    from bibleingest import commentary as C
+    rows = [tuple(line.split("\t")[:4]) for line in (HERE / "wace" / "corrections_vol1.tsv").read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.startswith("#")]
+    con.execute("INSERT OR REPLACE INTO schema_meta VALUES ('wace_corrections', ?)", (str(C.apply_wace_corrections(data, rows)),))
     return data
 
 
