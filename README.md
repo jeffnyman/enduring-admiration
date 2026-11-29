@@ -67,7 +67,7 @@ For why these Hebrew and Greek editions were chosen, what each is good and weak 
 
 ## Download and run
 
-The easiest way to read is the release download, `bible-reader-<version>.zip` (about 130 MB). Unzip it and double-click `start.command` (Mac) or `start.cmd` (Windows), or run `./start.sh` (Mac/Linux). The reader opens at http://localhost:3000. It needs only [Node.js](https://nodejs.org) 22.16 or newer (not Node 23, whose built-in SQLite lacks full-text search). There is no install step, nothing to compile, and nothing is sent over the network. The same zip runs on Mac, Windows and Linux. `README.txt` inside explains the details, `NOTICE.txt` lists every source and license, and `TEXTS.md` is included.
+The easiest way to read is the release download, `bible-reader-<version>.zip` (about 190 MB). Unzip it and double-click `start.command` (Mac) or `start.cmd` (Windows), or run `./start.sh` (Mac/Linux). The reader opens at http://localhost:3000. It needs only [Node.js](https://nodejs.org) 22.16 or newer (not Node 23, whose built-in SQLite lacks full-text search). There is no install step, nothing to compile, and nothing is sent over the network. The same zip runs on Mac, Windows and Linux. `README.txt` inside explains the details, `NOTICE.txt` lists every source and license, and `TEXTS.md` is included.
 
 To make the zip from a built `db/bible.db`:
 
@@ -91,7 +91,9 @@ npm run build && npm start                      # http://localhost:3000
 # or, while developing:  npm run dev
 ```
 
-`BIBLE_DB=/path/to/bible.db` points the app at a database elsewhere. `pipeline/sample_ingest.py` is the small Genesis 1 / Tobit 1 / John 1 test build (writes `db/sample.db`).
+`BIBLE_DB=/path/to/bible.db` points the app at a database elsewhere.
+
+The build doesn't need Tesseract: Wace's parsed text is committed in `pipeline/wace/`. Only re-running its OCR (`pipeline/ocr_wace.py`, then `pipeline/curate_wace.py`) does, with Tesseract 5 and the `eng`, `grc` and `heb` models from [tessdata_best](https://github.com/tesseract-ocr/tessdata_best), passed with `--tessdata` (the script checks their SHA-256). Homebrew can't build Tesseract on every Mac; conda-forge's `tesseract` package (e.g. via micromamba) works. The page images it downloads take about 1 GB in `data/cache/wace/`. `pipeline/sample_ingest.py` is the small Genesis 1 / Tobit 1 / John 1 test build (writes `db/sample.db`).
 
 ## Check it
 
@@ -112,7 +114,7 @@ The smoke test drives Chrome (or `CHROME_PATH`, or a Playwright-managed Chromium
 | `pipeline/build_bible.py` | Full build + verification report |
 | `pipeline/bibleingest/` | Parsers: USFM, MorphHB, Swete TEI, TAGNT, lexicons, TVTMS versification |
 | `pipeline/curate_fathers.py`, `pipeline/fathers_allowlist.tsv` | Chooses the Church Fathers excerpts (only those whose words match Schaff's translation); the build loads only the listed ones |
-| `pipeline/curate_wace.py`, `pipeline/ocr_wace.py`, `pipeline/wace/` | Parses Wace's Apocrypha commentary from the scans' OCR (volume 2's made by `ocr_wace.py` with Tesseract); the output, a review list, metrics and hand corrections are committed, and the build reads only the output and corrections |
+| `pipeline/curate_wace.py`, `pipeline/ocr_wace.py`, `pipeline/wace/` | Parses Wace's Apocrypha commentary from the scans' OCR (volume 2's made by `ocr_wace.py` with Tesseract, which also reads the Hebrew in both volumes); the output, a review list, metrics and hand corrections are committed, and the build reads only the output and corrections |
 | `pipeline/slim_db.py` | Makes the smaller release copy of `bible.db` (checked before use) |
 | `pipeline/versification_overrides.tsv` | Documented numbering fixes TVTMS doesn't cover (each checked at build time) |
 | `web/` | Next.js reader (App Router, built-in node:sqlite, read-only) |
