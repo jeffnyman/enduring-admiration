@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """curate_wace.py: Wace (ed.), *The Holy Bible ... Apocrypha* (London: Murray, 1888; the
 "Speaker's Commentary") -> verse-keyed commentary JSON: vol. 1 for 1ES, 2ES, TOB, JDT, ESG, WIS;
-vol. 2 (--volume 2) for SIR.
+vol. 2 (--volume 2) for SIR, BAR (with the Epistle of Jeremy, BAR 6), S3Y, SUS, BEL, MAN, 1MA, 2MA.
 
 Source: University of Toronto scans on archive.org, `holybibleaccordi01waceuoft` and
 `holybibleaccordi02waceuoft` (NOT_IN_COPYRIGHT). Volume 1: only the hOCR byte range for the six
@@ -68,11 +68,25 @@ VOLUME2 = {
          # the KJV's other preface, "A Prologue made by an uncertain Author", is printed in brackets
          # in small type above the notes, where the layout takes it for one
          'drop': [(r'^\W{0,3}\S{0,2}\s?Prologue made by an uncertain Author', 'the KJV preface "A Prologue made by an uncertain Author"')]},
+        {'book': 'BAR', 'notes_page': 254, 'title': 'Baruch', 'contributor': 'E. H. Gifford', 'usfm': '47-BAReng-kjv.usfm', 'leaves': (281, 346),
+         'chapters': (1, 5)},
+        {'book': 'BAR', 'id': 'LJE', 'notes_page': 292, 'title': 'The Epistle of Jeremy', 'contributor': 'E. H. Gifford', 'usfm': '47-BAReng-kjv.usfm',
+         'leaves': (347, 363), 'chapters': (6, 6),
+         # the OCR read this heading (p. 291) as "3 V1 Text" run into the paragraph below it
+         'missing_headings': [('§ VI. Text.', r'^\S{0,2}\s?V[1Il]\s+Text\s+(?=The Epistle of Jeremy is found)')]},
+        {'book': 'S3Y', 'notes_page': 310, 'title': 'The Song of the Three Holy Children', 'contributor': 'C. J. Ball', 'usfm': '49-S3Yeng-kjv.usfm', 'leaves': (365, 382)},
+        {'book': 'SUS', 'notes_page': 332, 'title': 'The History of Susanna', 'contributor': 'C. J. Ball', 'usfm': '50-SUSeng-kjv.usfm', 'leaves': (383, 403)},
+        {'book': 'BEL', 'notes_page': 351, 'title': 'Bel and the Dragon', 'contributor': 'C. J. Ball', 'usfm': '51-BELeng-kjv.usfm', 'leaves': (404, 420)},
+        {'book': 'MAN', 'notes_page': 366, 'title': 'The Prayer of Manasses', 'contributor': 'C. J. Ball', 'usfm': '55-MANeng-kjv.usfm', 'leaves': (421, 431),
+         # printed without verse numbers: the notes quote their phrase only
+         'key_by_lemma': True},
+        {'book': '1MA', 'notes_page': 382, 'title': '1 Maccabees', 'contributor': 'G. Rawlinson', 'usfm': '52-1MAeng-kjv.usfm', 'leaves': (433, 613)},
+        {'book': '2MA', 'notes_page': 547, 'title': '2 Maccabees', 'contributor': 'G. Rawlinson', 'usfm': '53-2MAeng-kjv.usfm', 'leaves': (615, 724)},
     ],
-    'leaves': (11, 279),
-    'page_offset': (-45, -5, -10),
+    'leaves': (11, 724),
+    'page_offset': (-80, -5, -10),
     'work': "The Holy Bible according to the Authorized Version (A.D. 1611) ... Apocrypha, ed. Henry Wace, vol. 2 (London: John Murray, 1888)",
-    'pinned': {'holybibleaccordi02waceuoft_tess.leaves11-279.hocr': 'c5839938d4e4685f9d368f89d962e406c1ab4285008fc0d7f1052f79738fc95f'},
+    'pinned': {'holybibleaccordi02waceuoft_tess.leaves11-724.hocr': 'e87bb165a06cbd7a4e121c81ef36ac6d0e96b7bc678ec86551934754d1459cbc'},
 }
 
 
@@ -195,7 +209,7 @@ def load_kjv(zip_path):
 
 # ============================================================================ layout
 
-HEAD_RE = re.compile(r'(INTRO|ESDRAS|TOBIT|TOB|JUDITH|ESTHER|WISDOM|SOLOMON|ADDITION|ECCLESIAS|\[?v\.|^\[?[vνV]+\.?\s*[\dIl]|\b\d{1,3}\b)', re.I)
+HEAD_RE = re.compile(r'(INTRO|ESDRAS|TOBIT|TOB|JUDITH|ESTHER|WISDOM|SOLOMON|ADDITION|ECCLESIAS|BARUCH|JEREMY|SONG|CHILDREN|SUSANNA|DRAGON|MANASSES|MACCABEES|\[?v\.|^\[?[vνV]+\.?\s*[\dIl]|\b\d{1,3}\b)', re.I)
 CHAP_RE = re.compile(r'^\s*(CHAP[A-Z ]*\b|CHAPTER)')
 SIG_RE = re.compile(r'^\s*A\s?poc\.?\s*[-—–]', re.I)      # printer's signature at the page foot
 KJV_H = 48.5        # KJV text x_size ~50-58 px; notes ~42-46
@@ -586,7 +600,7 @@ def paragraphs(stream):
                 heading = False
             if heading and re.match(r'^\s*([§$]|APPENDIX|EXCURSUS|[IVXL]{1,4}\.\s)', l['text']):
                 letters = [c for c in l['text'] if c.isalpha()]
-                heading = l['indent'] >= 60 or sum(c.isupper() for c in letters) >= 0.4 * len(letters)
+                heading = (l['indent'] >= 60 and OCR != 'tesseract') or sum(c.isupper() for c in letters) >= 0.4 * len(letters)
             gap = OCR == 'tesseract' and i > 0 and (l['y0'] - g[i - 1]['y0'] > 100     # a wide gap, as after a block set apart
                                                     or (l['indent'] >= 10 and l['indent'] - g[i - 1]['indent'] >= 30))  # indented past the line above
             new = (l['indent'] >= INDENT or heading or gap or (fn and FN_START.match(l['text']) and l['indent'] >= -5)
@@ -745,6 +759,9 @@ def segment(paras, counts, first_ch, pageno, diag):
         chapter_start = None
     for k, p in enumerate(heads):
         n = heading_chapter(p['text'])
+        if OCR == 'tesseract' and not plan and chapter_start is not None and n == chapter_start:
+            plan[id(p)] = n         # the opening chapter's own heading, after notes that precede it
+            continue
         if n is not None and n in counts and cur_ch < n <= cur_ch + 2:
             plan[id(p)] = cur_ch = n
         elif n is None or n <= cur_ch or n > cur_ch + 2 or n not in counts:
@@ -754,6 +771,7 @@ def segment(paras, counts, first_ch, pageno, diag):
             if plan.get(id(p)) != n:
                 diag['chapter_heading_mismatch'].append({'page': pageno[p['leaf']], 'heading': p['text'][:40], 'parsed': n, 'used': plan.get(id(p))})
     chapter = chapter_start
+    headed = False
     for p in paras:
         page = pageno[p['leaf']]
         t = p['text'].strip()
@@ -775,6 +793,7 @@ def segment(paras, counts, first_ch, pageno, diag):
                 if use is None:
                     continue                  # duplicate / leaked KJV heading
                 chapter = use
+                headed = True
                 verse, mode, cur, since_heading = 0, 'notes', None, 0
             elif re.match(r'^\s*ADDIT', t) and chapter is not None:
                 mode = 'additional'
@@ -839,13 +858,13 @@ def segment(paras, counts, first_ch, pageno, diag):
             else:
                 lemma = None
         if is_new:
-            cur = {'kind': 'note' if mode == 'notes' else 'additional', 'chapter': chapter, 'verses': nums or [],
+            cur = {'kind': 'note' if mode == 'notes' else 'additional', 'chapter': chapter, 'verses': nums or [], 'pre_heading': not headed,
                    'explicit': explicit, 'star': star, 'lemma': lemma, 'paragraphs': [body], 'footnotes': [], 'pages': [page], 'flags': flags,
                    'title': None}
             entries.append(cur)
         else:
             if cur is None:
-                cur = {'kind': 'chapter-note', 'chapter': chapter, 'verses': [], 'explicit': False, 'lemma': None,
+                cur = {'kind': 'chapter-note', 'chapter': chapter, 'verses': [], 'explicit': False, 'lemma': None, 'pre_heading': not headed,
                        'paragraphs': [], 'footnotes': [], 'pages': [page], 'flags': [], 'title': None}
                 entries.append(cur)
             cur['paragraphs'].append(t)
@@ -1050,7 +1069,7 @@ LOOKALIKE_GREEK = {'pe': 'με', 'pov': 'μου', 'cov': 'σου', 'cou': 'σο�
                    'vids': 'υἱὸς', 'ov': 'οὐ', 'Ta': 'τὰ', 'péya': 'μέγα', 'pou': 'μου', 'ev': 'ἐν'}
 ROMAN_OK = re.compile(r'^(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$')
 CAPS_OK = set('''I A O LXX MS MSS AV RV EV AD BC CHAP CHAPTER NOTE NOTES VERSE VERSES TO OF THE AND ADDITIONAL INTRODUCTION
-TOBIT JUDITH ESDRAS WISDOM ESTHER SOLOMON ECCLESIASTICUS SIRACH BOOK BOOKS OT NT II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX
+TOBIT JUDITH ESDRAS WISDOM ESTHER SOLOMON ECCLESIASTICUS SIRACH BARUCH JEREMY SUSANNA DRAGON MANASSES MACCABEES BOOK BOOKS OT NT II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX
 XXI XXII XXIII XXIV XXV XXX XL L LORD GOD IN ON AT BY IS OR AS BE IT HE WE NO SO UP UK US OUR HIS HER ALL ART ORE'''.split())
 HEB_CONTEXT = re.compile(r'^\(?(Heb|Hebrew|Chald|Chaldee|Aram|Aramaic|Syr|Syriac|Targ|Talm|Rabb|root|word|words|written|reads?|form|Midrash|Megillath)\b', re.I)
 LATIN_FUNC = set('et est in ad quod qui quae que enim sed autem non cum ut ab de ex eum eius ejus sunt esse tibi mihi nos vos sicut super quia illi ille hoc haec me te se'.split())
@@ -1489,6 +1508,7 @@ def repair_intro(raw, diag):
 # ============================================================================ book assembly
 
 def build_book(cfg, pages, pageno, kjv, diag_all):
+    bid = cfg.get('id', cfg['book'])      # notes are numbered by this (BAR-0001, LJE-0001)
     lo, hi = cfg['leaves']
     bpages = [p for p in pages if lo <= p['leaf'] <= hi]
     # first leaf of the commentary, from the printed page in the volume's table of contents
@@ -1498,6 +1518,8 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
     stream = layout(bpages, notes_from, diag)
     paras = paragraphs(stream)
     verses = kjv[cfg['book']]
+    if cfg.get('chapters'):     # a work printed as part of a KJV book (the Epistle of Jeremy = Baruch 6)
+        verses = {k: v for k, v in verses.items() if cfg['chapters'][0] <= k[0] <= cfg['chapters'][1]}
     counts = collections.Counter()
     for (c, v) in verses:
         counts[c] = max(counts[c], v)
@@ -1506,14 +1528,34 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
     M = Matcher(verses)
     entries = recover(entries, counts, M)
     review_pre = []
+    if cfg.get('key_by_lemma'):
+        # no verse numbers in the text: find each note's phrase in the KJV, reading forward
+        order = sorted(verses)
+        pos = 0
+        for e in entries:
+            if e['kind'] != 'note' or e['explicit']:
+                continue
+            hit = None
+            if e['lemma']:
+                for k in order[pos:] + order[:pos]:
+                    if M.level(e['lemma'], k) in ('exact', 'fuzzy'):
+                        hit = k
+                        break
+            if hit:
+                pos = order.index(hit)
+                e['chapter'], e['verses'] = hit[0], [hit[1]]
+                e['flags'] = [f for f in e['flags'] if f not in ('verse-unknown', 'verse-inherited')] + ['verse-from-phrase']
+            elif e['lemma'] or e['kind'] == 'note':
+                e['chapter'], e['verses'] = order[pos][0], [order[pos][1]]
+                e['flags'] = [f for f in e['flags'] if f != 'verse-unknown'] + (['verse-inherited'] if 'verse-inherited' not in e['flags'] else [])
     for rx, why in cfg.get('drop', []):
         for e in [e for e in entries if e['paragraphs'] and re.search(rx, e['paragraphs'][0])]:
             entries.remove(e)
-            review_pre.append([cfg['book'], '', str(e['pages'][0]), '', 'dropped-not-commentary:' + why, e['paragraphs'][0][:90]])
+            review_pre.append([bid, '', str(e['pages'][0]), '', 'dropped-not-commentary:' + why, e['paragraphs'][0][:90]])
     if cfg.get('prologue'):
-        # notes before chapter 1's first numbered note are on the Prologue
+        # notes before chapter 1's heading and its first numbered note are on the Prologue
         for e in entries:
-            if e['chapter'] != first_ch or e['explicit']:
+            if e['chapter'] != first_ch or e['explicit'] or not e.get('pre_heading'):
                 break
             e['prologue'] = True
             e['verses'] = []
@@ -1532,12 +1574,24 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
         txt = cleanup(p['text'], st_)
         probs = [k for k in ('greek replaced', 'hebrew replaced', 'uncertain', 'garbled text', 'garbled refs') if st_[k]]
         if probs:
-            intro_review.append([cfg['book'], f"{cfg['book']}-intro", str(p['page']), '', 'intro:' + ','.join(x.replace(' ', '-') for x in probs), txt[:90]])
+            intro_review.append([bid, f"{bid}-intro", str(p['page']), '', 'intro:' + ','.join(x.replace(' ', '-') for x in probs), txt[:90]])
         (sections[-1]['footnotes'] if p['fn'] else sections[-1]['paragraphs']).append(txt)
         if not p['fn'] and re.match(r'^(\d{1,2}|[*†‡])\s+[A-Z‘“(]', txt) and not re.match(r'^\*\s\*', txt):
-            intro_review.append([cfg['book'], f"{cfg['book']}-intro", str(p['page']), '', 'intro:possible-footnote-in-text', txt[:90]])
+            intro_review.append([bid, f"{bid}-intro", str(p['page']), '', 'intro:possible-footnote-in-text', txt[:90]])
         for k in ('greek replaced', 'hebrew replaced'):
-            diag_all[cfg['book']][k] += st_[k]
+            diag_all[bid][k] += st_[k]
+
+    for heading, rx in cfg.get('missing_headings', []):     # a heading the OCR ran into the text
+        for k, sec in enumerate(sections):
+            j = next((j for j, t in enumerate(sec['paragraphs']) if re.search(rx, t)), None)
+            if j is not None:
+                rest = [re.sub(rx, '', sec['paragraphs'][j], count=1)] + sec['paragraphs'][j + 1:]
+                sections.insert(k + 1, {'heading': heading, 'paragraphs': rest, 'footnotes': [], 'page': sec['page']})
+                sec['paragraphs'] = sec['paragraphs'][:j]
+                intro_review.append([bid, f"{bid}-intro", '', '', 'intro:heading-restored', heading])
+                break
+        else:
+            raise SystemExit(f'{bid}: no paragraph for the missing heading {heading!r}')
 
     # ---- notes
     stats = collections.Counter()
@@ -1565,7 +1619,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
     entries = kept
     for e in entries:
         if not any(x.strip() for x in e['paragraphs'] + e['footnotes']):
-            review.append([cfg['book'], '', str(e['pages'][0]), str(e['chapter']), 'dropped-empty-note', (e['lemma'] or '')[:90]])
+            review.append([bid, '', str(e['pages'][0]), str(e['chapter']), 'dropped-empty-note', (e['lemma'] or '')[:90]])
             continue
         s = collections.Counter()
         paras_clean = [cleanup(x, s) for x in e['paragraphs']]
@@ -1626,12 +1680,12 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
         page = e['pages'][0]
         if e['kind'] == 'additional':
             nadd += 1
-            oid = f"{cfg['book']}-A{nadd:03d}"
+            oid = f"{bid}-A{nadd:03d}"
             addl_out.append({'id': oid, 'title': clean_heading(e['title']) if e.get('title') else None,
                              'kjv': kjvref if (vs or ch) else None, 'lemma': lemma, 'paragraphs': paras_clean + foot_clean, 'page': page, 'flags': flags})
         else:
             nnote += 1
-            oid = f"{cfg['book']}-{nnote:04d}"
+            oid = f"{bid}-{nnote:04d}"
             for v in vs:
                 covered.add((ch, v))
             rec = {'id': oid, 'kjv': kjvref, 'lemma': lemma, 'paragraphs': paras_clean + foot_clean, 'page': page, 'flags': flags}
@@ -1649,22 +1703,22 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
                     continue
                 seen_inferred.add(f)
             snippet = (lemma or (paras_clean[0] if paras_clean else ''))[:90]
-            review.append([cfg['book'], oid, str(page), f"{kjvref[0]}:{kjvref[1]}" if kjvref[1] else str(kjvref[0]), f, snippet])
+            review.append([bid, oid, str(page), f"{kjvref[0]}:{kjvref[1]}" if kjvref[1] else str(kjvref[0]), f, snippet])
     review.extend(intro_review)
     for pg_, how in diag.get('drop_caps', []):
-        review.append([cfg['book'], f"{cfg['book']}-intro", str(pg_), '', f'intro:drop-cap-restored:{how}', ''])
+        review.append([bid, f"{bid}-intro", str(pg_), '', f'intro:drop-cap-restored:{how}', ''])
     for pg_, txt in diag.get('drop_caps_unresolved', []):
-        review.append([cfg['book'], f"{cfg['book']}-intro", str(pg_), '', 'intro:possible-lost-drop-cap', txt])
+        review.append([bid, f"{bid}-intro", str(pg_), '', 'intro:possible-lost-drop-cap', txt])
     for leaf, text in diag['maybe_dropped']:
-        review.append([cfg['book'], '', str(pageno[leaf]), '', 'possible-dropped-line', text[:90]])
+        review.append([bid, '', str(pageno[leaf]), '', 'possible-dropped-line', text[:90]])
     for leaf, text in diag['maybe_kjv_leak']:
-        review.append([cfg['book'], '', str(pageno[leaf]), '', 'possible-kjv-text-in-notes', text[:90]])
+        review.append([bid, '', str(pageno[leaf]), '', 'possible-kjv-text-in-notes', text[:90]])
     for u in diag['unplaced']:
-        review.append([cfg['book'], '', str(u['page']), '', 'unplaced-text:' + u['why'], u['text'][:90]])
+        review.append([bid, '', str(u['page']), '', 'unplaced-text:' + u['why'], u['text'][:90]])
     for u in diag['out_of_range']:
-        review.append([cfg['book'], '', str(u['page']), str(u['ch']), f"verse-number-out-of-range:{u['raw']}", u['text'][:90]])
+        review.append([bid, '', str(u['page']), str(u['ch']), f"verse-number-out-of-range:{u['raw']}", u['text'][:90]])
     for u in diag['chapter_heading_mismatch']:
-        review.append([cfg['book'], '', str(u['page']), str(u['used']), f"chapter-heading-read-as:{u['parsed']}", u['heading'][:90]])
+        review.append([bid, '', str(u['page']), str(u['used']), f"chapter-heading-read-as:{u['parsed']}", u['heading'][:90]])
 
     total_verses = len(verses)
     covered_n = len(covered & set(verses))
@@ -1699,7 +1753,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
         'chapter_headings': diag.get('chapter_headings', []),
         'review_items': len(review),
     }
-    book = {'book': cfg['book'], 'title': cfg['title'], 'contributor': cfg['contributor'], 'pages': [pageno[lo], pageno[hi]],
+    book = {'book': cfg['book'], **({'id': bid, 'first': [first_ch, 1]} if bid != cfg['book'] else {}), 'title': cfg['title'], 'contributor': cfg['contributor'], 'pages': [pageno[lo], pageno[hi]],
             'introduction': [{'heading': s['heading'], 'paragraphs': s['paragraphs'], 'footnotes': s['footnotes']} for s in sections],
             'notes': notes_out, 'additional_notes': addl_out}
     return book, metrics, review
@@ -1743,7 +1797,7 @@ def main():
     a.out = a.out or os.path.join(root, 'pipeline', 'wace', f'wace_{vol}.json')
     a.review = a.review or os.path.join(root, 'pipeline', 'wace', f'review_{vol}.tsv')
     a.metrics = a.metrics or os.path.join(root, 'pipeline', 'wace', f'metrics_{vol}.json')
-    a.books = a.books or ','.join(b['book'] for b in BOOKS)
+    a.books = a.books or ','.join(b.get('id', b['book']) for b in BOOKS)
     os.makedirs(a.cache, exist_ok=True)
     outdir = os.path.dirname(os.path.abspath(a.out))
     review_path = a.review or os.path.join(outdir, 'review.tsv')
@@ -1806,11 +1860,12 @@ def main():
     books, metrics, review = [], {}, []
     diag_all = collections.defaultdict(collections.Counter)
     for cfg in BOOKS:
-        if cfg['book'] not in wanted:
+        if cfg.get('id', cfg['book']) not in wanted:
             continue
         b, m, r = build_book(cfg, pages, pageno, kjv, diag_all)
-        m['intro_markers'] = dict(sorted(diag_all[cfg['book']].items()))
-        books.append(b); metrics[cfg['book']] = m; review.extend(r)
+        bid = cfg.get('id', cfg['book'])
+        m['intro_markers'] = dict(sorted(diag_all[bid].items()))
+        books.append(b); metrics[bid] = m; review.extend(r)
     out = {'source': {'archive_id': ARCHIVE_ID, 'files': files,
                       'pages': f'{pageno[LEAF_FIRST]}-{pageno[LEAF_LAST]} (scan leaves {LEAF_FIRST}-{LEAF_LAST})',
                       'work': VOLUME2['work'] if a.volume == 2 else "The Holy Bible according to the Authorized Version (A.D. 1611) ... Apocrypha, ed. Henry Wace, vol. 1 (London: John Murray, 1888)",

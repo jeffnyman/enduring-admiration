@@ -1563,7 +1563,7 @@ def verify(con, report):
     say(f"- {cs}")
     per = dict(q("SELECT commentary_id, COUNT(*) FROM commentary_entry GROUP BY 1"))
     for cid, least in (("tyndale", 17000), ("uw", 90000), ("catena", 800), ("kd", 8500), ("henry", 5000),
-                       ("clarke", 20000), ("fathers", 21000), ("wace", 5500)):
+                       ("clarke", 20000), ("fathers", 21000), ("wace", 9000)):
         check(per.get(cid, 0) >= least, f"{cid}: {per.get(cid, 0)} entries (expected {least}+)")
     skipped = sum(v for k, v in cs.items() if "skipped" in k)
     check(skipped <= 0.005 * sum(per.values()), f"references outside Standard numbering: {skipped}")
@@ -1586,6 +1586,8 @@ def verify(con, report):
                               ("JON", 1, 17, {"tyndale", "uw", "kd", "henry", "clarke"}),
                               ("PSA", 23, 1, {"tyndale", "uw", "kd", "henry", "clarke", "fathers"}),
                               ("SIR", 10, 9, {"fathers", "wace"}), ("SIR", 1, 1, {"wace"}), ("SIR", 36, 1, {"wace"}),
+                              ("BAR", 1, 8, {"wace"}), ("BAR", 6, 10, {"wace"}), ("S3Y", 1, 2, {"wace"}), ("SUS", 1, 2, {"wace"}),
+                              ("BEL", 1, 2, {"wace"}), ("MAN", 1, 3, {"wace"}), ("1MA", 1, 1, {"wace"}), ("2MA", 15, 39, {"wace"}),
                               ("WIS", 7, 26, {"fathers", "wace"}),
                               ("TOB", 5, 3, {"wace"}), ("JDT", 8, 1, {"wace"}), ("1ES", 3, 1, {"wace"}),
                               ("ESG", 13, 9, {"wace"}), ("2ES", 7, 60, {"wace"}), ("2ES", 7, 111, {"wace"})):
@@ -1601,7 +1603,9 @@ def verify(con, report):
     check(heb == [(2, 1)], f"Jonah 1:17 language notes link to WLC Jonah 2:1 (got {heb})")
     wace_books = dict(q("SELECT book_id, COUNT(*) FROM commentary_entry WHERE commentary_id = 'wace' GROUP BY 1"))
     check(all(wace_books.get(b, 0) >= n for b, n in (("1ES", 400), ("2ES", 400), ("TOB", 300), ("JDT", 900),
-                                                       ("ESG", 120), ("WIS", 1200), ("SIR", 1700))),
+                                                       ("ESG", 120), ("WIS", 1200), ("SIR", 1700), ("BAR", 450),
+                                                       ("S3Y", 70), ("SUS", 60), ("BEL", 45), ("MAN", 30), ("1MA", 1400),
+                                                       ("2MA", 1050))),
           f"Wace notes for each book (volumes 1 and 2): {wace_books}")
     wskip = cs.get("wace: note without a usable verse (skipped)", 0)
     check(wskip <= 0.01 * sum(wace_books.values()), f"Wace notes whose verse couldn't be mapped: {wskip}")
@@ -1609,6 +1613,9 @@ def verify(con, report):
                 WHERE e.commentary_id = 'wace' AND e.title = 'On the missing fragment'""")[0]
     check(frag[0] and frag[0] >= S.canon_verse_id("2ES", 7, 36) and frag[1] <= S.canon_verse_id("2ES", 7, 105),
           f"Wace's notes on the 2 Esdras missing fragment sit on Standard 7:36-105 ({frag})")
+    lje = q("""SELECT r.start_canon FROM commentary_ref r JOIN commentary_entry e ON e.id = r.entry_id
+               WHERE e.commentary_id = 'wace' AND e.title = 'The Epistle of Jeremy: introduction'""")
+    check(lje == [(S.canon_verse_id("BAR", 6, 1),)], f"Wace's introduction to the Epistle of Jeremy sits on Baruch 6:1 ({lje})")
     pro = q("""SELECT COUNT(*), MIN(r.start_canon), MAX(r.end_canon) FROM commentary_ref r JOIN commentary_entry e
                ON e.id = r.entry_id WHERE e.commentary_id = 'wace' AND e.title = 'On the Prologue'""")[0]
     check(pro[0] >= 5 and pro[1] == pro[2] == S.canon_verse_id("SIR", 1, 1),

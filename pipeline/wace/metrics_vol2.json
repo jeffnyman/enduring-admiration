@@ -12,7 +12,7 @@
    37,
    239
   ],
-  "notes": 1865,
+  "notes": 1866,
   "additional_notes": 0,
   "notes_with_lemma": 1147,
   "kjv_verses": 1393,
@@ -31,14 +31,14 @@
   "verse_number_ocr_corrected": 2,
   "out_of_range_numbers": 17,
   "unplaced_paragraphs": 0,
-  "chapter_heading_mismatch": 11,
+  "chapter_heading_mismatch": 10,
   "notes_with_greek_marker": 79,
-  "notes_with_hebrew_marker": 195,
+  "notes_with_hebrew_marker": 191,
   "notes_with_uncertain_word": 45,
   "greek_marker_rate": 0.042,
   "greek_spans_kept": 686,
   "greek_spans_replaced": 92,
-  "hebrew_spans_replaced": 237,
+  "hebrew_spans_replaced": 230,
   "reference_numerals": {
    "ok": 1008,
    "auto_fixed": 39,
@@ -46,12 +46,12 @@
   },
   "ocr_nondictionary_rate_english": 0.0516,
   "tokens": {
-   "cap": 2192,
-   "eng": 100056,
+   "cap": 2203,
+   "eng": 100059,
    "greek": 1025,
    "junk": 5563,
    "latin": 9604,
-   "marker": 944,
+   "marker": 937,
    "punct": 456
   },
   "intro_repairs": {
@@ -65,9 +65,9 @@
    "sections": 11,
    "paragraphs": 154,
    "footnotes": 45,
-   "words": 24804
+   "words": 24806
   },
-  "notes_words": 120004,
+  "notes_words": 120011,
   "layout": {
    "head_lines": 475,
    "kjv_lines": 6155,
@@ -80,7 +80,7 @@
     39,
     "CHAPTER 1",
     1,
-    null
+    1
    ],
    [
     45,
@@ -143,7 +143,7 @@
     11
    ],
    [
-    77,
+    20,
     "CHAPTER XII.",
     12,
     12
@@ -383,10 +383,874 @@
     51
    ]
   ],
-  "review_items": 903,
+  "review_items": 899,
   "intro_markers": {
    "greek replaced": 17,
    "hebrew replaced": 11
+  }
+ },
+ "BAR": {
+  "pages": [
+   241,
+   286
+  ],
+  "intro_pages": [
+   241,
+   253
+  ],
+  "notes_pages": [
+   254,
+   286
+  ],
+  "notes": 337,
+  "additional_notes": 25,
+  "notes_with_lemma": 287,
+  "kjv_verses": 140,
+  "verses_covered": 137,
+  "verse_coverage": 0.979,
+  "lemma_check": {
+   "exact": 208,
+   "fuzzy": 84,
+   "neighbour": 2,
+   "no-lemma": 47,
+   "not-found": 6
+  },
+  "lemma_keyed_rate": 0.973,
+  "verse_recovered": 6,
+  "verse_rekeyed": 1,
+  "verse_number_ocr_corrected": 0,
+  "out_of_range_numbers": 2,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 2,
+  "notes_with_greek_marker": 15,
+  "notes_with_hebrew_marker": 6,
+  "notes_with_uncertain_word": 0,
+  "greek_marker_rate": 0.045,
+  "greek_spans_kept": 212,
+  "greek_spans_replaced": 28,
+  "hebrew_spans_replaced": 8,
+  "reference_numerals": {
+   "ok": 576,
+   "auto_fixed": 17,
+   "still_bad": 34
+  },
+  "ocr_nondictionary_rate_english": 0.0411,
+  "tokens": {
+   "cap": 354,
+   "eng": 17838,
+   "greek": 366,
+   "junk": 779,
+   "latin": 1420,
+   "marker": 174,
+   "punct": 28
+  },
+  "intro_repairs": {
+   "hyphenated paragraphs joined": 1,
+   "paragraphs joined": 9,
+   "short lines joined": 4
+  },
+  "intro": {
+   "sections": 9,
+   "paragraphs": 163,
+   "footnotes": 0,
+   "words": 8668
+  },
+  "notes_words": 20956,
+  "layout": {
+   "head_lines": 109,
+   "kjv_lines": 665,
+   "margin_lines": 73,
+   "toc_lines": 15,
+   "notes_from_leaf": 294
+  },
+  "chapter_headings": [
+   [
+    254,
+    "CHAPTER I.",
+    1,
+    1
+   ],
+   [
+    260,
+    "CHAPTER IL",
+    null,
+    2
+   ],
+   [
+    267,
+    "CHAPTER IIL",
+    null,
+    3
+   ],
+   [
+    278,
+    "CHAPTER IV.",
+    4,
+    4
+   ],
+   [
+    285,
+    "CHAPTER V.",
+    5,
+    5
+   ]
+  ],
+  "review_items": 110,
+  "intro_markers": {
+   "greek replaced": 4,
+   "hebrew replaced": 2
+  }
+ },
+ "LJE": {
+  "pages": [
+   287,
+   303
+  ],
+  "intro_pages": [
+   287,
+   291
+  ],
+  "notes_pages": [
+   292,
+   303
+  ],
+  "notes": 141,
+  "additional_notes": 7,
+  "notes_with_lemma": 122,
+  "kjv_verses": 73,
+  "verses_covered": 68,
+  "verse_coverage": 0.932,
+  "lemma_check": {
+   "exact": 84,
+   "fuzzy": 36,
+   "neighbour": 2,
+   "no-lemma": 18,
+   "not-found": 3
+  },
+  "lemma_keyed_rate": 0.96,
+  "verse_recovered": 2,
+  "verse_rekeyed": 0,
+  "verse_number_ocr_corrected": 0,
+  "out_of_range_numbers": 0,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 0,
+  "notes_with_greek_marker": 6,
+  "notes_with_hebrew_marker": 0,
+  "notes_with_uncertain_word": 3,
+  "greek_marker_rate": 0.043,
+  "greek_spans_kept": 100,
+  "greek_spans_replaced": 16,
+  "hebrew_spans_replaced": 0,
+  "reference_numerals": {
+   "ok": 82,
+   "auto_fixed": 6,
+   "still_bad": 4
+  },
+  "ocr_nondictionary_rate_english": 0.0412,
+  "tokens": {
+   "cap": 113,
+   "eng": 5099,
+   "greek": 189,
+   "junk": 224,
+   "latin": 279,
+   "marker": 37,
+   "punct": 23
+  },
+  "intro_repairs": {
+   "paragraphs joined": 2,
+   "short lines joined": 1
+  },
+  "intro": {
+   "sections": 7,
+   "paragraphs": 48,
+   "footnotes": 0,
+   "words": 2917
+  },
+  "notes_words": 5958,
+  "layout": {
+   "head_lines": 38,
+   "kjv_lines": 327,
+   "margin_lines": 13,
+   "toc_lines": 11,
+   "notes_from_leaf": 352
+  },
+  "chapter_headings": [],
+  "review_items": 35,
+  "intro_markers": {
+   "greek replaced": 0,
+   "hebrew replaced": 1
+  }
+ },
+ "S3Y": {
+  "pages": [
+   305,
+   322
+  ],
+  "intro_pages": [
+   305,
+   309
+  ],
+  "notes_pages": [
+   310,
+   322
+  ],
+  "notes": 89,
+  "additional_notes": 0,
+  "notes_with_lemma": 83,
+  "kjv_verses": 68,
+  "verses_covered": 61,
+  "verse_coverage": 0.897,
+  "lemma_check": {
+   "exact": 50,
+   "fuzzy": 23,
+   "neighbour": 4,
+   "no-lemma": 6,
+   "not-found": 5
+  },
+  "lemma_keyed_rate": 0.89,
+  "verse_recovered": 4,
+  "verse_rekeyed": 2,
+  "verse_number_ocr_corrected": 0,
+  "out_of_range_numbers": 1,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 0,
+  "notes_with_greek_marker": 18,
+  "notes_with_hebrew_marker": 17,
+  "notes_with_uncertain_word": 5,
+  "greek_marker_rate": 0.202,
+  "greek_spans_kept": 198,
+  "greek_spans_replaced": 22,
+  "hebrew_spans_replaced": 21,
+  "reference_numerals": {
+   "ok": 177,
+   "auto_fixed": 11,
+   "still_bad": 9
+  },
+  "ocr_nondictionary_rate_english": 0.0501,
+  "tokens": {
+   "cap": 286,
+   "eng": 6817,
+   "greek": 332,
+   "junk": 375,
+   "latin": 564,
+   "marker": 71,
+   "punct": 21
+  },
+  "intro_repairs": {
+   "hyphenated paragraphs joined": 1,
+   "short lines joined": 8
+  },
+  "intro": {
+   "sections": 1,
+   "paragraphs": 23,
+   "footnotes": 1,
+   "words": 3006
+  },
+  "notes_words": 8466,
+  "layout": {
+   "head_lines": 31,
+   "kjv_lines": 276,
+   "margin_lines": 16,
+   "toc_lines": 1,
+   "notes_from_leaf": 370
+  },
+  "chapter_headings": [],
+  "review_items": 79,
+  "intro_markers": {
+   "greek replaced": 0,
+   "hebrew replaced": 2
+  }
+ },
+ "SUS": {
+  "pages": [
+   323,
+   343
+  ],
+  "intro_pages": [
+   323,
+   331
+  ],
+  "notes_pages": [
+   332,
+   343
+  ],
+  "notes": 79,
+  "additional_notes": 0,
+  "notes_with_lemma": 72,
+  "kjv_verses": 64,
+  "verses_covered": 54,
+  "verse_coverage": 0.844,
+  "lemma_check": {
+   "exact": 52,
+   "fuzzy": 16,
+   "neighbour": 1,
+   "no-lemma": 6,
+   "not-found": 3
+  },
+  "lemma_keyed_rate": 0.944,
+  "verse_recovered": 0,
+  "verse_rekeyed": 0,
+  "verse_number_ocr_corrected": 1,
+  "out_of_range_numbers": 1,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 0,
+  "notes_with_greek_marker": 14,
+  "notes_with_hebrew_marker": 4,
+  "notes_with_uncertain_word": 1,
+  "greek_marker_rate": 0.177,
+  "greek_spans_kept": 146,
+  "greek_spans_replaced": 17,
+  "hebrew_spans_replaced": 5,
+  "reference_numerals": {
+   "ok": 209,
+   "auto_fixed": 19,
+   "still_bad": 14
+  },
+  "ocr_nondictionary_rate_english": 0.0563,
+  "tokens": {
+   "cap": 145,
+   "eng": 5992,
+   "greek": 285,
+   "junk": 366,
+   "latin": 274,
+   "marker": 31,
+   "punct": 15
+  },
+  "intro_repairs": {
+   "hyphenated paragraphs joined": 2,
+   "paragraphs joined": 8,
+   "short lines joined": 2
+  },
+  "intro": {
+   "sections": 1,
+   "paragraphs": 26,
+   "footnotes": 2,
+   "words": 5866
+  },
+  "notes_words": 7108,
+  "layout": {
+   "head_lines": 49,
+   "kjv_lines": 266,
+   "margin_lines": 10,
+   "toc_lines": 2,
+   "notes_from_leaf": 392
+  },
+  "chapter_headings": [],
+  "review_items": 58,
+  "intro_markers": {
+   "greek replaced": 8,
+   "hebrew replaced": 13
+  }
+ },
+ "BEL": {
+  "pages": [
+   344,
+   360
+  ],
+  "intro_pages": [
+   344,
+   350
+  ],
+  "notes_pages": [
+   351,
+   360
+  ],
+  "notes": 57,
+  "additional_notes": 0,
+  "notes_with_lemma": 53,
+  "kjv_verses": 42,
+  "verses_covered": 33,
+  "verse_coverage": 0.786,
+  "lemma_check": {
+   "exact": 31,
+   "fuzzy": 16,
+   "no-lemma": 4,
+   "not-found": 5
+  },
+  "lemma_keyed_rate": 0.904,
+  "verse_recovered": 4,
+  "verse_rekeyed": 0,
+  "verse_number_ocr_corrected": 0,
+  "out_of_range_numbers": 0,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 0,
+  "notes_with_greek_marker": 16,
+  "notes_with_hebrew_marker": 4,
+  "notes_with_uncertain_word": 3,
+  "greek_marker_rate": 0.281,
+  "greek_spans_kept": 119,
+  "greek_spans_replaced": 18,
+  "hebrew_spans_replaced": 4,
+  "reference_numerals": {
+   "ok": 157,
+   "auto_fixed": 9,
+   "still_bad": 6
+  },
+  "ocr_nondictionary_rate_english": 0.0545,
+  "tokens": {
+   "cap": 234,
+   "eng": 5089,
+   "greek": 204,
+   "junk": 307,
+   "latin": 139,
+   "marker": 25,
+   "punct": 15
+  },
+  "intro_repairs": {
+   "hyphenated paragraphs joined": 1,
+   "paragraphs joined": 11,
+   "short lines joined": 8
+  },
+  "intro": {
+   "sections": 1,
+   "paragraphs": 26,
+   "footnotes": 2,
+   "words": 3997
+  },
+  "notes_words": 6014,
+  "layout": {
+   "head_lines": 35,
+   "kjv_lines": 197,
+   "margin_lines": 9,
+   "toc_lines": 3,
+   "notes_from_leaf": 411
+  },
+  "chapter_headings": [],
+  "review_items": 51,
+  "intro_markers": {
+   "greek replaced": 1,
+   "hebrew replaced": 1
+  }
+ },
+ "MAN": {
+  "pages": [
+   361,
+   371
+  ],
+  "intro_pages": [
+   361,
+   365
+  ],
+  "notes_pages": [
+   366,
+   371
+  ],
+  "notes": 36,
+  "additional_notes": 0,
+  "notes_with_lemma": 35,
+  "kjv_verses": 15,
+  "verses_covered": 15,
+  "verse_coverage": 1.0,
+  "lemma_check": {
+   "exact": 25,
+   "fuzzy": 9,
+   "not-found": 1
+  },
+  "lemma_keyed_rate": 0.971,
+  "verse_recovered": 0,
+  "verse_rekeyed": 0,
+  "verse_number_ocr_corrected": 0,
+  "out_of_range_numbers": 0,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 0,
+  "notes_with_greek_marker": 9,
+  "notes_with_hebrew_marker": 3,
+  "notes_with_uncertain_word": 2,
+  "greek_marker_rate": 0.25,
+  "greek_spans_kept": 85,
+  "greek_spans_replaced": 16,
+  "hebrew_spans_replaced": 3,
+  "reference_numerals": {
+   "ok": 137,
+   "auto_fixed": 12,
+   "still_bad": 4
+  },
+  "ocr_nondictionary_rate_english": 0.055,
+  "tokens": {
+   "cap": 91,
+   "eng": 3463,
+   "greek": 170,
+   "junk": 207,
+   "latin": 163,
+   "marker": 23,
+   "punct": 12
+  },
+  "intro_repairs": {
+   "hyphenated paragraphs joined": 1,
+   "paragraphs joined": 1,
+   "short lines joined": 3
+  },
+  "intro": {
+   "sections": 1,
+   "paragraphs": 21,
+   "footnotes": 7,
+   "words": 3517
+  },
+  "notes_words": 4129,
+  "layout": {
+   "head_lines": 17,
+   "kjv_lines": 85,
+   "margin_lines": 11,
+   "toc_lines": 2,
+   "notes_from_leaf": 426
+  },
+  "chapter_headings": [],
+  "review_items": 66,
+  "intro_markers": {
+   "greek replaced": 4,
+   "hebrew replaced": 0
+  }
+ },
+ "1MA": {
+  "pages": [
+   373,
+   537
+  ],
+  "intro_pages": [
+   373,
+   381
+  ],
+  "notes_pages": [
+   382,
+   537
+  ],
+  "notes": 1547,
+  "additional_notes": 0,
+  "notes_with_lemma": 1423,
+  "kjv_verses": 924,
+  "verses_covered": 924,
+  "verse_coverage": 1.0,
+  "lemma_check": {
+   "exact": 845,
+   "fuzzy": 496,
+   "neighbour": 30,
+   "no-lemma": 121,
+   "not-found": 52
+  },
+  "lemma_keyed_rate": 0.942,
+  "verse_recovered": 11,
+  "verse_rekeyed": 22,
+  "verse_number_ocr_corrected": 2,
+  "out_of_range_numbers": 23,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 5,
+  "notes_with_greek_marker": 21,
+  "notes_with_hebrew_marker": 9,
+  "notes_with_uncertain_word": 3,
+  "greek_marker_rate": 0.014,
+  "greek_spans_kept": 172,
+  "greek_spans_replaced": 23,
+  "hebrew_spans_replaced": 9,
+  "reference_numerals": {
+   "ok": 1490,
+   "auto_fixed": 57,
+   "still_bad": 131
+  },
+  "ocr_nondictionary_rate_english": 0.0538,
+  "tokens": {
+   "cap": 3808,
+   "eng": 74697,
+   "greek": 248,
+   "junk": 4465,
+   "latin": 3458,
+   "marker": 126,
+   "punct": 130
+  },
+  "intro_repairs": {
+   "drop caps restored": 1,
+   "paragraphs joined": 7,
+   "short lines joined": 16
+  },
+  "intro": {
+   "sections": 8,
+   "paragraphs": 39,
+   "footnotes": 14,
+   "words": 5214
+  },
+  "notes_words": 86936,
+  "layout": {
+   "head_lines": 388,
+   "kjv_lines": 4677,
+   "margin_lines": 135,
+   "toc_lines": 17,
+   "notes_from_leaf": 442
+  },
+  "chapter_headings": [
+   [
+    382,
+    "CHAPTER L",
+    50,
+    1
+   ],
+   [
+    394,
+    "CHAPTER II.",
+    2,
+    2
+   ],
+   [
+    405,
+    "CHAPTER III.",
+    3,
+    3
+   ],
+   [
+    415,
+    "CHAPTER IV,",
+    4,
+    4
+   ],
+   [
+    426,
+    "CHAPTER 'V.",
+    5,
+    5
+   ],
+   [
+    436,
+    "CHAPTER VI.",
+    6,
+    6
+   ],
+   [
+    446,
+    "CHAPTER VIL",
+    null,
+    7
+   ],
+   [
+    453,
+    "CHAPTER VIIL",
+    null,
+    8
+   ],
+   [
+    461,
+    "CHAPTER IX.",
+    9,
+    9
+   ],
+   [
+    472,
+    "CHAPTER X.",
+    10,
+    10
+   ],
+   [
+    485,
+    "CHAPTER XI.",
+    11,
+    11
+   ],
+   [
+    499,
+    "CHAPTER XII.",
+    12,
+    12
+   ],
+   [
+    507,
+    "CHAPTER XIIL",
+    null,
+    13
+   ],
+   [
+    516,
+    "CHAPTER XIV.",
+    14,
+    14
+   ],
+   [
+    525,
+    "CHAPTER XV,",
+    15,
+    15
+   ],
+   [
+    533,
+    "CHAPTER XVL",
+    null,
+    16
+   ]
+  ],
+  "review_items": 332,
+  "intro_markers": {
+   "greek replaced": 4,
+   "hebrew replaced": 8
+  }
+ },
+ "2MA": {
+  "pages": [
+   539,
+   648
+  ],
+  "intro_pages": [
+   539,
+   546
+  ],
+  "notes_pages": [
+   547,
+   648
+  ],
+  "notes": 1153,
+  "additional_notes": 0,
+  "notes_with_lemma": 1054,
+  "kjv_verses": 555,
+  "verses_covered": 548,
+  "verse_coverage": 0.987,
+  "lemma_check": {
+   "exact": 578,
+   "fuzzy": 394,
+   "neighbour": 34,
+   "no-lemma": 85,
+   "not-found": 48
+  },
+  "lemma_keyed_rate": 0.922,
+  "verse_recovered": 12,
+  "verse_rekeyed": 24,
+  "verse_number_ocr_corrected": 1,
+  "out_of_range_numbers": 22,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 3,
+  "notes_with_greek_marker": 19,
+  "notes_with_hebrew_marker": 4,
+  "notes_with_uncertain_word": 12,
+  "greek_marker_rate": 0.016,
+  "greek_spans_kept": 178,
+  "greek_spans_replaced": 20,
+  "hebrew_spans_replaced": 4,
+  "reference_numerals": {
+   "ok": 1022,
+   "auto_fixed": 41,
+   "still_bad": 77
+  },
+  "ocr_nondictionary_rate_english": 0.049,
+  "tokens": {
+   "cap": 1972,
+   "eng": 45502,
+   "greek": 262,
+   "junk": 2447,
+   "latin": 2474,
+   "marker": 77,
+   "punct": 109
+  },
+  "intro_repairs": {
+   "drop caps restored": 1,
+   "footnotes moved": 3,
+   "hyphenated paragraphs joined": 2,
+   "paragraphs joined": 9,
+   "short lines joined": 53
+  },
+  "intro": {
+   "sections": 7,
+   "paragraphs": 36,
+   "footnotes": 14,
+   "words": 4784
+  },
+  "notes_words": 52846,
+  "layout": {
+   "head_lines": 281,
+   "kjv_lines": 3312,
+   "margin_lines": 164,
+   "toc_lines": 16,
+   "notes_from_leaf": 623
+  },
+  "chapter_headings": [
+   [
+    547,
+    "CHAPTER IL",
+    null,
+    1
+   ],
+   [
+    554,
+    "CHAPTER II.",
+    2,
+    2
+   ],
+   [
+    560,
+    "CHAPTER IIL",
+    null,
+    3
+   ],
+   [
+    567,
+    "CHAPTER IV.",
+    4,
+    4
+   ],
+   [
+    577,
+    "CHAPTER V.",
+    5,
+    5
+   ],
+   [
+    583,
+    "CHAPTER VI.",
+    6,
+    6
+   ],
+   [
+    589,
+    "CHAPTER VIL",
+    null,
+    7
+   ],
+   [
+    594,
+    "CHAPTER VIII",
+    8,
+    8
+   ],
+   [
+    601,
+    "CHAPTER IX.",
+    9,
+    9
+   ],
+   [
+    607,
+    "CHAPTER X.",
+    10,
+    10
+   ],
+   [
+    614,
+    "CHAPTER XI.",
+    11,
+    11
+   ],
+   [
+    620,
+    "CHAPTER XII",
+    12,
+    12
+   ],
+   [
+    628,
+    "CHAPTER XIII",
+    13,
+    13
+   ],
+   [
+    634,
+    "CHAPTER XIV.",
+    14,
+    14
+   ],
+   [
+    641,
+    "CHAPTER XV,",
+    15,
+    15
+   ]
+  ],
+  "review_items": 294,
+  "intro_markers": {
+   "greek replaced": 4,
+   "hebrew replaced": 0
   }
  }
 }

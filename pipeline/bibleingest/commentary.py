@@ -74,12 +74,12 @@ COMMENTARIES = [
                      "Greek mostly lacks accents."),
     dict(id="wace", source_id="wace-vol1", title="The Apocrypha, with an Explanatory and Critical Commentary",
          short_title="Wace (Apocrypha)",
-         author="ed. Henry Wace; J. H. Lupton, J. M. Fuller, C. J. Ball, F. W. Farrar, A. Edersheim",
+         author="ed. Henry Wace; J. H. Lupton, J. M. Fuller, C. J. Ball, F. W. Farrar, A. Edersheim, E. H. Gifford, G. Rawlinson",
          written="1888 (the 'Speaker's Commentary')",
          tradition="Church of England scholarship of the 19th century",
          description="The one full commentary on the deuterocanonical books here: introductions and verse-by-verse "
                      "notes by Anglican scholars on the Greek, Latin and Hebrew versions, history and interpretation. "
-                     "So far 1 and 2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom (volume 1) and Sirach (volume 2). It comments on the "
+                     "It covers the whole King James Apocrypha, from 1 Esdras to 2 Maccabees. It comments on the "
                      "King James Apocrypha, so its quoted phrases are the KJV's. This text was made from scanned pages "
                      "by OCR and may contain errors; [Greek] and [Hebrew] mark words the scan didn't capture."),
     dict(id="kd", source_id="crosswire-kd", title="Biblical Commentary on the Old Testament", short_title="Keil & Delitzsch",
@@ -578,7 +578,7 @@ def _wace_para(text: str) -> str:
 def apply_wace_corrections(data: dict, rows: list[tuple[str, str, str, str]]) -> int:
     """Apply hand corrections (pipeline/wace/corrections_vol1.tsv). Each find text must occur
     exactly once in its place, so a correction that no longer matches fails loudly."""
-    books = {b["book"]: b for b in data["books"]}
+    books = {b.get("id", b["book"]): b for b in data["books"]}
     for book, where, find, repl in rows:
         b = books[book]
         if where == "intro":
@@ -616,7 +616,8 @@ def wace(data: dict, kjva: dict, stats) -> list[Entry]:
 
     for bk in data["books"]:
         book = bk["book"]
-        first = span(book, (1, 1, 1, 1))
+        fc, fv = bk.get("first", (1, 1))         # the Epistle of Jeremy starts at Baruch 6:1
+        first = span(book, (fc, fv, fc, fv))
         if bk.get("introduction") and first:
             parts = []
             for sec in bk["introduction"]:
@@ -624,7 +625,7 @@ def wace(data: dict, kjva: dict, stats) -> list[Entry]:
                     parts.append(f"<h4>{_wace_para(sec['heading'])}</h4>")
                 parts += [f"<p>{_wace_para(t)}</p>" for t in sec.get("paragraphs", [])]
                 parts += [f'<p><span class="note">{_wace_para(t)}</span></p>' for t in sec.get("footnotes", [])]
-            entries.append(Entry("wace", "intro", [(book, 1, 1, 1, 1)], "".join(parts), title=f"{bk['title']}: introduction",
+            entries.append(Entry("wace", "intro", [(book, fc, fv, fc, fv)], "".join(parts), title=f"{bk['title']}: introduction",
                                  label=bk["contributor"], sort=0, spans=[first]))
         for kind_list, extra in ((bk.get("notes", []), False), (bk.get("additional_notes", []), True)):
             for n in kind_list:
@@ -633,7 +634,7 @@ def wace(data: dict, kjva: dict, stats) -> list[Entry]:
                     sp = (canon_verse_id(book, c1, v1), canon_verse_id(book, c2, v2))
                     ref = (book, c1, v1, c2, v2)
                 elif n.get("prologue"):
-                    sp, ref = first, (book, 1, 1, 1, 1)
+                    sp, ref = first, (book, fc, fv, fc, fv)
                 elif n.get("kjv") and n["kjv"][0]:
                     sp = span(book, n["kjv"])
                     c1, v1, c2, v2 = n["kjv"]

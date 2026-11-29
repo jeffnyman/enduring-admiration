@@ -12,7 +12,7 @@ number, roman numeral or reference ("@@pwmos" -> "ἄνθρωπος"), and along
 verse references as Greek ("16;" -> "τό"), which is why the English-only reading is the base.
 
 usage: .venv/bin/python -I pipeline/ocr_wace.py --tesseract PATH --tessdata DIR [--jobs N]
-         (defaults: --cache data/cache/wace, leaves 11-279: Ecclesiasticus)
+         (defaults: --cache data/cache/wace, leaves 11-724: Ecclesiasticus to 2 Maccabees)
 
 Needs Tesseract 5 and the tessdata_best models eng and grc (their sha256 are pinned below).
 The output, data/cache/wace/holybibleaccordi02waceuoft_tess.leavesA-B.hocr, is one hOCR file
@@ -24,10 +24,11 @@ import argparse, concurrent.futures as cf, hashlib, html, json, os, re, subproce
 ARCHIVE_ID = 'holybibleaccordi02waceuoft'
 IA = f'https://archive.org/download/{ARCHIVE_ID}/{ARCHIVE_ID}'
 USER_AGENT = 'curate-wace/1.0 (public-domain text pipeline)'
-LEAVES = (11, 279)
-# Pages 172-199 were photographed twice: leaves 182-209 are a first, uncropped and skewed capture
-# (the scanner bed shows around the page), leaves 210-237 the clean one. The first is skipped.
-SKIP = range(182, 210)
+LEAVES = (11, 724)
+# Three runs of pages were photographed twice. The first capture of each is uncropped and skewed
+# (the scanner bed shows around the page) and is skipped; the second is the clean one:
+# pp. 172-199 (leaves 182-209 = 210-237), pp. 260-279 (300-319 = 320-339), pp. 526-541 (586-601 = 602-617).
+SKIP = (range(182, 210), range(300, 320), range(586, 602))
 MODELS = {   # tesseract-ocr/tessdata_best
     'eng.traineddata': '8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba',
     'grc.traineddata': 'dfc9bda286cd9d8755b1832e5731a5425d1cf0803393a5fa6dee078466178cf1',
@@ -161,11 +162,11 @@ def main():
         return leaf, page_div(merged, leaf), st, sha256_file(img)
 
     with cf.ThreadPoolExecutor(a.jobs) as ex:
-        res = sorted(ex.map(one, [x for x in range(lo, hi + 1) if x not in SKIP]))
+        res = sorted(ex.map(one, [x for x in range(lo, hi + 1) if not any(x in r for r in SKIP)]))
     images = hashlib.sha256()
     for leaf, _, _, d in res:
         images.update(f'{leaf:04d} {d}\n'.encode())
-    meta = {'archive_id': ARCHIVE_ID, 'leaves': [lo, hi], 'skipped': [SKIP.start, SKIP.stop - 1], 'tesseract': version, 'models': MODELS,
+    meta = {'archive_id': ARCHIVE_ID, 'leaves': [lo, hi], 'skipped': [[r.start, r.stop - 1] for r in SKIP], 'tesseract': version, 'models': MODELS,
             'images_sha256': images.hexdigest(), 'words': sum(r[2]['words'] for r in res),
             'greek_words': sum(r[2]['greek_words'] for r in res), 'greek_by_run': sum(r[2]['greek_by_run'] for r in res)}
     out = os.path.join(a.cache, f'{ARCHIVE_ID}_tess.leaves{lo}-{hi}.hocr')
