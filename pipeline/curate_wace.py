@@ -8,6 +8,9 @@ Source: University of Toronto scans on archive.org, `holybibleaccordi01waceuoft`
 books is downloaded (via the item's hOCR page index). Volume 2: archive.org's OCR of it has no
 Greek, so it is read from the OCR made by pipeline/ocr_wace.py (Tesseract), pinned below; its
 lines are told apart (KJV text or notes) by line pitch, since Tesseract's x_size is noisy.
+Hebrew, in both volumes, comes from ocr_wace.py's English+Hebrew reading of the page images
+(ARCHIVE_ID_heb.leavesA-B.tsv, pinned): where the parser finds Hebrew (OCR junk it would
+otherwise mark [Hebrew]), it uses the Hebrew read at that place, if Tesseract was confident of it.
 
 usage: .venv/bin/python -I pipeline/curate_wace.py [--volume 2]
          (defaults: --cache data/cache/wace, --out pipeline/wace/wace_volN.json, --review
@@ -51,6 +54,7 @@ PINNED = {
     f'{ARCHIVE_ID}_hocr_pageindex.json.gz': '965883d8a7c0151c369b3a1e372b9e22989de23714d00edbe990c982ee14d720',
     f'{ARCHIVE_ID}_hocr.leaves{LEAF_FIRST}-{LEAF_LAST}.html': '8f4f18d7c8ca5f9d78f6337ad1f7bf38d47748aebe753ec929f0064683f11f7a',
     'eng-kjv_usfm.zip': '9d37aa78180ceefd5e4aeeaedceccf16f21484e5eb17d5662e8beff31bc3d8a5',
+    f'{ARCHIVE_ID}_heb.leaves{LEAF_FIRST}-{LEAF_LAST}.tsv': 'd2e7a351514e25f47f80560ae773b171a1fa1919182838df0a99d3d274b93f9f',
 }
 # archive.org metadata for the full hOCR file (the range is a slice of it)
 HOCR_FULL = {'name': f'{ARCHIVE_ID}_hocr.html', 'bytes': 70794056, 'sha1': '573dc0d7991dd4dd7c19877ab1b40ee05ecc106b'}
@@ -86,7 +90,8 @@ VOLUME2 = {
     'leaves': (11, 724),
     'page_offset': (-80, -5, -10),
     'work': "The Holy Bible according to the Authorized Version (A.D. 1611) ... Apocrypha, ed. Henry Wace, vol. 2 (London: John Murray, 1888)",
-    'pinned': {'holybibleaccordi02waceuoft_tess.leaves11-724.hocr': 'e87bb165a06cbd7a4e121c81ef36ac6d0e96b7bc678ec86551934754d1459cbc'},
+    'pinned': {'holybibleaccordi02waceuoft_tess.leaves11-724.hocr': 'e87bb165a06cbd7a4e121c81ef36ac6d0e96b7bc678ec86551934754d1459cbc',
+               'holybibleaccordi02waceuoft_heb.leaves11-724.tsv': 'a3a80a1977fc2cd871512f3313111d5b39092e003894ba29d7b33cb230f17dd7'},
 }
 
 
@@ -1072,6 +1077,10 @@ CAPS_OK = set('''I A O LXX MS MSS AV RV EV AD BC CHAP CHAPTER NOTE NOTES VERSE V
 TOBIT JUDITH ESDRAS WISDOM ESTHER SOLOMON ECCLESIASTICUS SIRACH BARUCH JEREMY SUSANNA DRAGON MANASSES MACCABEES BOOK BOOKS OT NT II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX
 XXI XXII XXIII XXIV XXV XXX XL L LORD GOD IN ON AT BY IS OR AS BE IT HE WE NO SO UP UK US OUR HIS HER ALL ART ORE'''.split())
 HEB_CONTEXT = re.compile(r'^\(?(Heb|Hebrew|Chald|Chaldee|Aram|Aramaic|Syr|Syriac|Targ|Talm|Rabb|root|word|words|written|reads?|form|Midrash|Megillath)\b', re.I)
+HEB_CORE = '.,;:!?()[]{}“”"‘’\'|'
+HEB_MIN_CONF = 60       # Tesseract's confidence below which a Hebrew reading is not used
+HEBREW = {}             # junk word as read in English -> [(page, Hebrew, confidence)], from ocr_wace.py's eng+heb reading
+HEB_PAGES = None        # the pages of the note being cleaned: a Hebrew reading is used only from them
 LATIN_FUNC = set('et est in ad quod qui quae que enim sed autem non cum ut ab de ex eum eius ejus sunt esse tibi mihi nos vos sicut super quia illi ille hoc haec me te se'.split())
 
 
@@ -1111,6 +1120,85 @@ def is_hebrew_junk(t):
     if re.fullmatch('[Α-ΩἈ-ὯᾸ-Ὼͅ-ͯ]{1,6}', core) and strip_acc(core) not in GVOCAB:
         return True        # Greek capitals only, not a Greek word
     return False
+
+
+def load_hebrew(path, pageno):
+    """ocr_wace.py's Hebrew readings: leaf, bbox, word as read in English, Hebrew, confidence."""
+    out = collections.defaultdict(list)
+    for line in open(path, encoding='utf-8'):
+        if line.startswith('#') or line.startswith('leaf\t'):
+            continue
+        leaf, _, base, heb, conf = line.rstrip('\n').split('\t')
+        core = base.strip(HEB_CORE)
+        if core and heb and int(leaf) in pageno:
+            out[core].append((pageno[int(leaf)], heb, int(conf)))
+    return dict(out)
+
+
+def hebrew_for(tok):
+    """The Hebrew read at this word's place, if every reading of it on the note's pages agrees and
+    Tesseract was confident of it; otherwise None."""
+    core = tok.strip(HEB_CORE)
+    if GREEK_RE.search(core) and not any(c.isupper() for c in core):
+        return None                      # a Greek word as read (volume 1's OCR reads Greek), not Hebrew read as
+                                         # Greek capitals ("ΔἽΠ")
+    got = {(h, c >= HEB_MIN_CONF) for pg, h, c in HEBREW.get(core, ()) if HEB_PAGES is None or pg in HEB_PAGES}
+    return next(iter(got))[0] if len(got) == 1 and next(iter(got))[1] else None
+
+
+def hebrew_text(span, stats, before=''):
+    """A run of tokens marked Hebrew: the Hebrew read at each place, English words kept, and
+    [Hebrew] where no Hebrew was read. Hebrew words with only a space between them are one
+    right-to-left phrase, so their left-to-right order on the page is reversed. A ")" or "]" at
+    a Hebrew word is the OCR's reading of a letter (vav, a final letter), not a bracket, unless
+    one is open in the text before it."""
+    groups = []
+    depth = {')': before.count('(') - before.count(')'), ']': before.count('[') - before.count(']')}
+    for t in span:
+        lead = re.match(r'^[(“‘"\[]*', t).group(0)
+        trail = re.search(r'[)”’",;:.\]]*$', t[len(lead):]).group(0)
+        core = t[len(lead):len(t) - len(trail)]
+        heb = hebrew_for(t)
+        if heb:
+            for c in '([':
+                depth[')]'['(['.index(c)]] += lead.count(c)
+            kept = ''
+            for c in trail:
+                if c in depth:
+                    if depth[c] <= 0:
+                        continue
+                    depth[c] -= 1
+                kept += c
+            trail = kept
+        else:
+            for o, c in (('(', ')'), ('[', ']')):
+                depth[c] += t.count(o) - t.count(c)
+            lead = re.match(r'^[(“‘"]*', t).group(0)          # as for [Greek]: brackets stay with the junk
+            trail = re.search(r'[)”’",;:.]*$', t[len(lead):]).group(0)
+            core = t[len(lead):len(t) - len(trail)]
+        kind = 'E' if not heb and core and tok_class(core) == 'eng' else 'R'
+        g = groups[-1] if groups else None
+        if g and g['kind'] == kind == 'R' and not g['trail'] and not lead:
+            g['items'].append(heb)
+            g['trail'] = trail
+        else:
+            groups.append({'kind': kind, 'lead': lead, 'items': [heb if kind == 'R' else core], 'trail': trail})
+    out = []
+    for g in groups:
+        if g['kind'] == 'R':         # one right-to-left run: its words in reading order, [Hebrew] where none was read
+            words = []
+            for h in reversed(g['items']):
+                if h:
+                    words.append(h)
+                    stats['hebrew read'] += 1
+                elif not words or words[-1] != '[Hebrew]':
+                    words.append('[Hebrew]')
+                    stats['hebrew replaced'] += 1
+            text = ' '.join(words)
+        else:
+            text = g['items'][0]
+        out.append(g['lead'] + text + g['trail'])
+    return ' '.join(out)
 
 
 def fix_false_greek(toks, stats):
@@ -1283,10 +1371,13 @@ def cleanup(text, stats):
             j = k
             while j + 1 < len(toks) and marks[j + 1] == marks[k]:
                 j += 1
-            lead = re.match(r'^[(“‘"]*', toks[k]).group(0)
-            trail = re.search(r'[)”’",;:.]*$', toks[j]).group(0)
-            out.append(lead + ('[Hebrew]' if marks[k] == 'H' else '[Greek]') + trail)
-            stats['hebrew replaced' if marks[k] == 'H' else 'greek replaced'] += 1
+            if marks[k] == 'H':
+                out.append(hebrew_text(toks[k:j + 1], stats, ' '.join(out)))
+            else:
+                lead = re.match(r'^[(“‘"]*', toks[k]).group(0)
+                trail = re.search(r'[)”’",;:.]*$', toks[j]).group(0)
+                out.append(lead + '[Greek]' + trail)
+                stats['greek replaced'] += 1
             k = j + 1
         else:
             out.append(toks[k]); k += 1
@@ -1508,6 +1599,7 @@ def repair_intro(raw, diag):
 # ============================================================================ book assembly
 
 def build_book(cfg, pages, pageno, kjv, diag_all):
+    global HEB_PAGES
     bid = cfg.get('id', cfg['book'])      # notes are numbered by this (BAR-0001, LJE-0001)
     lo, hi = cfg['leaves']
     bpages = [p for p in pages if lo <= p['leaf'] <= hi]
@@ -1571,6 +1663,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
         if not sections:
             sections.append({'heading': None, 'paragraphs': [], 'footnotes': [], 'page': p['page']})
         st_ = collections.Counter()
+        HEB_PAGES = {p['page'], p['page'] + 1}     # a paragraph may run onto the next page
         txt = cleanup(p['text'], st_)
         probs = [k for k in ('greek replaced', 'hebrew replaced', 'uncertain', 'garbled text', 'garbled refs') if st_[k]]
         if probs:
@@ -1622,6 +1715,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
             review.append([bid, '', str(e['pages'][0]), str(e['chapter']), 'dropped-empty-note', (e['lemma'] or '')[:90]])
             continue
         s = collections.Counter()
+        HEB_PAGES = set(e['pages'])
         paras_clean = [cleanup(x, s) for x in e['paragraphs']]
         foot_clean = [cleanup(x, s) for x in e['footnotes']]
         lemma = None
@@ -1855,6 +1949,16 @@ def main():
             ws = re.findall(r'[A-Za-z]+', l['text'].lower())
             for a_, b_ in zip(ws, ws[1:]):
                 CORPUS_BIGRAM[(a_, b_)] += 1
+    hname = f'{ARCHIVE_ID}_heb.leaves{LEAF_FIRST}-{LEAF_LAST}.tsv'
+    hpath = os.path.join(a.cache, hname)
+    if not os.path.exists(hpath):
+        raise SystemExit(f'{hpath} is missing: make it with pipeline/ocr_wace.py --volume {a.volume}')
+    hfile = {'name': hname, 'bytes': os.path.getsize(hpath), 'sha256': sha256_file(hpath),
+             'role': 'Hebrew read at the places of the OCR\'s non-English words by pipeline/ocr_wace.py (Tesseract, English + Hebrew)'}
+    if PINNED.get(hname) and PINNED[hname] != hfile['sha256']:
+        raise SystemExit(f"{hname}: sha256 {hfile['sha256']} does not match pinned {PINNED[hname]}")
+    files.append(hfile)
+    HEBREW.update(load_hebrew(hpath, pageno))
     kjv = load_kjv(os.path.join(a.cache, kz['name']))
     wanted = a.books.split(',')
     books, metrics, review = [], {}, []

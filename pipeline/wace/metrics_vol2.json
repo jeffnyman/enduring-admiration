@@ -33,25 +33,25 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 10,
   "notes_with_greek_marker": 79,
-  "notes_with_hebrew_marker": 191,
+  "notes_with_hebrew_marker": 127,
   "notes_with_uncertain_word": 45,
   "greek_marker_rate": 0.042,
   "greek_spans_kept": 686,
   "greek_spans_replaced": 92,
-  "hebrew_spans_replaced": 230,
+  "hebrew_spans_replaced": 155,
   "reference_numerals": {
    "ok": 1008,
    "auto_fixed": 39,
    "still_bad": 323
   },
-  "ocr_nondictionary_rate_english": 0.0516,
+  "ocr_nondictionary_rate_english": 0.0528,
   "tokens": {
    "cap": 2203,
-   "eng": 100059,
+   "eng": 100080,
    "greek": 1025,
-   "junk": 5563,
-   "latin": 9604,
-   "marker": 937,
+   "junk": 5707,
+   "latin": 9609,
+   "marker": 862,
    "punct": 456
   },
   "intro_repairs": {
@@ -65,9 +65,9 @@
    "sections": 11,
    "paragraphs": 154,
    "footnotes": 45,
-   "words": 24806
+   "words": 24808
   },
-  "notes_words": 120011,
+  "notes_words": 120106,
   "layout": {
    "head_lines": 475,
    "kjv_lines": 6155,
@@ -383,10 +383,10 @@
     51
    ]
   ],
-  "review_items": 899,
+  "review_items": 843,
   "intro_markers": {
    "greek replaced": 17,
-   "hebrew replaced": 11
+   "hebrew replaced": 6
   }
  },
  "BAR": {
@@ -423,12 +423,12 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 2,
   "notes_with_greek_marker": 15,
-  "notes_with_hebrew_marker": 6,
+  "notes_with_hebrew_marker": 5,
   "notes_with_uncertain_word": 0,
   "greek_marker_rate": 0.045,
   "greek_spans_kept": 212,
   "greek_spans_replaced": 28,
-  "hebrew_spans_replaced": 8,
+  "hebrew_spans_replaced": 9,
   "reference_numerals": {
    "ok": 576,
    "auto_fixed": 17,
@@ -437,11 +437,11 @@
   "ocr_nondictionary_rate_english": 0.0411,
   "tokens": {
    "cap": 354,
-   "eng": 17838,
+   "eng": 17839,
    "greek": 366,
-   "junk": 779,
+   "junk": 780,
    "latin": 1420,
-   "marker": 174,
+   "marker": 175,
    "punct": 28
   },
   "intro_repairs": {
@@ -455,7 +455,7 @@
    "footnotes": 0,
    "words": 8668
   },
-  "notes_words": 20956,
+  "notes_words": 20959,
   "layout": {
    "head_lines": 109,
    "kjv_lines": 665,
@@ -495,7 +495,7 @@
     5
    ]
   ],
-  "review_items": 110,
+  "review_items": 109,
   "intro_markers": {
    "greek replaced": 4,
    "hebrew replaced": 2
@@ -615,25 +615,25 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 0,
   "notes_with_greek_marker": 18,
-  "notes_with_hebrew_marker": 17,
+  "notes_with_hebrew_marker": 11,
   "notes_with_uncertain_word": 5,
   "greek_marker_rate": 0.202,
   "greek_spans_kept": 198,
   "greek_spans_replaced": 22,
-  "hebrew_spans_replaced": 21,
+  "hebrew_spans_replaced": 15,
   "reference_numerals": {
    "ok": 177,
    "auto_fixed": 11,
    "still_bad": 9
   },
-  "ocr_nondictionary_rate_english": 0.0501,
+  "ocr_nondictionary_rate_english": 0.0518,
   "tokens": {
    "cap": 286,
-   "eng": 6817,
+   "eng": 6819,
    "greek": 332,
-   "junk": 375,
+   "junk": 388,
    "latin": 564,
-   "marker": 71,
+   "marker": 65,
    "punct": 21
   },
   "intro_repairs": {
@@ -646,7 +646,7 @@
    "footnotes": 1,
    "words": 3006
   },
-  "notes_words": 8466,
+  "notes_words": 8475,
   "layout": {
    "head_lines": 31,
    "kjv_lines": 276,
@@ -655,10 +655,10 @@
    "notes_from_leaf": 370
   },
   "chapter_headings": [],
-  "review_items": 79,
+  "review_items": 72,
   "intro_markers": {
    "greek replaced": 0,
-   "hebrew replaced": 2
+   "hebrew replaced": 0
   }
  },
  "SUS": {
@@ -695,25 +695,25 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 0,
   "notes_with_greek_marker": 14,
-  "notes_with_hebrew_marker": 4,
+  "notes_with_hebrew_marker": 3,
   "notes_with_uncertain_word": 1,
   "greek_marker_rate": 0.177,
   "greek_spans_kept": 146,
   "greek_spans_replaced": 17,
-  "hebrew_spans_replaced": 5,
+  "hebrew_spans_replaced": 3,
   "reference_numerals": {
    "ok": 209,
    "auto_fixed": 19,
    "still_bad": 14
   },
-  "ocr_nondictionary_rate_english": 0.0563,
+  "ocr_nondictionary_rate_english": 0.0567,
   "tokens": {
    "cap": 145,
    "eng": 5992,
    "greek": 285,
-   "junk": 366,
+   "junk": 369,
    "latin": 274,
-   "marker": 31,
+   "marker": 29,
    "punct": 15
   },
   "intro_repairs": {
@@ -725,9 +725,9 @@
    "sections": 1,
    "paragraphs": 26,
    "footnotes": 2,
-   "words": 5866
+   "words": 5886
   },
-  "notes_words": 7108,
+  "notes_words": 7109,
   "layout": {
    "head_lines": 49,
    "kjv_lines": 266,
@@ -739,7 +739,7 @@
   "review_items": 58,
   "intro_markers": {
    "greek replaced": 8,
-   "hebrew replaced": 13
+   "hebrew replaced": 8
   }
  },
  "BEL": {
@@ -775,25 +775,25 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 0,
   "notes_with_greek_marker": 16,
-  "notes_with_hebrew_marker": 4,
+  "notes_with_hebrew_marker": 2,
   "notes_with_uncertain_word": 3,
   "greek_marker_rate": 0.281,
   "greek_spans_kept": 119,
   "greek_spans_replaced": 18,
-  "hebrew_spans_replaced": 4,
+  "hebrew_spans_replaced": 2,
   "reference_numerals": {
    "ok": 157,
    "auto_fixed": 9,
    "still_bad": 6
   },
-  "ocr_nondictionary_rate_english": 0.0545,
+  "ocr_nondictionary_rate_english": 0.0549,
   "tokens": {
    "cap": 234,
    "eng": 5089,
    "greek": 204,
-   "junk": 307,
+   "junk": 309,
    "latin": 139,
-   "marker": 25,
+   "marker": 23,
    "punct": 15
   },
   "intro_repairs": {
@@ -805,7 +805,7 @@
    "sections": 1,
    "paragraphs": 26,
    "footnotes": 2,
-   "words": 3997
+   "words": 3999
   },
   "notes_words": 6014,
   "layout": {
@@ -816,7 +816,7 @@
    "notes_from_leaf": 411
   },
   "chapter_headings": [],
-  "review_items": 51,
+  "review_items": 50,
   "intro_markers": {
    "greek replaced": 1,
    "hebrew replaced": 1
@@ -854,25 +854,25 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 0,
   "notes_with_greek_marker": 9,
-  "notes_with_hebrew_marker": 3,
+  "notes_with_hebrew_marker": 0,
   "notes_with_uncertain_word": 2,
   "greek_marker_rate": 0.25,
   "greek_spans_kept": 85,
   "greek_spans_replaced": 16,
-  "hebrew_spans_replaced": 3,
+  "hebrew_spans_replaced": 0,
   "reference_numerals": {
    "ok": 137,
    "auto_fixed": 12,
    "still_bad": 4
   },
-  "ocr_nondictionary_rate_english": 0.055,
+  "ocr_nondictionary_rate_english": 0.0558,
   "tokens": {
    "cap": 91,
    "eng": 3463,
    "greek": 170,
-   "junk": 207,
+   "junk": 210,
    "latin": 163,
-   "marker": 23,
+   "marker": 20,
    "punct": 12
   },
   "intro_repairs": {
@@ -895,7 +895,7 @@
    "notes_from_leaf": 426
   },
   "chapter_headings": [],
-  "review_items": 66,
+  "review_items": 63,
   "intro_markers": {
    "greek replaced": 4,
    "hebrew replaced": 0
@@ -965,7 +965,7 @@
    "sections": 8,
    "paragraphs": 39,
    "footnotes": 14,
-   "words": 5214
+   "words": 5219
   },
   "notes_words": 86936,
   "layout": {
@@ -1073,10 +1073,10 @@
     16
    ]
   ],
-  "review_items": 332,
+  "review_items": 331,
   "intro_markers": {
    "greek replaced": 4,
-   "hebrew replaced": 8
+   "hebrew replaced": 6
   }
  },
  "2MA": {
@@ -1129,7 +1129,7 @@
    "cap": 1972,
    "eng": 45502,
    "greek": 262,
-   "junk": 2447,
+   "junk": 2448,
    "latin": 2474,
    "marker": 77,
    "punct": 109
@@ -1147,7 +1147,7 @@
    "footnotes": 14,
    "words": 4784
   },
-  "notes_words": 52846,
+  "notes_words": 52847,
   "layout": {
    "head_lines": 281,
    "kjv_lines": 3312,

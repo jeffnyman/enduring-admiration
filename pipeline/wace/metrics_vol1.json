@@ -64,7 +64,7 @@
    "sections": 4,
    "paragraphs": 58,
    "footnotes": 78,
-   "words": 8296
+   "words": 8299
   },
   "notes_words": 26613,
   "layout": {
@@ -139,7 +139,7 @@
   "review_items": 226,
   "intro_markers": {
    "greek replaced": 10,
-   "hebrew replaced": 4
+   "hebrew replaced": 6
   }
  },
  "2ES": {
@@ -352,20 +352,20 @@
   "greek_marker_rate": 0.128,
   "greek_spans_kept": 156,
   "greek_spans_replaced": 51,
-  "hebrew_spans_replaced": 9,
+  "hebrew_spans_replaced": 8,
   "reference_numerals": {
    "ok": 551,
    "auto_fixed": 67,
    "still_bad": 35
   },
-  "ocr_nondictionary_rate_english": 0.06,
+  "ocr_nondictionary_rate_english": 0.0602,
   "tokens": {
    "cap": 1129,
    "eng": 28402,
    "greek": 317,
-   "junk": 1886,
+   "junk": 1891,
    "latin": 5892,
-   "marker": 112,
+   "marker": 111,
    "punct": 100
   },
   "intro_repairs": {
@@ -378,9 +378,9 @@
    "sections": 16,
    "paragraphs": 194,
    "footnotes": 134,
-   "words": 24260
+   "words": 24269
   },
-  "notes_words": 37837,
+  "notes_words": 37841,
   "layout": {
    "head_lines": 212,
    "kjv_lines": 1311,
@@ -474,10 +474,10 @@
     14
    ]
   ],
-  "review_items": 337,
+  "review_items": 332,
   "intro_markers": {
    "greek replaced": 57,
-   "hebrew replaced": 24
+   "hebrew replaced": 10
   }
  },
  "JDT": {
@@ -514,25 +514,25 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 3,
   "notes_with_greek_marker": 227,
-  "notes_with_hebrew_marker": 155,
+  "notes_with_hebrew_marker": 118,
   "notes_with_uncertain_word": 139,
   "greek_marker_rate": 0.235,
   "greek_spans_kept": 1549,
   "greek_spans_replaced": 289,
-  "hebrew_spans_replaced": 174,
+  "hebrew_spans_replaced": 141,
   "reference_numerals": {
    "ok": 1628,
    "auto_fixed": 189,
    "still_bad": 42
   },
-  "ocr_nondictionary_rate_english": 0.0532,
+  "ocr_nondictionary_rate_english": 0.0544,
   "tokens": {
    "cap": 2821,
-   "eng": 48665,
+   "eng": 48669,
    "greek": 3166,
-   "junk": 2893,
-   "latin": 3141,
-   "marker": 608,
+   "junk": 2965,
+   "latin": 3143,
+   "marker": 575,
    "punct": 294
   },
   "intro_repairs": {
@@ -546,9 +546,9 @@
    "sections": 8,
    "paragraphs": 95,
    "footnotes": 35,
-   "words": 14121
+   "words": 14128
   },
-  "notes_words": 61602,
+  "notes_words": 61647,
   "layout": {
    "head_lines": 316,
    "kjv_lines": 2123,
@@ -660,10 +660,10 @@
     16
    ]
   ],
-  "review_items": 867,
+  "review_items": 834,
   "intro_markers": {
    "greek replaced": 23,
-   "hebrew replaced": 11
+   "hebrew replaced": 6
   }
  },
  "ESG": {
@@ -705,7 +705,7 @@
   "greek_marker_rate": 0.149,
   "greek_spans_kept": 89,
   "greek_spans_replaced": 26,
-  "hebrew_spans_replaced": 3,
+  "hebrew_spans_replaced": 2,
   "reference_numerals": {
    "ok": 371,
    "auto_fixed": 59,
@@ -716,9 +716,9 @@
    "cap": 876,
    "eng": 20703,
    "greek": 139,
-   "junk": 1138,
+   "junk": 1139,
    "latin": 1692,
-   "marker": 55,
+   "marker": 54,
    "punct": 65
   },
   "intro_repairs": {
@@ -779,7 +779,7 @@
     16
    ]
   ],
-  "review_items": 125,
+  "review_items": 124,
   "intro_markers": {
    "greek replaced": 5,
    "hebrew replaced": 1
@@ -819,12 +819,12 @@
   "unplaced_paragraphs": 0,
   "chapter_heading_mismatch": 1,
   "notes_with_greek_marker": 141,
-  "notes_with_hebrew_marker": 14,
+  "notes_with_hebrew_marker": 13,
   "notes_with_uncertain_word": 108,
   "greek_marker_rate": 0.106,
   "greek_spans_kept": 1240,
   "greek_spans_replaced": 162,
-  "hebrew_spans_replaced": 14,
+  "hebrew_spans_replaced": 19,
   "reference_numerals": {
    "ok": 1578,
    "auto_fixed": 197,
@@ -833,11 +833,11 @@
   "ocr_nondictionary_rate_english": 0.0519,
   "tokens": {
    "cap": 1622,
-   "eng": 58582,
+   "eng": 58585,
    "greek": 1944,
    "junk": 3293,
    "latin": 3874,
-   "marker": 260,
+   "marker": 265,
    "punct": 292
   },
   "intro_repairs": {
@@ -851,9 +851,9 @@
    "sections": 8,
    "paragraphs": 106,
    "footnotes": 56,
-   "words": 12584
+   "words": 12586
   },
-  "notes_words": 70014,
+  "notes_words": 70022,
   "layout": {
    "head_lines": 324,
    "kjv_lines": 2248,
@@ -977,10 +977,10 @@
     19
    ]
   ],
-  "review_items": 503,
+  "review_items": 502,
   "intro_markers": {
    "greek replaced": 38,
-   "hebrew replaced": 2
+   "hebrew replaced": 4
   }
  }
 }

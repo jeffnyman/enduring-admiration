@@ -39,6 +39,12 @@
     "name": "qf-lxx-morph/*.txt",
     "sha256": "583a14a22d32cbf955b505b55e94a0c7e05355d12293e85361ee9c99ec615518",
     "role": "Greek form list (local, project data/cache)"
+   },
+   {
+    "name": "holybibleaccordi01waceuoft_heb.leaves53-588.tsv",
+    "bytes": 134941,
+    "sha256": "d2e7a351514e25f47f80560ae773b171a1fa1919182838df0a99d3d274b93f9f",
+    "role": "Hebrew read at the places of the OCR's non-English words by pipeline/ocr_wace.py (Tesseract, English + Hebrew)"
    }
   ],
   "pages": "1-534 (scan leaves 53-588)",
@@ -109,7 +115,7 @@
      "paragraphs": [
       "With one notable exception, to be mentioned presently, this book appears at first sight to be little more than a reproduction of parts of the Second Book of Chronicles, Ezra, and Nehemiah. It begins, somewhat abruptly, with an account of the great Passover held by king Josiah at Jerusalem, in the 18th year of his reign; and it ends, or rather is broken off, in the middle of a sentence apparently beginning a fresh section, after an account of the public reading of the Law by Ezra. It thus includes portions of Jewish History from B8.c. 623, before the Babylonish Captivity, to B.c. 445, when the people had been restored to their native land. <A short abstract of the contents will make this plainer:— (a.) 1 Esdras i. = 2 Chr. xxxv. 1—SOV 2 he",
       "Account of the great Passover held by Josiah in Jerusalem, in the 18th year of his reign. His diréctions to the priests and Levites. The gifts presented for the occasion by the king and his nobles, helping to make it such a splendid celebration as had not been seen since the days of Samuel. Expedition of Pharaoh king of Egypt against the Assyrians, and Josiah’s resolution to attempt to bar his passage. His defeat and death at Megiddo. The lamentations of his people for him. The short succeeding reigns of Joachaz, Joacim, and Zedekiah. Invasion of Judzea by Nabuchodonosor, and carrying away of the people into captivity. Their sins which had brought this judgment upon them. The Jews in bondage to the Assyrians till the reign of the Persians, that the words of Jeremiah might be fulfilled.",
-      "(0.) ai. [Hebrew] 1. I-15.",
+      "(0.) ai. [Hebrew], [Hebrew], 235 [Hebrew] 1. I-15.",
       "The. spirit of Cyrus moved to restore the Jews to their own land. His proclamation. Patriotism of the leaders of the people; their gifts, and those of the people among whom they dwelt. Delivery of the sacred vessels of the Temple by Cyrus, through his treasurer, to ‘“‘Sanabassar1! the governor of Judea.” Their number and weight.",
       "(4) 1, 16-26 = Ezra iv. 7-24.",
       "Opposition to the rebuilding of the Temple (v. 20) and of the city walls (v. 24) on the part of officials of the Persian government residing in Samaria. Their letter to king “Artaxerxes.” His reply, admitting the justice of their protest, and authorizing the stoppage of the works, Their speedy enforcement of the prohibition. The rebuilding abandoned till the “second year of the reign of Darius the Persian.” (d.) 111. 1—v. 6 (has nothing to correspond).",
@@ -17325,23 +17331,23 @@
       "(3) Variations, if not mistakes, exhibited by the Greek Version are adduced as due to faults of translation from a Semitic Version, or indicative of this class of error.",
       "(a) 1.13. The words of the E.V., “grace and favour,” find their parallel in the 837 NTDM of the Chaldee (or [Hebrew] jN of the Hebrew). But the Greek text reads χάριν καὶ μορφὴν. The sentiment is not in question (see note iz Joco), but how came μορφὴ in the text? It is the word frequently used in Daniel (e.g. iv. 33, v. 6, vii. 28) for 1°? (A. V. brightness”); but here Gratz thinks that instead of NIDNM the reading NIN, “form” (see Levy, ‘Ch. W. [?] s. 2.) was followed.",
       "(8) 1. 22, [?] Sevrepds. Fritzsche (i. /.), supplying the word χώρας or τάξεως, would make this expression = 73, or “second in rank.” This would presuppose a Hebrew original text. Buta variant reading (Vatic. [Greek] prestitit me rex iterum,” suggests that a text existed [Greek] (cp. the general tenor of the Heb., Chald., and Itala renderings), which applied the king’s acts to Tobit and not to Achiacharus. Another text, however, had’ 133°), and that was followed by the Greek.",
-      "(y) [?]. 18, ἀργύριον τῷ ἀργυρίῳ μὴ φθάσαι. The last words are Hebrew in cast = [Hebrew]; while the absence of any corresponding words in the existing Hebrew and Chaldee texts imply the currency of a text which contained them. Ilgen’s reproduction of the words in Hebrew, [Hebrew]’ 5s [Greek] ADD, if faulty in grammar and sense, can be easily corrected (e.g. by the Syriac xppa> [Hebrew] [?] 2) xb, cp. Rosenthal, p. 147, mn. 4): alterations such as Dip’ 5X mid [?] (Gritz) or ‘mn [Hebrew] (Rosenthal), are too drastic and conjectural.",
+      "(y) [?]. 18, ἀργύριον τῷ ἀργυρίῳ μὴ φθάσαι. The last words are Hebrew in cast = יקדם\" [Hebrew]; while the absence of any corresponding words in the existing Hebrew and Chaldee texts imply the currency of a text which contained them. Ilgen’s reproduction of the words in Hebrew, יקדם’ 5s [Greek] ADD, if faulty in grammar and sense, can be easily corrected (e.g. by the Syriac xppa> כספא [?] 2) xb, cp. Rosenthal, p. 147, mn. 4): alterations such as Dip’ 5X mid [?] (Gritz) or ‘mn כספא לכסופא [Hebrew] (Rosenthal), are too drastic and conjectural.",
       "([Greek]) vi. 15 (E.V. 14), κατάξω τὴν Conv τοῦ πατρός μου.. - - εἰς τὸν τάφον: 80 Itala, “vitam.” But the usual phrase is \"[Greek] ya) (AS Nw NN; cp. Gen. xlii. 38, “he shall bring down my grey hairs” &c., i.e. metaphorically, my old age: cp. the Vulgate here, “deponam senectutem illorum.” The conclusion is that the Greek [Greek] a reading nn instead of Nay.",
-      "(ce) vi. 10, προσήγγισαν τῇ Ῥάγῃ. The other Versions (see note in /Joco) read more correctly Ecbatana; but how did the reading ‘Pdyn arise? On the supposition that a Hebrew text was before the writer, the original may have been NINI3N [Greek]. The word v5 was changed into °Y7?, and rendered [Greek] “Payy. Gritz would further see in this misreading a proof that the translator had a Hebrew and not a Chaldee text before him. In Chaldee a city = [Hebrew], and the Chaldee text of the Bodleian uses that word here in its shortened form, #37 \")p2.",
+      "(ce) vi. 10, προσήγγισαν τῇ Ῥάγῃ. The other Versions (see note in /Joco) read more correctly Ecbatana; but how did the reading ‘Pdyn arise? On the supposition that a Hebrew text was before the writer, the original may have been NINI3N [Greek]. The word v5 was changed into °Y7?, and rendered [Greek] “Payy. Gritz would further see in this misreading a proof that the translator had a Hebrew and not a Chaldee text before him. In Chaldee a city = קרתא, and the Chaldee text of the Bodleian uses that word here in its shortened form, #37 \")p2.",
       "([Greek] v. 15. In the sentence τίνα cot ἔσομαι μισθὸν διδόναι, ἔσομαι διδόναι is not so much a barbarism or a change from ἔσται μοι (Fritzsche), as a literal reproduction of nnd (or) nS [?] Tn. So Rosenthal (p.",
       "([Greek]) xiii. 6, τίς γινώσκει, εἰ θελήσει ἡμᾶς. The first two words recall 9) 11\" “2, with its sense of “perhaps” (cp. Jon. iii. 9).",
       "(@) iv. 17. Inthe Additional Note to this passage are specified some of the alterations proposed to make this difficult verse more clear. In Gritz’s opinion the verse presents “the most pregnant proof of a Hebrew original;” but this proof depends upon the acceptance of his alterations. Inasmuch as these alterations have not commanded, and do not command, universal acceptance, the broader position—to which he also draws attention — can alone be considered here. The previous verse (iv. 16) is rightly alleged to be Hebraistic in cast; and this might be with equal justice affirmed of the entire section. The next verse as restored by Gritz would be 92° (or D1) JAY” Fond pnp ---tnn Ss owenn Sx) ὈΡῚΥΠ apa",
       "If Rosenthal’s obiection (p. 145) that the use of 2032 in the sense intended is not Hebraic may be dismissed as hypercritical and one which he himself does not press, there is more force in his contention that to introduce the pouring out of wine is to introduce as a requisite a new and unnecessary element in the description of well-doing. Rosenthal’s preference is for a reading which combines several emendations: 75’",
       "qnn Ss owends opyiyn apa yom _ Both writers are, however, agreed that a text was before the writer of the Greek Version which he failed to understand, and Rosenthal finds in the variations of the other texts so many attempts to escape from the difficulty of the Greek text upon which they depended.",
       "To these illustrations of textual misunderstandings and mistranslations of a Semitic original Rosenthal adds the following.",
-      "([Greek] vii. 13, ἔγραψε συγγραφὴν καὶ ἐσφραγίσατο. On the ground that such sealing was not a Jewish practice (see, however, Introduction, p. 159), Rosenthal (p. 132, n. 1) argues that the translator misunderstood the original text before him. The Hebrew and Chaldee texts printed by Neubauer have one and the same word; but he translates them differently. The Hebrew, [Hebrew], he renders “and he sealed it before witnesses;” the Chaldee, [Hebrew]\" INN), “and witnesses signed 11. The document would certainly be signed and the technical word descriptive of the act would be in neo-Hebraic or Talmudical diction, ON (cp. Levy, ‘N. H. Lex.’ s. 2.) without the superfluous O° of the Hebrew. The Greek translator did not, however, understand the expression neo-Hebraically” and technically, but Biblically; hence his rendering.",
+      "([Greek] vii. 13, ἔγραψε συγγραφὴν καὶ ἐσφραγίσατο. On the ground that such sealing was not a Jewish practice (see, however, Introduction, p. 159), Rosenthal (p. 132, n. 1) argues that the translator misunderstood the original text before him. The Hebrew and Chaldee texts printed by Neubauer have one and the same word; but he translates them differently. The Hebrew, בעדים ויחתם אותה, he renders “and he sealed it before witnesses;” the Chaldee, יתה סהדיו\" INN), “and witnesses signed 11. The document would certainly be signed and the technical word descriptive of the act would be in neo-Hebraic or Talmudical diction, ON (cp. Levy, ‘N. H. Lex.’ s. 2.) without the superfluous O° of the Hebrew. The Greek translator did not, however, understand the expression neo-Hebraically” and technically, but Biblically; hence his rendering.",
       "(k) iii. 5, πολλαὶ αἱ κρίσεις σού εἶσι καὶ ἀληθιναὶ, ἐξ ἐμοῦ ποιῆσαι κιτιλ. The words ἐξ ἐμοῦ seem to have but little connexion with their context (Rosenthal, p. 143), and are hardly explained grammatically by the Itala: “multa sunt judicia tua et vera, que de me exigas” &c. The Bodleian Chaldee and the Hebrew text do not help here; but a Hebrew rendering of the Greek passage would be mid 31D DION) POSW OD. Giving to \"DD a comparative sense, and taking it in conjunction with D°30N), the sentence would mean: ‘Many are Thy judgments and more faithful than I” &c. This grammatical form, if not common, is not opposed to neo-Hebraic diction; but this infrequency the Greek translator did not know, and his translation, ἐξ ἐμοῦ, is alleged to be an evidence of his ignorance and helplessness.",
-      "(A.) ii. 14, ποῦ εἰσὶν ai ἐλεημοσύναι σου καὶ at δικαιοσύναι σου; What, asks Rosenthal (p. 144), had almsgiving to do with Tobit’s suspicion? The answer might be found in the simple fact that, when two persons are quarrelling, a retort is frequently quite outside the special point of blame which provokes it; but Rosenthal discovers in the Greek translator, not now an ignorance of neo-Hebraic, but acquaintance with it. The rendering of the Chaldee ]N113t) [Hebrew] jX says nothing about almsgiving; the Hebrew, ΠΡῚΝ [Hebrew], presents in TDN the sense of love or affection, and expresses the protest, “where is thy love and justice, that thou makest against me so unloving and unjust a charge?” This sense the Greek translator declined, while he adopted the neo-Hebraic meaning of TDN, love of one’s neighbour, and expressed that sense in ἐλεημοσύναι.",
+      "(A.) ii. 14, ποῦ εἰσὶν ai ἐλεημοσύναι σου καὶ at δικαιοσύναι σου; What, asks Rosenthal (p. 144), had almsgiving to do with Tobit’s suspicion? The answer might be found in the simple fact that, when two persons are quarrelling, a retort is frequently quite outside the special point of blame which provokes it; but Rosenthal discovers in the Greek translator, not now an ignorance of neo-Hebraic, but acquaintance with it. The rendering of the Chaldee ]N113t) [Hebrew] jX says nothing about almsgiving; the Hebrew, ΠΡῚΝ איה חסדיך, presents in TDN the sense of love or affection, and expresses the protest, “where is thy love and justice, that thou makest against me so unloving and unjust a charge?” This sense the Greek translator declined, while he adopted the neo-Hebraic meaning of TDN, love of one’s neighbour, and expressed that sense in ἐλεημοσύναι.",
       "([Greek]. 6, καὶ εὐλόγησε Τωβίας τὴν γυναῖκα αὐτοῦ. See Additional Note to this passage. Here the Greek reading is simply recorded as being one which to Rosenthal (p. 147) is a fault in translation.",
       "(v.) X. 5, οὐ μέλει μοι, τέκνον, ὅτι ἀφῆκά σε κιτιλ. In the note to this passage are given some conjectural emendations. Rosenthal ([?]. 149) conjectures a Hebrew reading, ynnby xb 9b ‘33, “O my son! Would that I had not sent thee” &c., which an error of a copyist altered into xb © and the Greek translator rendered οὐ μέλει μοι. A less unsupported conjecture may be found in the hint furnished by the Greek C, οἴμοι, τέκνον,. - - πρὸς τί κιτιλ., Where the οἴμοι reproduced the Chaldee of the Bodleian ony, (4) The proper names, in several cases, are presented in the three Greek texts under forms which shew defects due to misunderstanding or misreading a Semitic original.",
       "(a) Enemessar (i. 2,13; see note). This faulty rendering of Shalmaneser must have penetrated into the Greek Version after the time of St. Jerome; the Vulg. as well as the Itala having Salmanassar. Ini. 17 the Greek text is further corrupt by the misreading of ᾿Ἔνεμεσσὰρ for Sevvaynpip.",
       "(6) Gabael (i. 14) is not considered by Gritz a Hebrew-sounding name, but a corruption of Gabriel, the reading of the Syriac. He does not, however, approve of the alliteration “Gabriel son of Gabrias” (cp. iv. 20), and would—by the help of faults and gaps—restore a reading καὶ παρεθήμην Ταβριήλῳ τῷ ἀδελφῷ μου, τοῦ... τοῦ Ταβριήλουκσξ! The alteration of the Hebrew Fagius 13 Seay Ss is less forced than this, and Neubauer’s acceptance of the name as Hebrew, with a meaning “treasure of God” (p. xvi.), is certainly admissible. The name may have come down from exilic times.",
-      "(c) <Achiacharus (i. 21). The name can of course be put into Hebrew letters (7P*PS), but it is not Hebrew; and the rendering [Hebrew] (Heb. Fag.) is at once a confession that it is not and an attempt to make (4) Edna (wii. 2) is disclaimed by Gritz. He does not consider the meaning of the name (“delight”) applicable to so harmless and passive a person, and prefers the name Anna given by Itala (and Vulgate) as being nearer to the original. Neubauer differs from him.",
+      "(c) <Achiacharus (i. 21). The name can of course be put into Hebrew letters (7P*PS), but it is not Hebrew; and the rendering אחי אהרון (Heb. Fag.) is at once a confession that it is not and an attempt to make (4) Edna (wii. 2) is disclaimed by Gritz. He does not consider the meaning of the name (“delight”) applicable to so harmless and passive a person, and prefers the name Anna given by Itala (and Vulgate) as being nearer to the original. Neubauer differs from him.",
       "(5) Confusion with respect to topographical and geographical sites.",
       "(a) The birthplace of Tobit (i. 2; see note) has always been a crux to critics. Three neighbouring localities are given, and vast ingenuity is exercised in preventing confusion becoming worse confounded. The Greek texts A and B and the Chald. call the place Thisbe (var. Tibe, Tibos); some Latin (not Vulg.) texts call it Gebuel, Bihel (formed from Ge-bihel). This place, thus variously called Thisbe and Gebuel, was defined to be (a) εἰς δεξιῶν Κυδιώς τῇ Νεφθαλὶ ἐν τῇ Γαλιλαίᾳ (A); or better ([?] and C) Κυδίων τῆς Νεφθαλὶμ ἐν τῇ ἄνω Ταλιλαίᾳ. Approximations sufficiently intelligible to this are found in the Latin, “in dextra parte Cidissi civitate ex Nephtalim que est super Galilaea,” or (Itala) “in dextera parte Edisse civitatis Nepthalim in superioribus Galilez.” The name Kadesh-Napthali can be easily discovered under these curious spellings. (b) takes the identification a step further: ὑπερανὼ ᾿Ασὴρ (A), or ’Aconp (B and C), ὀπίσω δυσμῶν τοῦ ἡλίου. ‘The name ’Aonp, a corruption of ᾿Ασὼρ; is Hazor (118M), a name, as Raumer has ingeniously shewn, reproduced in the reading of the Latin texts Naason [= Naasor = Anaasor = ἀνὼ (part of ὑπερανὼ) ᾿Ασὼρ]: and the remaining words direct the reader generally to the west of Tobit’s birthplace (cp. the Itala: “post viam que ducit in occidentem”). (c) A step further is given. The texts B and C (absent from A) have ἐξ ἀριστερῶν Φογώρ; the Itala, “ex sinistra parte Raphain;” the Vulgate, “in sinistra habensSephet.” Josephus (‘Bell. Jud.’ ii. xx. 6) mentions a Σέφ in Upper Galilee; and it is thought that he meant Σεφέθ = Safed, of Crusader fame. Saphet or Safed might be rendered in Hebrew ND¥, which again might be an abbreviation of NDS. The Itala scribe read Ped instead of 2p, and reached the name Rephain—a name familiar in the nomenclature of the Holy Land —though no such place was to be found in Galilee. But how came the name Φογώρ! Griatz’s explanation is ingenious. Safed was situated on a hill, It may have been known by the name ND¥Y NNO or WY NAY = Σεφεθὼρ = Σεφεγώρ (by a change of A into y). The syllable Se fell away, and the remainder, φεγὼρ, was, after the analogy of 1)Y5, changed into Φογώρ.",
       "These various steps lead up to the conclusion that Tobit’s birthplace lay between Kadesh on the right and Saphet on the left: westward of it was Hazor. Gischala satisfies the requisite conditions according to Gritz; but can Thisbe-Gebuel be the same as Gischala? Yes,says Gratz: change y into 6, and Θισβὴη = Τισβη; transpose the letters of Gebuel and you have Chalab. Put together Gisbe and Chalab and make a name Gischalab. That is not so very different from Gischala. At the same time Kadesh was not on the right but on the left of Gischala, and Sephet not on the left but on the right of the same place. Where so much can be altered in a manner satisfactory to ingenuity, this difference is trifling; or if it be preferred, the mistake in position may be admitted. In either case it only proves that the writers were either not at home in the necessary topography or indifferent to accuracy. But what —it is asked—vwas the state of the Greek texts which could exhibit or lend themselves to such variations ? and what was the writer of A about that he could omit (if he knew it) the topographical hint supplied by B and C?",
@@ -17379,16 +17385,16 @@
      "paragraphs": [
       "The Bodleian Chaldee (Neubauer) and the Constantinopolitan Hebrew (Miinster) are closely connected in diction and in sequence of events. The singular detail connected with the expulsion of Asmodeus (see vi. 17, note), the name “king of the demons” given to that spirit-power, the selection of a “bag” instead of a “bond” as the sign of the contract between Tobit and Raguel (v. 3), the omission of the dog, the interesting expansion in iv. 13-15, and much else common to these Versions, distinguish them from the others and unite them to each other without prejudice to the points of difference.",
       "i. What are these texts? Some details have been given already (see Introduction, [?] II.); the special questions still requiring answers are questions connected with the Chaldee. (a) From what is this Chaldee derived ? (4) Was it the text used by St. Jerome?",
-      "(a) Gratz (p. 387) does not consider the Bodleian Chaldee an original text at all, but an abbreviated rendering of a translation from a Greek or Latin text; and Noldeke singles out the Greek text B as the text employed. Gritz adduces in proof the following points. The proper name Rages appears in forms win or WN Tor Wi. This is a reproduction of the Greek accusative (not dative, Bickell). Had a Semitic Version been before the writer, he would have found the forms [?] or 83 or perhaps \"9 (cp. the Ragha of the Avesta and the Pehlevi form Raga). The Greek name Tigris is expressed in the form [Hebrew] (wi. 1), whereas nba or nop (in the Ok: Span; cp. Dan. x. 4) was the nomenclature current in the Northern Semitic lands. ’ExBardvots is reproduced in DINAN; and Greek words will be readily discerned in [Hebrew] (cp. dyyapetdo), JD IS (ἄριστον), NIID°D (σημεῖον), [Hebrew] (ἀνδρὼν as distinguished from γυναικών), ΠῚ [Hebrew] (μαρσύπιον).}",
+      "(a) Gratz (p. 387) does not consider the Bodleian Chaldee an original text at all, but an abbreviated rendering of a translation from a Greek or Latin text; and Noldeke singles out the Greek text B as the text employed. Gritz adduces in proof the following points. The proper name Rages appears in forms win or WN Tor Wi. This is a reproduction of the Greek accusative (not dative, Bickell). Had a Semitic Version been before the writer, he would have found the forms [?] or 83 or perhaps \"9 (cp. the Ragha of the Avesta and the Pehlevi form Raga). The Greek name Tigris is expressed in the form תיגרין (wi. 1), whereas nba or nop (in the Ok: Span; cp. Dan. x. 4) was the nomenclature current in the Northern Semitic lands. ’ExBardvots is reproduced in DINAN; and Greek words will be readily discerned in אנגרייתא (cp. dyyapetdo), JD IS (ἄριστον), NIID°D (σημεῖον), אנדרונא (ἀνδρὼν as distinguished from γυναικών), ΠῚ [Hebrew] (μαρσύπιον).}",
       "These proofs are not universally accepted. By anticipation Neubauer rejects some of them (p. xi) when he affirms that the forms of Ragais or Ragas, Ecbatanes or Egbatanas, and Tigrin would scarcely occur in the text if translated from the Greek or Latin.",
       "Further, according to Neubauer, the Bodleian Chaldee has sentences which are to be found sometimes in one or other of the Greek or Latin texts; and others are peculiar to it or the Hebrew translation. Bickell (p. 218) admits the approximation of the Bodleian text to B (cp. e.g. ix. 6), but explains it by the opinion that the reviser who wrote B aimed at a more accurate agreement with a Hebrew original than did the writers of A and C. In opposition to their antagonists, these critics allege the idiom of the Chaldee text to be of such a character as to render impossible the admission that it is a translation from a non-Semitic text; and Bickell adduces faults of translation as proofs that the original before the writer of that text was a Semitic and not a Greek Version.",
       "What can be said as regards the possibility or impossibility of the Chaldee being a translation has been adduced in the Introduction, § II. The faults of translation remain to be examined. Bickell adduces vi. 15, [?] “OPN ned nnn, as due to a misreading ot the last word. He would substitute for it 72925. It can, however, be shewn not only that the alteration is unnecessary—the act enjoined being not without parallel (see Excursus II., p- 182)—but the supposition of error is rendered impossible by the Hebrew of the corresponding passage (viii. 2).",
       "Again, the interesting reading in vi. 2, wont ond bos: (cp. the Heb., where ond is omitted by Miinster), is thought by Bickell to rest upon a text [?].) ponds ann 27, from which 535 has fallen out, and the opening words altered or misread. But the alteration is far too conjectural, and 738, in the sense desired, is usually associated with a negative particle.",
-      "It has already been noticed that in the narrative of the transactions between Tobit and Gabael the Versions differ as to the character of the pledge betweenthem. When Tobit sends Tobias to Gabael, he gives him—according to the Greek and Latin Versions—a handwriting (v. 3, ix. 5); according to the Chaldee and Hebrew texts, a bag. Whence arose this difference? It has been conjectured that the original text had a reading bn, which meant “writing” (Isa. viii. 1) as well as “bag” (2 Kings v. 3), or a reading NPD, “writing,” which was mistaken for ΡΟΣ or \"PDT, “asack.” Neither conjecture can pass. The infrequent word [Hebrew] is in is more solid. The mistakes in translation had better be omitted from the table of evidence. The derivation of the Bodleian Chaldee froma Semitic text rests upon firmer grounds already specified (p. 164 &c.), and to those one more may be added. If it had been derived from a Greek text, it and its cog-nates would have been useless to St. Jerome.",
+      "It has already been noticed that in the narrative of the transactions between Tobit and Gabael the Versions differ as to the character of the pledge betweenthem. When Tobit sends Tobias to Gabael, he gives him—according to the Greek and Latin Versions—a handwriting (v. 3, ix. 5); according to the Chaldee and Hebrew texts, a bag. Whence arose this difference? It has been conjectured that the original text had a reading bn, which meant “writing” (Isa. viii. 1) as well as “bag” (2 Kings v. 3), or a reading NPD, “writing,” which was mistaken for ΡΟΣ or \"PDT, “asack.” Neither conjecture can pass. The infrequent word חרם is in is more solid. The mistakes in translation had better be omitted from the table of evidence. The derivation of the Bodleian Chaldee froma Semitic text rests upon firmer grounds already specified (p. 164 &c.), and to those one more may be added. If it had been derived from a Greek text, it and its cog-nates would have been useless to St. Jerome.",
       "(6) Was then the Bodleian Chaldee the text before St. Jerome? Neubauer himself thinks that the great Translator had before him “the present text in a fuller form” (p. x.). Néldeke (p. 60) is more disposed to think that it may have been the actual text. Arguing from the diction of the text, he urges that it may certainly have been in circulation in Palestine in the days of St. Jerome; and reasoning from the presumption that many Chaldee Versions would not in all likelihood be in existence at one and the same time, he reaches the conclusion that it is at least probable that he used this particular one. The great objection to this view is the Vulgate itself. When St. Jerome undertook to produce a Version of Tobit, he had before him the Versions of the day in Greek and Latin which his friends the bishops could procure or which he himself possessed; he used, with the help of his Israelite teacher, a “‘Chaldee” Version; and the result was—the Vulgate. Now, whatever the Vulgate has in common with the ante-Jeromian texts may be considered parts of the original text. But that is exceedingly little so far as the Bodleian Chaldee is concerned. There is far more approximation between the Chaldee and the Itala. Either therefore St. Jerome treated his materials in the most cavalier fashion, or he had before him, as Neubauer says, a Chaldee with a more expanded text.",
       "ul. An original Semitic text being presupposed, the question recurs, Which Semitic Version can claim priority ? Was the original in Chaldee or in Hebrew? Neubauer accounts the Constantinopolitan Hebrew a translation from an earlier recension of the Bodleian Chaldee (p. xi.), in which was preserved the form of Tobit speaking in the first person. Néldeke also adduces several philological considerations which point to the priority of the Chaldee over the Hebrew. An examination of the diction of the Bodleian text has led him to the conclusion that it was written in Palestine about A.D. 300 or a little earlier,! and that it exhibits a current dialect somewhat modified by the literary style of the Targums.? The diction of the Constantinopolitan Hebrew is, in the next place,",
       "I p.67. On p. 54 he assigns it to the fourth century; but the date given in the text appears to be his more matured conclusion.",
-      "reckoned more modern than the Talmudical period. It is not the Hebrew of the Mishnah (ann nw), but purer, marked by an imitation of Biblical Hebrew ([Hebrew]. 71), modified by Mishnaic forms. In this respect this Hebrew text is purer than the Hebrew text of Fagius, which is more thoroughly Mishnaic, and is a free translation of the Greek A. The diction of the Constantinopolitan Hebrew bears, he thinks, the same relation to Biblical Hebrew on the one hand and to Mishnaic Hebrew on the other, that the Latin of the Humanists bears to classical and medizval Latinity respectively.",
+      "reckoned more modern than the Talmudical period. It is not the Hebrew of the Mishnah (ann nw), but purer, marked by an imitation of Biblical Hebrew (הקודש. 71), modified by Mishnaic forms. In this respect this Hebrew text is purer than the Hebrew text of Fagius, which is more thoroughly Mishnaic, and is a free translation of the Greek A. The diction of the Constantinopolitan Hebrew bears, he thinks, the same relation to Biblical Hebrew on the one hand and to Mishnaic Hebrew on the other, that the Latin of the Humanists bears to classical and medizval Latinity respectively.",
       "The same conclusion of priority on the part of the Chaldee is affirmed on other grounds. (a) The approximation of the Chald. to the Greek B is closer than that of the Hebrew (cp. these texts on 1. [Greek], &c.; ii. 2; lii, 9, 10; viii. 5, 73 X. I-7, and end). (4) The gaps in the Chaldee are considered partly the omissions or abbreviations of a copyist (e.g. 1.16, 18; iii. 3, 5, 9, &c.), partly an abridgment for adaptation to the Midrash, and partly (e.g. the concluding scene with Raphael) abbreviation on dogmatic grounds. The text of the Hebrew, on the contrary, is sound and full. The alterations and expansions noticeable, for example, in the prayers and hortatory sections do not diminish from the unity characteristic of the composition. They emanated from one and the same translator. The Midrashic character of some of the additions (e.g. that which describes the cause of the conspiracy of Sennacherib’s sons; see i. 20, note) does not, it is urged, seriously contradict suchaconclusion. Their character marks them as later additions, or indirectly indicates a more expanded Chaldee text from which they were taken.",
       "These arguments are to a certain extent supported by the sense attached to “Chaldee” by Gratz, Rosenthal, and Bickell. They prefer the term “neo-Hebraic,” as expressing more correctly the nature of the dialect in which the copies of Tobit and Judith lying before St. Jerome were composed. This dialect was no popular dialect (O17 11075), but a dialect for the learned and for literary com-"
      ],
@@ -17444,7 +17450,7 @@
      ],
      "footnotes": [
       "1 Strack und Siegfried, ‘Lehrb. d. N. H. Sprache,’ § I, ¢, é.",
-      "2 A few such words exist in the Constantinopolitan Hebrew; ¢.g. 1,2) ([Hebrew]), 122 (μαμμων), [Hebrew] in such compounds as Acropolis), 225 (cp. Dan, i. 5 &c.), })Pt!D (evil spirits); but they are not so numerous as in the Bodleian Chaldee. In this Hebrew text Latin words occur; such words were not common till the period of Roman domination (Schiirer, ‘Geschichte,” ii. phal Books, the Pseudepigraphic’ writings, and the later Jewish literature exhibit a gradual development of doctrine on this subject. In",
+      "2 A few such words exist in the Constantinopolitan Hebrew; ¢.g. 1,2) ([Hebrew]), אושפיש ([Hebrew]), 122 (μαμμων), אקרים ([Hebrew] in such compounds as Acropolis), 225 (cp. Dan, i. 5 &c.), })Pt!D (evil spirits); but they are not so numerous as in the Bodleian Chaldee. In this Hebrew text Latin words occur; such words were not common till the period of Roman domination (Schiirer, ‘Geschichte,” ii. phal Books, the Pseudepigraphic’ writings, and the later Jewish literature exhibit a gradual development of doctrine on this subject. In",
       "1 The title given to writings circulated under the covert of illustrious names: e.g. the Book of Enoch, the Sibylline Oracles, the Psalter of Solomon, the Assumption of Moses, the Vision of Isaiah, the Apocalypse of Baruch.",
       "1 Cp. on the whole subject, from an Old Test. point of view, Oehler, ‘Theology of the O. T.’ §§ 59-61, 195-199; Schultz, “Alttestamentliche Theologie,’* p. 555 sg-; ANGEL in Smith’s ‘Dict. of the Bible;’ ENGEL in Hamburger, ‘R. E. fiir Bibel u. Talmud,’ Abth. i.; Herzog, ‘R.E.’?; and Riehm, ‘H. W. B.’",
       "1 Cp. Delitzsch “5. 2. ENGEL in Riehm’s “[?]. W. B.,’ and the Excursus on Angelology in the Speaker’s Commentary on Daniel, p. 349. Kohut, ‘Ueber die jiidische Angelologie u. Damonologie,’ p. 7, accepts with many critics the tradition that the Jews, when returning from exile, brought the names of the months and of the Angels (and therefore many angelological conceptions) with them from Babylon; but the Talmudical passage which records the tradition (Talm. Jerus. Rosh Hashana, i. 2; Bereschit Rabba, p. 48) makes no mention of Angels, and his treatise is too strained in its attempt to connect with Parseism the Jewish belief and teaching on these subjects. Cp. Griinbaum in ‘Zeitschr. d. D. M. G.’ xxxi. 257 &c.",
@@ -17517,7 +17523,7 @@
       "1 Shamir is variously represented to have been @ worm, a plant, and a mineral (Griinbaum, pale) sp ley Graz) <XX151 02) 205 SCs):",
       "? The moor-cock, or, according to others, the lapwing or the eagle (Griinbaum, ‘Z. 4. [?]. M. G.’ xxxi. pp. 208-13).",
       "* Solomon is said to have been ever afterwards afraid of demons (Griinbaum, ‘Z. d. D. M. G.’ xxxi. pp. 205, 215, 221).",
-      "[Greek] and 58; Weber, p. 166, 5. [Hebrew], Taw, ndpp. Mekalle. Two others, perhaps the most terrible, Abaddon and Maveth,' bring death upon men. These Angels of destruction convey the godless to their place, just as the ministering spirits convey the godly to the places of the blessed. But these Angels of punishment are not actuated by blind persistent hatred of men. This is the fearful privilege of the Stedim and their kindred: and fully do they exercise it upon the sick? and sorrowful, the bride and bridegroom, the woman in childbirth, and the pupil of the wise. Their time of mischief and revel is from dark till cockcrow. Around a house they gather full of evil intent. Alas for the child which shall leave its protection! Under the form of serpents and animals, and in Egypt of flies with poisonous sting, they hunt for their prey. So terrible is this family of Massikin that God alone has power to quietthem. He extends His protection generally when His priest pronounces the Aaronic blessing (Num. vi. 24-6): and the individual is shielded when his guardian-Angel repeats his exorcisms, or he himself recites the Shema (Deut. vi. 4) and its accompanying prayers. The phylacteries were not without efficacy in popular belief. Numerous were the means employed to exorcise, dispossess, and frustrate the spirits of evil. The more religious employed texts of Scripture; the more superstitious magical? and unintelligible words written on paper or parchment. The traveller was enjoined to repel the angel of death who should meet him in his journey with the words of Zech. iii. 2; the sleeper was charged to repeat Psalm xci. ere he closed his eyes. That sleeper, when awaking, must beware of rubbing his eyes with unwashed hands. The “Bat-chorin” (a demon or a sickness) lurking in those hands would afflict him with blindness. Food touched by unwashed hands became the resting-place of the “Shibta.’* The food of demons also consisted in certain particles which they found in water and fire. It was therefore dangerous to drink water at night, lest the Shadberiri,® the demon of blindness,",
+      "[Greek] and 58; Weber, p. 166, 5. כזף, משחית, Taw, ndpp. Mekalle. Two others, perhaps the most terrible, Abaddon and Maveth,' bring death upon men. These Angels of destruction convey the godless to their place, just as the ministering spirits convey the godly to the places of the blessed. But these Angels of punishment are not actuated by blind persistent hatred of men. This is the fearful privilege of the Stedim and their kindred: and fully do they exercise it upon the sick? and sorrowful, the bride and bridegroom, the woman in childbirth, and the pupil of the wise. Their time of mischief and revel is from dark till cockcrow. Around a house they gather full of evil intent. Alas for the child which shall leave its protection! Under the form of serpents and animals, and in Egypt of flies with poisonous sting, they hunt for their prey. So terrible is this family of Massikin that God alone has power to quietthem. He extends His protection generally when His priest pronounces the Aaronic blessing (Num. vi. 24-6): and the individual is shielded when his guardian-Angel repeats his exorcisms, or he himself recites the Shema (Deut. vi. 4) and its accompanying prayers. The phylacteries were not without efficacy in popular belief. Numerous were the means employed to exorcise, dispossess, and frustrate the spirits of evil. The more religious employed texts of Scripture; the more superstitious magical? and unintelligible words written on paper or parchment. The traveller was enjoined to repel the angel of death who should meet him in his journey with the words of Zech. iii. 2; the sleeper was charged to repeat Psalm xci. ere he closed his eyes. That sleeper, when awaking, must beware of rubbing his eyes with unwashed hands. The “Bat-chorin” (a demon or a sickness) lurking in those hands would afflict him with blindness. Food touched by unwashed hands became the resting-place of the “Shibta.’* The food of demons also consisted in certain particles which they found in water and fire. It was therefore dangerous to drink water at night, lest the Shadberiri,® the demon of blindness,",
       "1 [?] and nid.",
       "? Many sicknesses are identified with the Shedim who produce them: cp. Brecher, pp. 53, 1773 Kohut, p. 59.",
       "should smite the drinker. What then was a thirsty man to do?) The formula ran: “N. son of N. thy mother hath warned thee and said, Take care of the Shaberiri, Beriri, Riri, Iri, Ri, who is there in the cup.” Then might a man drink without fear; for when the demon heard his name pronounced and each time curtailed of a syllable,’ he would be sensible of a corresponding curtailment of power, and would flee away! Necromancy, witchcraft, magical arts, especially Egyptian, amulets,” and charms — all had their advocates and alleged uses. Incantations recited while incense composed of certain ingredients was burning, the use of formule and even of nonsense-words,* potations,* unguents, were frequently employed.;",
@@ -17540,7 +17546,7 @@
       "7 See above, Part I., [Greek],",
       "* Halévy, pp. 2-4, 17, 28, 32, 93, 102, 129. Lenormant gives different names to some of these. These names are not always explained ot apparently explicable.",
       "‘Antiqq.’ i. 3. 13 Tertullian, ‘De cultu Feminarum,’ i. 2, ii. 10:",
-      "2 [?] or [Hebrew] (see Buxtorf, ‘Lex. Chald. et Talm.’s. 2.), the Samgasai of the Targ. of Jonathan on Gen. vi. 4.",
+      "2 [?] or שמחזאי (see Buxtorf, ‘Lex. Chald. et Talm.’s. 2.), the Samgasai of the Targ. of Jonathan on Gen. vi. 4.",
       "* The number in the Greek text of Enoch here is 20, which commends itself on the principle of a leader to every 20. In ch, Ixix. (a Noachic fragment) the number is in all 21. The difference in the names — drawn from imagination—in these lists is very great. See Dillmann and Schodde, notes 222 ἐρεῖς.",
       "* See the stories in Josephus, ‘Bel. Jud.’ vii. 6. 3; ‘Antiqq.’ viii. 2, 5. Cp. Edersheim,",
       "‘Life of Jesus the Messiah,’ App. on Demonology, 11. 767.",
@@ -17553,7 +17559,7 @@
       "1 Ch. xl. See above, Part I. [?] 4.",
       "2 Ch. liii. 3. 25 Ch* live",
       "* ppd. Cp. Part I. § 5; Buxtorf’s and Levy’s Lexx. s. 2. It is the word given in their quotations and renderings for “devils;” e.g. in Ps. cvi. 37. Cp. the maskim of Babylonian demonology, § 2, above. On the points discussed in this section consult Brecher, p. 40 &c.; Kohut, p. 50 &c.; Hamburger, ‘R. E.’ Abth. ii. s. 2. “Geister“; Weber, ‘System d. altsynagogalen Palastinischen Theologie,’ p. 242 &c.; Edersheim, ‘Life of Jesus,’ ii., App. xiii. p. 752 &c. smiown [Greek]",
-      "6 [Hebrew] (κατήγοροΞ). τ NID JNO. Cp. Kohut, pp. 68, 69. The Rabbinic history of Abraham and Satan illustrates the application of these three titles,",
+      "6 מקטרג (κατήγοροΞ). τ NID JNO. Cp. Kohut, pp. 68, 69. The Rabbinic history of Abraham and Satan illustrates the application of these three titles,",
       "8 See Brecher, p. 37; Levy, ‘Chald. W. B.’ s. 2. Rabbinic tradition affirmed Sammael to",
       "1 See above, Part I. § 5. ? Jewish theology affirms it a greater glory of God that there should exist harmless Shedim than that such a class should not exist at all. Cp. the story given in Kohut, p. 53, to prove the necessity for the existence of Satan as a condition for the stability of the world. The existence of the Shedim was asserted to be necessary as supplying the link between Angels and men. Brecher devotes many pages (45-59) to collecting all that fear and fancy have imagined concerning them.",
       "* Sometimes they were arranged into four classes; morning- spirits, mid - day - spirits, evening-spirits, and night-spirits. A thousand at the right hand and ten thousand at the left, they crowd round the scholar and the bride. Lilith is attended by 180,000 spirits. They lurk in the crumbs on the floor, in the oil in the vessels, in the water for drinking, inside the room and outside it (Kohut, pp. 56, 61; Edersheim, ii. 757). Brecher (p. 52) gives the recipe for seeing them. See also Wiinsche, ‘Der Babylonische Talmud,’ i. [?] 12.",
@@ -22584,7 +22590,7 @@
      "lemma": null,
      "paragraphs": [
       "The Itala expands this verse: Anima mea, benedic Domino regi magno, quia liberavit ( liberabit, see Reusch 2. 1) Hierusalem, et edificabit iterum domus illius in omnia secula seculorum (Vulg. guoniam liberavit Jerusalem, civitatem suam, a cunctis tribulationibus). Felix (Vulg. Beatus) ero si fuerint reliquie de semine meo ad videndum claritatem tuam, et confitendum nomini regis call.",
-      "[Hebrew] isa. liv. 11, 12: Rev. xxi, 18 &c. The assignment of jewels &c. to various parts is more definite in the Itala: Ostia Hierusalem sapphiro et smaragdo edificabuntur: ex lapide pretioso omnes muri tui, et turres Hierusalem auro edificabuntur, et propugnacula ejus auro mundo. For these precious stones and the ingenious if fanciful conclusions which have been drawn from their colours or order, see notes to Rev. 2c. Their purity and lustre are, at least, a type of the heavenly treasure, of the incorruptible good things of God (Churton)."
+      "[Hebrew] ([Hebrew] isa. liv. 11, 12: Rev. xxi, 18 &c. The assignment of jewels &c. to various parts is more definite in the Itala: Ostia Hierusalem sapphiro et smaragdo edificabuntur: ex lapide pretioso omnes muri tui, et turres Hierusalem auro edificabuntur, et propugnacula ejus auro mundo. For these precious stones and the ingenious if fanciful conclusions which have been drawn from their colours or order, see notes to Rev. 2c. Their purity and lustre are, at least, a type of the heavenly treasure, of the incorruptible good things of God (Churton)."
      ],
      "page": 235,
      "flags": [
@@ -23115,12 +23121,11 @@
      ],
      "lemma": "Achiacharus",
      "paragraphs": [
-      "The fanciful reproduction of this as JN ‘ON (“brother of Aaron”) by a Heb. (Fag.) text is, if etymologically worthless, of value as shewing that a Hebrew name was thought more consistent with the circumstances of the history than a Greek or Persian name. In pursuance of this thought Rosenthal (p. 143) suggests that the latter part of the name has been corrupted, and somewhat positively declares the name in the original text to have been [Hebrew] (Achjah) or [Greek]. It is true that, as he points out, the names borne by the other members of Tobit’s circle end in either e/ or jah, 6.5. Gabrijah, Ananel, Tobiah, Gabael, Reuel, Asarjah; but that fact does not advance his argument. For no explanation is given, why this name alone has been altered. Further, his transformation of 17°NN into WMS would be more possible were the letters of this name in the best Heb. and Chaldee texts the same as those he gives for the name Achichar: but it is not easy to see how or why the scribe altered [Greek] into"
+      "The fanciful reproduction of this as JN ‘ON (“brother of Aaron”) by a Heb. (Fag.) text is, if etymologically worthless, of value as shewing that a Hebrew name was thought more consistent with the circumstances of the history than a Greek or Persian name. In pursuance of this thought Rosenthal (p. 143) suggests that the latter part of the name has been corrupted, and somewhat positively declares the name in the original text to have been אחיה (Achjah) or [Greek]. It is true that, as he points out, the names borne by the other members of Tobit’s circle end in either e/ or jah, 6.5. Gabrijah, Ananel, Tobiah, Gabael, Reuel, Asarjah; but that fact does not advance his argument. For no explanation is given, why this name alone has been altered. Further, his transformation of 17°NN into WMS would be more possible were the letters of this name in the best Heb. and Chaldee texts the same as those he gives for the name Achichar: but it is not easy to see how or why the scribe altered [Greek] into"
      ],
      "page": 191,
      "flags": [
-      "greek-replaced",
-      "hebrew-replaced"
+      "greek-replaced"
      ]
     },
     {
@@ -23194,12 +23199,12 @@
      ],
      "lemma": null,
      "paragraphs": [
-      "After the words, “when thou shalt come into the marriage chamber” (with her), the Chaldee adds ([Hebrew] Wd [Greek], the last two words of which some (cp. Kaulen, ‘Einleitung,’ 1. 5. w., p. 215) would alter into mid nnn, “instead of incense.” The alteration is practically disbarred by the Hebrew 1732 NNN here (cp. viii. 2, Heb.) and the Chaldee of viii. 2, nova nnn. These sufficiently attest the correctness of the reading. Cp. p. 182; Noldeke, ‘Monatsbericht,’ u. 5. w., p. 50, [Greek]."
+      "After the words, “when thou shalt come into the marriage chamber” (with her), the Chaldee adds (ואקטר) ליבא דנונא Wd [Greek], the last two words of which some (cp. Kaulen, ‘Einleitung,’ 1. 5. w., p. 215) would alter into mid nnn, “instead of incense.” The alteration is practically disbarred by the Hebrew 1732 NNN here (cp. viii. 2, Heb.) and the Chaldee of viii. 2, nova nnn. These sufficiently attest the correctness of the reading. Cp. p. 182; Noldeke, ‘Monatsbericht,’ u. 5. w., p. 50, [Greek]."
      ],
      "page": 214,
      "flags": [
       "greek-replaced",
-      "hebrew-replaced"
+      "garbled-text"
      ]
     },
     {
@@ -23232,7 +23237,7 @@
      ],
      "lemma": null,
      "paragraphs": [
-      "The Hebrew equivalent of the words in the text would be 1nWN NN [?] FI\". Ilgen, De Wette, Grimm, and others, to give them the meaning they desire, viz. “He (Gabael) blessed Tobias and his wife,” take nx=“with.” Rosenthal (p. 148), acquiescing in the suggestion that Gabael gave the blessing, would take the Hebrew to have been [Hebrew]) [?] 47425, from which the 4 was drawn away from before WN to the end of the proper name Tobias, e.g. 1 /2%, and hence the misreading of the Greek. Other conjectures may be seen in Grimm (‘Zeitschr. f. wiss. Theologie,’ 1881, Hft. 1, pp. 50-1)."
+      "The Hebrew equivalent of the words in the text would be 1nWN NN [?] FI\". Ilgen, De Wette, Grimm, and others, to give them the meaning they desire, viz. “He (Gabael) blessed Tobias and his wife,” take nx=“with.” Rosenthal (p. 148), acquiescing in the suggestion that Gabael gave the blessing, would take the Hebrew to have been את [Hebrew] [?] 47425, from which the 4 was drawn away from before WN to the end of the proper name Tobias, e.g. 1 /2%, and hence the misreading of the Greek. Other conjectures may be seen in Grimm (‘Zeitschr. f. wiss. Theologie,’ 1881, Hft. 1, pp. 50-1)."
      ],
      "page": 223,
      "flags": [
@@ -23315,7 +23320,7 @@
       "Volkmar is right in his remarks upon the value of Cod. 58, which presents many acute emendations of the common text (see the Commentary). He adds that although we have but a single translation of the lost Hebrew original, and that in no single MS. quite pure, yet the true text may be restored from Tischendorfs ed. of Cod, Vatic. with the variants of Cod. Alex. (1850), and the apparatus of Holmes and Parsons, Sabatier, and Walton. The extreme literalness of the translation from the Hebrew is a material help. Nicaena in numero sanctarum scripturarum legitur computasse, acquievi postulationi vestrae immo exactioni: et sepositis occupationibus quibus_ vehementer arctabar, huic unam lucubratiunculam dedi, magis sensum e sensu, quam ex verbo verbum transferens. Multorum codicum varietatem vitiosissimam amputavi: sola ea quae intelligentia integra in verbis Chaldaeis invenire potui, Latinis expressi.” Volkmar, indeed, has put a grossly unfair construction upon this passage.! But, as regards the Nicene",
       "1 He thus paraphrases the plain statement that the book was written in Chaldee: “Diess Buch ist (wie schon die lateinische Uebersetzung vor mir klar zeigt) urspriinglich chaldaisch geschrieben” (‘Einleit. in die Apokr.’ p. 8). Continuing a kind of criticism by which an ancient writer may easily be made to contradict himself, and to say almost anything that a modern critic pleases, Volkmar writes (ibid. pp- 9, 10): ‘* Wenn Hieronymus nun sofort das Nahere gesagt hat, ‘sola ea quae intelligentia integra in verbis Chaldaicis (szc) invenire potui, Latinis expressi,’? so ist das denkbarer Weise eine iibermassige Kiirze des Ausdriickes, wo er hatte sagen sollen: ‘in verbis codd. illorum variorum (Latinorum), qui ex Chaldaico ser-mone provenerunt.’ Denkbar bleibt aber auch, dass Hieronymus den Mund etwas zu voll genommen hat, wie ihm das auch sonst begegnet.... « Dass er hier jedenfalls zu viel oder, was diessmal dasselbe ist, zu wenig gesagt hat, das ergiebt sich bestimmt genug. (1.) Es besteht factisch seine ganze Arbeit nur in einer abkiirzenden, aber auch umstellenden und Allerlei rathenden Wiedergabe des Vet. Lat., so zwar, dass er selbst den Ausdruck in ganz Willkiirlichem wiedergegeben hat, selbst gegen seine Art Latein.... Nicht einmal den griechischen Text hat er bei dieser schnellfertigen lucubratiuncula verglichen. (2.) Es ist wohl méglich dass die Juden schon zu seiner Zeit eine chaldaische Bearbeitung des schénen, von der abendlandischen Kirche so hoch gehaltenen Buches gemacht haben; eine solche Megillat mochte dem Hieronymus bei einem Juden zu Gesicht gekommen sein. Nur ist sie am wenigsten die Grundlage fiir seine lucubratiuncula geworden. Denn er hat, wie es scheint, gar kein Chaldaisch verstanden, oder doch viel zu mangelhaft, wie er Prol, in Tobiam selbst gesteht.” Had Volkmar read the ‘Prol. in Danielem,’ where Jerome describes the pains he took to learn Chaldee, ending with the statement that he could read and understand that language better than he could speak it? (“[?] ut verum fatear, usque ad praesentem diem magis possum sermonem Chaldaicum legere et intelligere quam sonare.”) In the same preface, he says of Daniel and Ezra, precisely as of Judith, that they were ‘*Chaldaeo sermone conscriptos.” Volkmar’s criticism unduly magnifies the coincidences of phraseology between sanction, it may have been stated in some history of the Council known to S. Jerome that Judith had therein been quoted, or otherwise recognised as Scripture, although no trace of the fact is to be found in the extant Acts and Canons of the Synod; or “legitur” may simply refer to a statement of his correspondents (cf. Badwell’s remark: “Et Hieronymus videtur totam rem non nisi ex dubia fama habuisse”). At the same time S. Jerome himself had no great opinion of the value of the book.’ He appears to have dealt with it in the same fashion as with Tobit, which he translated along with Judith (398 a.p. at Bethlehem): that is to say, he employed a Jewish scholar familiar with both Hebrew and Chaldee to translate aloud from the Chaldee text into Hebrew; he himself, in turn, dictating his Latin version of the Hebrew to an amanuensis (see petaere ins, LOb;)s I obit, he. tells), us, cost him “unius diei laborem;” Judith, “unam lucubratiunculam.” This may only mean the first rough draft; but in any case, with regard to Judith, the work was done in great haste, not to say carelessly; the translator, as he says himself, not attempting word-for-word exactness, so long as he secured an equivalent sense. He adds that he did not trouble himself about the numerous and arbitrary variants of MSS.; only concerning himself to reproduce or preserve in his own version those particulars of the story for which he could find, with a clear perception of the sense, corresponding statements in the words of his Chaldee codex (“sola ea quae intelligentia integra in verbis Chaldaeis invenire potui, Latinis expressi”). His work appears to have the Vulgate and the Old Latin, while it altogether fails to give a credible explanation of the numerous and striking differences. My own impression is that the Vulgate text may very well be regarded as a free rendering of a Chaldee recension of Midrashic character. (See Appendix II.)",
       "? Nickes argues that for this very reason his testimony is all the more valuable: “nam Hieronymus nisi veritate coactus, nunquam ita de contempto libro ab Hebraeis, ejusque de auctoritate canonica, testificatus esset.” He thinks the Libell. Synod. ap. Mansi, ii. 747 SY, proves that the Nicene Fathers drew up a Catalogue of Scriptures. been not so much a translation of the Chaldee MS. as a verification or reform of the Old Latin text by means of that codex, which he supposed to be more authentic; and this accounts for the fact, of which Volkmar makes so much, that the language of the Vulgate not seldom coincides with that of the Old Latin, which, of course, lay before S. Jerome. (See Appendix II.) That being so, it is evident that the Chaldee text must have differed considerably from the Greek of the Septuagint, upon which the Old Latin is based. And since almost every line of the Greek presents unmistakable marks of translation from a Hebrew original, it is equally evident that the Chaldee text used by S. Jerome did not represent the oldest form of the narrative, but must itself have been a free translation or adaptation of the Hebrew account, which in his day was no longer extant.?",
-      "1 This Chaldee version may even have been made from a Greek or Latin text; as appears to have been the case with the Chaldee Tobit published by Dr. Neubauer, which presents such spellings as W237, WIN, which recall Rages and Payais, rather than the native name Rhaga (Vendidad); and which writes [Hebrew] (cf. Vulg. Jud. i. 1, Ecbatanis) instead of [Hebrew] (Ezra vi. 2); j99'N (cf. Greek and Lat. Τίγριν, Tigrin) instead of the Diglath of the Targum and Talmud; p'pN, instead of [Hebrew] instead of 723 (= 5x02). Such translations were made by the Jews down to a comparatively late period. The little Megillath Antiochos, also called the Greek Roll, referred by Zunz to the age of the Geonim (the post-Gemaric Rabbis), and first cited A.D. 941, isa case in point. It exists in Chaldee (and in a Hebrew translation therefrom), on which account Dr. Jellinek says it must be “very old.”",
+      "1 This Chaldee version may even have been made from a Greek or Latin text; as appears to have been the case with the Chaldee Tobit published by Dr. Neubauer, which presents such spellings as W237, WIN, which recall Rages and Payais, rather than the native name Rhaga (Vendidad); and which writes [Hebrew] אנבתנים [Hebrew] (cf. Vulg. Jud. i. 1, Ecbatanis) instead of אחמתא (Ezra vi. 2); j99'N (cf. Greek and Lat. Τίγριν, Tigrin) instead of the Diglath of the Targum and Talmud; p'pN, instead of אחיעכר; and קברי instead of 723 (= 5x02). Such translations were made by the Jews down to a comparatively late period. The little Megillath Antiochos, also called the Greek Roll, referred by Zunz to the age of the Geonim (the post-Gemaric Rabbis), and first cited A.D. 941, isa case in point. It exists in Chaldee (and in a Hebrew translation therefrom), on which account Dr. Jellinek says it must be “very old.”",
       "Judith may have been done into “Chaldee,” for the benefit of the Palestinian and Mesopotamian Jews, in the time between Origen and Jerome. If not accidentally lost, the Hebrew may have been suppressed by the Rabbis of an earlier period, because the book glorifies the Hasmonean family, which had become the object of Pharisaic hatred.",
       "This Introd. was already in type, when, by the kindness of the Editor, I received a copy of Dr. Anton Scholz’s ‘Das Buch Judith.’ He holds that S. Jerome translated from the Greek, retaining, however, only so much of it as he found warrant for in his Chaldee MS. He did not aim at literalness; but as he was writing for Christians who were familiar with the Old Latin, he conformed his new version thereto, so far as he was able. In estimating the agreements between the two, some allowance must be made for the alterations of later harmonizers,",
       "I have said that the Greek of the LXX. —the oldest existing form of the narrative —is not the original text. We find in it not merely the usual phenomena characteristic of Greek written by Jews. It is not merely Greek [Greek] certain sprinkling of Hebraisms. The language as a whole, the syntactical construction, the mode of presenting events and ideas, the general complexion of the work, so irresistibly suggest a Hebrew original, that as a rule it is easy to divine what the Hebrew must have been.! There is no need to illustrate these statements here, as the illustration of them constitutes an essential element in the commentary.?"
@@ -23357,7 +23362,7 @@
      ],
      "footnotes": [
       "1 The mention of the Edomites as enemies of the Jews depends on O. T. recollections, and on the data of 1 Macc. iv. 61; v. I-3. Consequently, it does not prove, as Lenormant supposed, that the book 15 older than the time of John Hyrcanus. Similar considerations invalidate Movers’ theory that the author has transferred the political geography of his own day to the past, because he includes Scythopolis and Samaria in the Jewish state (ch. iii. 10; iv. 4), whereas they were independent of Judea, till Hyrcanus conquered and annexed them (Joseph. ‘Ant.’ xiii. 10, 3). The reference to Samaria may be explained by 1 Macc. xi. 28, 34, and the heathenism of the sea-coast (ch. ii. 28) by 1 Macc. v. 15, 68; x. 69, 75, 775 86; without the assumption that the book is prior to the last years of Jannaeus, who con-",
-      "1 The Syriac has 7arst, i.e. perhaps “shield-bearer,” from Chald. [Hebrew], ¢érés, ““[Greek] shield:” cf. Arab. ¢arrds and ¢éris, from tzzrs, “\" a shield.” All the epithets of the five brothers would naturally be not Hebrew but Jewish-Aramean, the vernacular of the time. In that case, “Caddis” is doubtless the Gaddi of the Syriac version; an appellative from Gad (Syr. [Hebrew]), ‘*fortune,” meaning “lucky,” Felix (cf. Gaddi, Num. xiii. 11). “Avaran,” Syr. Hawrdn, perhaps means “the pale” (from 11M Chald. and Syr., albus Suit). The “Savaran” of 1 Macc. vi. 43 should also be Avaran. “[?] Apphus,” the surname of Jonathan, is in the Syr. Happis, which may be compared with the root [Hebrew], ““[?] dig,” and then “to search out,” explorare, excogitare. Apphus will then be a good name for a military leader (cf. also the Heb. uses of [Hebrew]). “‘Maccabeus,” the most famous of these epithets, has been variously derived. The Syriac has J/agdi, and the name is so written"
+      "1 The Syriac has 7arst, i.e. perhaps “shield-bearer,” from Chald. תרים, ¢érés, ““[Greek] shield:” cf. Arab. ¢arrds and ¢éris, from tzzrs, “\" a shield.” All the epithets of the five brothers would naturally be not Hebrew but Jewish-Aramean, the vernacular of the time. In that case, “Caddis” is doubtless the Gaddi of the Syriac version; an appellative from Gad (Syr. [Hebrew]), ‘*fortune,” meaning “lucky,” Felix (cf. Gaddi, Num. xiii. 11). “Avaran,” Syr. Hawrdn, perhaps means “the pale” (from 11M Chald. and Syr., albus Suit). The “Savaran” of 1 Macc. vi. 43 should also be Avaran. “[?] Apphus,” the surname of Jonathan, is in the Syr. Happis, which may be compared with the root [Hebrew], ““[?] dig,” and then “to search out,” explorare, excogitare. Apphus will then be a good name for a military leader (cf. also the Heb. uses of חפש). “‘Maccabeus,” the most famous of these epithets, has been variously derived. The Syriac has J/agdi, and the name is so written"
      ]
     },
     {
@@ -23390,7 +23395,7 @@
       "See what he hath done to those who were before thee, to the former kings and to the princes (captains) who besieged Israel, what was their latter end. And he multiplied arguments (nyn34n), until the king was incensed at him; and the king commanded to bind him, and to hang him up alive beside the gate of the city.",
       "“And when the damsel saw that they were not pleased to open the gate, she said to them: If ye will not believe me, behold the captain hanging there will recognise his head. And they believed the words of the damsel, and opened the gate. And they shewed the head to the hanged captain, and he recognised it and said: Blessed be Jehovah, who hath delivered him into your hand, and rescued you out of his hand. And the thing was noised abroad, and the young men and the warriors of Israel gathered together, and they took their swords in their hand, and they came to the camp, and were crying with a loud voice, Hear, O Israel, the Lord our God is One Lord! And the men of the camp saw them, and went to the king’s tent, and saw that their champion was dead; and they fled, and left their tents and their horses and all their wealth, and saved their life; and Israel pursued after them unto Antioch, and returned in peace, and took much spoil of them (7N19). And the elders and wise men of Israel gathered together, and went into the house of Jehovah; and blessed and praised Jehovah, who giveth them rest from all their enemies, and who saveth them in the time of trouble alway, and confirmeth his promises in them, &c. He in his mercy will do signs and wonders (mwxbp oD>) with us in the time of the present distress, as he did with our fathers.",
       "(The History of Judith is ended.)”?",
-      "Of the next piece, the Midrash [Greek], Dr. Jellinek observes: The Midrash, here printed for the first time, after a MS. of the Leipzig Raths-Bibliothek (Cod. XII. of the printed catalogue), whichalso contains the‘History of Judith’ given above, is of great importance, as it is the hitherto unknown source of the most important Haggadic elements worked up (verarbeiteten) in the festal poems of thetwo sabbaths of the Chanukafeast.1 Judith is here brought into con-collection of small histories or [Hebrew] of R. Nissim ben Jacob [fl. circ. A.D. 1030]; and although the name of Judith is not therein mentioned, it stands expressly in the Sistories ([?]) of a Vatican Codex 285, in Midrash No. XII. of our collection, and in a little MS. of the Bodleian. The story is probably taken from an old Hebrew presentation of the history ef Judith, which in some points deviated from the apocryphal Book of Judith. The nameless captain is the Ammonite Achior of the apocryphal relation.”",
+      "Of the next piece, the Midrash [Greek], Dr. Jellinek observes: The Midrash, here printed for the first time, after a MS. of the Leipzig Raths-Bibliothek (Cod. XII. of the printed catalogue), whichalso contains the‘History of Judith’ given above, is of great importance, as it is the hitherto unknown source of the most important Haggadic elements worked up (verarbeiteten) in the festal poems of thetwo sabbaths of the Chanukafeast.1 Judith is here brought into con-collection of small histories or יפה’ חבור of R. Nissim ben Jacob [fl. circ. A.D. 1030]; and although the name of Judith is not therein mentioned, it stands expressly in the Sistories ([?]) of a Vatican Codex 285, in Midrash No. XII. of our collection, and in a little MS. of the Bodleian. The story is probably taken from an old Hebrew presentation of the history ef Judith, which in some points deviated from the apocryphal Book of Judith. The nameless captain is the Ammonite Achior of the apocryphal relation.”",
       "1 <¢Tn a prayer for the first Sabbath of the Feast of the Dedication, which begins °3 71% awni 2 MD IN, the book (of Judith) is mentioned quite plainly in connexion with the religious persecutions under Antiochus. The names of Judith, Holofernes, Achior, are expressly given. Although we cannot say how old that liturgy is, yet we must conclude from it that the heroic deed of Judith is no fable, but a real event, as we see in that prayer a sort of tradition. The deed was done in the time of the Maccabean war; but the book must have been written late, for Josephus does not mention its contents, though fond of such stories.” —Dée Apokryphen des A. T. von M. Gutmann, Distriktsrabbiner, Altona, 1841.",
       "** Some pretend there were two Judiths, the one of Bethulia, d. of Merari, who beheaded Olofernes; the other of Jerusalem, d. of Mattathias, and sister of Judas Maccabeus (or as others say, d. of John the Hasmonean, and sister of Judas), who was loved by Nicanor, general under Demetrius (I Macc. vii. 26), and killed him, and cut off his head, about three years after the Maccabean victory, and while Judas was at war with him. Whence R. Gedaliah ben Jechai, talking about the Maccabean exploits, observes: ‘And this deliverance is in our oral tradition (193), that Nicanor was killed by means of Judith bath Mattithyah, whom Nicanor loved greatly, and she came unto him, and gave him victuals of cheese which cause thirst, and made him drunk, and killed him. And she brought his head to her brother; and then the Jews went against the Greeks, and killed them, and drove them from the land of Israel. It is right that you should know that there is no mention of this woman save the Midrash, which R. Nissim, Sabb. cap. il, brings forward.’ (‘Ad Alphesium,’ i., tit. De Sabbato,’ cap. 2, fol. 106 r.) Indeed, R. Nissim there, omitting Judith’s nexion with the Chanuka-feast [ze the festival of the Dedication or Encaenia, established by Judas Maccabeus]; and the narrative of Hannah, the daughter of John, is here imparted in two versions.” I translate such portions of the Midrash as bear on our story:—",
       "“The Rabbis have handed down as follows. In the days of the kingdom of the wicked Javan, they decreed against Israel that... whoever married a wife, she should be wedded to the governor (an, ἡγεμών) first, and afterwards go back to herhusband. And they went on in this way three years and eight months, until the daughter of John the High Priest was wedded. [According to ‘Megillath Taanith,’ cap. vi. p. 51, ap. Meyer, ‘de festis Hebr.,’ it was the only daughter of Mattathias ben Johanan, the High Priest.] When they led her to this governor, she uncovered (ny7b) her head, and rent her clothes, and stood bare in the face of the people. Straightway Judas and his brethren were filled with indignation against her, and said, Bring her forth to burn; and let not this matter be revealed to the government, on account of danger to lives: for she hath hardened her face to become naked in the face of all this people. Then she said to him, How shall I be exposed to scorn before my brethren and my friends, and not be exposed to scorn in the eyes of an uncircumcised and unclean person, since name, and speaking of the daughter, not of Mattithyah but of Johanan his son, taken I suppose for Judith herself, says that the Greeks ‘decreed against all the betrothed virgins that they should wed them first to the governor; and by a woman’s hand a sign was done, which they tell in the Midrash; viz. that the d. of Johanan made the chief of the enemy eat cheese till he was drunk, and cut off his head; and they all fled. And therefore it was made customary to eat cheese at Chanukkah.’ Hence R. Gedaliah says it is probable that when the Megillath Taanith had become obsolete, the sages of the time agreed to connect Judith’s feast with the rejoicing of Chanukkah, though the two Judiths were different.” (Selden, who cites all this from ‘Meor Enaim,’ iii. 51, fol. 163, 2, and adds that the yom Nicanor was Adar 13 in spring, while the Encaenia were held in winter, and the two feasts were never confused with each other: 1 Mace. vii. 43, 49; 2uMiace. xv. 30 5 Joseph.) ~ Ant. adi. 7. 7 5. 105. The Maccabean Judith is a fiction.) ye are willing to betray me, and to bring him to le with me. When Judas and his confederates (13m) heard that, they took counsel together to kill the governor. Straightway they clad the damsel in royal attire, and made a bridal canopy of myrtle, from the house of Hashmonai to the house of the governor; and all the masters of harp and cittern came, and the masters of music; and they were playing and dancing until they came to the governor’s house. When the king heard that, he said to his princes and his servants, Behold them, they are of the great ones of Israel, of the seed of Aaron the priest: how glad are they to do my will ! worthy are they of great glory. And he bade cause his princes (captains) and his servants to go outside, and Judas and his confederates went in with his sister to the governor. And they cut off his head, and spoiled all that he had, and killed his princes and his servants, and trode down the Javanim (Greeks) utterly, save the root of the kingdom. And Israel who were in the city were in terror and trembling, for the sake of those young men of Israel. A voice from heaven ([?] na) came forth and said, The young men, who went forth to make war with Antioch (s'3)038), have gained the victory! And those young men returned, and shut the gates, and wrought repentance, and occupied themselves with the Law, and with works [?]\" mercy. When the king of the Greeks heard that Israel had killed his governor, he gathered all his people, and came before Jerusalem with siege, and the Jews were sorely terrified. And there was there a widow woman, Judith by name; and she took her maid, and went to the gates of Jerusalem, and said, Let me go forth, that Heaven ([?]) may work a miracle by my hand. And they opened unto her, and she went forth, and went to the troops. And they said unto her, How fair thou art! She said unto them, My pleasure is to speak unto the king. And she went before the king. And he said unto her, What seekest thou? And she said, My lord, I am a daughter of the great ones of Israel, and my brethren are prophets. And I heard, when they were prophesy-ing, that to-morrow Jerusalem will fall into thy hand. When he heard it, he rejoiced with great joy. And he had a man of his wise men who used to watch the signs of heaven (nidry), and he was wont to say: I see that Israel are returning (unto God) in penitence, and that thou wilt not prevail over them: return unto thy place. And the king was filled with indignation against him; and the king bade seize him, and bind his hands and feet, and hang him on the tree beside Jerusalem. And the king said, To-morrow, when Jerusalem falleth into our hands, we will kill him. And the king believed this Judith, and loved her, and said unto her, Is it thy pleasure to be taken to wife? And she said unto him, My lord, O king, I am not worthy, save for one of thy servants. But truly, since thy heart inclineth thereto, cause a herald to pass through all the camp, that every one that seeth two women going to the fountain touch them not: because I must go thither, to wash myself and to bathe. Straightway they caused the herald to pass through (the camp), and she did so, And the king made a great banquet, and they drank and were drunken, and afterwards went all, one by one, to their tents. And the king sate in her bosom, and he slept. And this Judith went and lifted his sword (5p), and cut off his head, and stripped off the linen garment (}1D) uponhim. And she went with the king’s head to the gates of Jerusalem, and said, Open me the gates, for already hath the Holy One wrought a miracle (D3) by my hand. And they said unto her, Is it not enough for thee that thou hast played the harlot and dealt corruptly, that thou art also come with craft among us? (my nddya naw.) Straightway she shewed them the king’s head. When they saw it, they opened the gates and came out, and raised the cry, Hear, O Israel, Jehovah our God, Jehovah is One! When the Greeks heard that, they said, To-morrow they will come against us. And they went to the king, and brought him out headless; and there fell upon them terror and dread, and they all fled. And Israel pursued after them, and killed of them ever 580 many ([?] 93). So may the Holy One (blessed be He!) work vengeance on our enemies speedily, and» hasten for us salvation, according to that which is written, ‘And there shall come to Zion a Redeemer.’",
@@ -23415,7 +23420,7 @@
       "I think this account fairly corresponds with what we find in the Vulgate. Take the opening chapter.",
       "1. ‘* Arphaxad itaque rex Medorum subjugaverat multas gentes imperio suo, et ipse aedificavit civitatem potentissimam quam appellavit Ecbatanis.”",
       "Comparing this with the Greek (Fritzsche’s text), we note that, for the sake of avoiding the long parenthesis, which there suspends the principal sentence, the rendering of Ἔτους δωδεκάτου τῆς βασιλείας Ναβουχοδονόσορ &c. ἐβασίλευσεν",
-      "There was done therewith a miracle For another year they fixed them, and made them (Tal. Bab. Shabbath, 21 b, 1. 21 from end.) ᾿Ασσυρίων ἐν Νινευὴ τῇ πόλει τῇ μεγάλῃ is transferred to v. 5 (“6 Anno igitur duodecimo regni sui Nabuchodonosor rex Assyriorum qui regnabat in Nineve civitate magna”). This and other transpositions may have been made in the exercise of the translator’s discretion, as he expressly renounces all pretence to a literal following of his original (3 swfr.). But it is also possible, and I think probable, that he found it already in his Chaldee codex; as was almost certainly the case with the statements in italics, suljugaverat multas gentes imperio suo, &c., which have their exact parallels in the opening sentences of the Chaldee ‘Megillath Antiochos’: [Hebrew] waa Nin NWPI---- [Hebrew] ---- PNUD aero ond “Ipse subjugavit multas civitates... ipse aedificavit civitatem magnam... et appellavit eam Antiochiam.”",
+      "There was done therewith a miracle For another year they fixed them, and made them (Tal. Bab. Shabbath, 21 b, 1. 21 from end.) ᾿Ασσυρίων ἐν Νινευὴ τῇ πόλει τῇ μεγάλῃ is transferred to v. 5 (“6 Anno igitur duodecimo regni sui Nabuchodonosor rex Assyriorum qui regnabat in Nineve civitate magna”). This and other transpositions may have been made in the exercise of the translator’s discretion, as he expressly renounces all pretence to a literal following of his original (3 swfr.). But it is also possible, and I think probable, that he found it already in his Chaldee codex; as was almost certainly the case with the statements in italics, suljugaverat multas gentes imperio suo, &c., which have their exact parallels in the opening sentences of the Chaldee ‘Megillath Antiochos’: מדינן waa Nin NWPI---- הוא בנא [Hebrew] ---- PNUD aero ond “Ipse subjugavit multas civitates... ipse aedificavit civitatem magnam... et appellavit eam Antiochiam.”",
       "2. “Ex lapidibus quadratis et sectis; fecit muros ejus in latitudinem cubitorum septuaginta, et in altitudinem cubitorum triginta; turres vero ejus posuit in altitudinem cubitorum centum.” Instead of the exact specification of the dimensions of the stones (εἰς πλάτος πηχῶν τρίων καὶ εἰς μῆκος πηχῶν ἕξ.), we have here the brief general expression gvadratis, which may be due to the Chaldee text (yarn); and it seems arbitrary to set down the variations of the numerals expressing the height and breadth of the walls to any other source than this obvious one.",
       "The ἐπὶ ταῖς πύλαις αὐτῆς by which the Greek describes the position of the towers is omitted. Some things may be supposed to have been left out, because S. Jerome was writing hastily, and did not consider minute accuracy essential to his task. He does not say that he rendered [Greek] statements for which he found equivalent words in his Chaldee exemplar, but that he rendered nothing which he did not find there.",
       "3. “Per quadrum vero earum latus utrumque vicenorum pedum spatio tendebatur; posuitque portas ejus in altitudinem turrium; 4. Et gloriabatur quasi potens in potentia exercitus sui, et in gloria quadrigarum suarum.”",
@@ -23779,7 +23784,7 @@
      ],
      "lemma": "Even in those days king Nabuchodonosor made war.",
      "paragraphs": [
-      "For the phrase ποιεῖν πόλεμον πρός twa see Josh. xi. 18; 1 Chron. v. ro. In Heb. to make war with ([Hebrew]). The phrase cannot mean merely to dec/are or decide on war, as Volkmar finds it necessary to assert."
+      "For the phrase ποιεῖν πόλεμον πρός twa see Josh. xi. 18; 1 Chron. v. ro. In Heb. to make war with (NN or [Hebrew]). The phrase cannot mean merely to dec/are or decide on war, as Volkmar finds it necessary to assert."
      ],
      "page": 264,
      "flags": [
@@ -23919,7 +23924,7 @@
      ],
      "lemma": "and very many nations, &c.",
      "paragraphs": [
-      "Fritzsche omits IND N37, Lit. the clause runs: And there came together (very) many nations to the array ([Greek], 1 Sam. xvii. 8; or militia, 1 Chron. v. 18) of the sons of Cheleud. ἸΤαράταξις might also mean éattle; cf. Polyb. i. 40. 1. XeAeovd, Codd. 111. 23, 44, 58, et mult. libr.; Χεσλαιουδὰ, Cod. x.; vulgo Χελεούλ. Old Lat. Chelleuth suggests [?] 999 as the Chaldee text of Judith (Deut. iii. 18). Vulg. omits. Syr.: ‘““And many nations were gathered together to fight with (1.6. against) the Chaldeans LS “[?]. This may be original, although our Nebuchadnezzar is not king of the Chaldeans, but of the Assyrians; Heb. [Hebrew], “with the sons of Chesed,” i.e. the pw or Chaldeans. Ewald thinks Χελεοὺδ = Heb. [Hebrew], Syr. σι ἐπα, and that “sons of the mole” was at the time a nickname of the Syrians; a very doubtful guess accepted by Volkmar, who sees in it a Jewish scoff at the Roman military “diggers.” On the cuneiform monuments the name mdt Kaldu (or Kaldi) denotes sometimes the whole of Babylonia, sometimes the southern part of it, from Babylon to the Persian Gulf. From this name the Greeks formed their Χαλδαῖοι. The Heb. Casdim has not been found in the cuneiform. Schrader suggests that it was derived immediately from the Babylonians, and is the more original form. The Xedeodd of Judith is not unlike Ka/du (1). But it may be Chilmad (Kilwadba) above Bagdad; Ezek. xxvii. 23."
+      "Fritzsche omits IND N37, Lit. the clause runs: And there came together (very) many nations to the array ([Greek], 1 Sam. xvii. 8; or militia, 1 Chron. v. 18) of the sons of Cheleud. ἸΤαράταξις might also mean éattle; cf. Polyb. i. 40. 1. XeAeovd, Codd. 111. 23, 44, 58, et mult. libr.; Χεσλαιουδὰ, Cod. x.; vulgo Χελεούλ. Old Lat. Chelleuth suggests [?] 999 as the Chaldee text of Judith (Deut. iii. 18). Vulg. omits. Syr.: ‘““And many nations were gathered together to fight with (1.6. against) the Chaldeans LS “[?]. This may be original, although our Nebuchadnezzar is not king of the Chaldeans, but of the Assyrians; Heb. [Hebrew] 72 [Hebrew], “with the sons of Chesed,” i.e. the pw or Chaldeans. Ewald thinks Χελεοὺδ = Heb. [Hebrew], Syr. σι ἐπα, and that “sons of the mole” was at the time a nickname of the Syrians; a very doubtful guess accepted by Volkmar, who sees in it a Jewish scoff at the Roman military “diggers.” On the cuneiform monuments the name mdt Kaldu (or Kaldi) denotes sometimes the whole of Babylonia, sometimes the southern part of it, from Babylon to the Persian Gulf. From this name the Greeks formed their Χαλδαῖοι. The Heb. Casdim has not been found in the cuneiform. Schrader suggests that it was derived immediately from the Babylonians, and is the more original form. The Xedeodd of Judith is not unlike Ka/du (1). But it may be Chilmad (Kilwadba) above Bagdad; Ezek. xxvii. 23."
      ],
      "page": 265,
      "flags": [
@@ -24016,7 +24021,7 @@
      ],
      "lemma": null,
      "paragraphs": [
-      "And to those among the nations, b'c.] The Greek is: καὶ τοὺς ἐν τοῖς ἔθνεσι τοῦ Καρμήλου.... καὶ τὴν ἄνω Ταλιλαίαν καὶ τὸ μέγα πεδίον ᾿Εσδρηλώμ. As Fritzsche remarks, τοὺς ἐν τοῖς ἔθνεσι appears meaningless. It was to the nations themselves that the message was sent. He supposes that the Heb. original was either *113, ἐν τοῖς ὄρεσι; or ἼΩΞ, ἐν ταῖς πόλεσι, which was confused by the Greek translator with \"2Y3, ἐν τοῖς ἔθνεσι. Perhaps 20737 [Hebrew] may mean, and those who are included in the nations of Carmel. The Vulg., however, has et ad gentes quae sunt in Carmelo; Syyr. and to the inhabitants of Carmel. In his anxiety to prove that the Jewish population everywhere is uppermost in the writer’s mind, Volkmar explains the phrase as equivalent to καὶ (τοὺς υἱοὺς Ἰσραήλ) τοὺς ἐν τοῖς ἔθνεσι, and objects against Fritzsche that DY is λαὸς, and \")} ἔθνος. There are, however, more than a hundred passages in the LXX. in which DY is rendered ἔθνος. Wolff defends the Gk. text on the ground that the woods, caves, and winding valleys of Carmel were the natural asylum of refugees from the Assyrian and Syrian invasions. These refugees formed a number of petty independent communities, according to their several nations. “Galaad” or Gilead, the hill-country east of Jordan, is mentioned out of its place, in order to couple the two highlands together: cf. ch. xv. 5; 1 Macc. v. 9. But A. Scholz acutely suggests that “Carmel,” in the archaic style affected by the author, stands for Palestine (Jer. i. 7; i. 19), just as “Gilead” is the country E. of Jordan. Thus the whole country according to its two divisions is first mentioned; and then the route of the envoys is given from north to south."
+      "And to those among the nations, b'c.] The Greek is: καὶ τοὺς ἐν τοῖς ἔθνεσι τοῦ Καρμήλου.... καὶ τὴν ἄνω Ταλιλαίαν καὶ τὸ μέγα πεδίον ᾿Εσδρηλώμ. As Fritzsche remarks, τοὺς ἐν τοῖς ἔθνεσι appears meaningless. It was to the nations themselves that the message was sent. He supposes that the Heb. original was either *113, ἐν τοῖς ὄρεσι; or ἼΩΞ, ἐν ταῖς πόλεσι, which was confused by the Greek translator with \"2Y3, ἐν τοῖς ἔθνεσι. Perhaps 20737 ואשר [Hebrew] may mean, and those who are included in the nations of Carmel. The Vulg., however, has et ad gentes quae sunt in Carmelo; Syyr. and to the inhabitants of Carmel. In his anxiety to prove that the Jewish population everywhere is uppermost in the writer’s mind, Volkmar explains the phrase as equivalent to καὶ (τοὺς υἱοὺς Ἰσραήλ) τοὺς ἐν τοῖς ἔθνεσι, and objects against Fritzsche that DY is λαὸς, and \")} ἔθνος. There are, however, more than a hundred passages in the LXX. in which DY is rendered ἔθνος. Wolff defends the Gk. text on the ground that the woods, caves, and winding valleys of Carmel were the natural asylum of refugees from the Assyrian and Syrian invasions. These refugees formed a number of petty independent communities, according to their several nations. “Galaad” or Gilead, the hill-country east of Jordan, is mentioned out of its place, in order to couple the two highlands together: cf. ch. xv. 5; 1 Macc. v. 9. But A. Scholz acutely suggests that “Carmel,” in the archaic style affected by the author, stands for Palestine (Jer. i. 7; i. 19), just as “Gilead” is the country E. of Jordan. Thus the whole country according to its two divisions is first mentioned; and then the route of the envoys is given from north to south."
      ],
      "page": 266,
      "flags": [
@@ -24084,12 +24089,11 @@
      ],
      "lemma": "Betane.",
      "paragraphs": [
-      "Greek Βετάνη. Cod. ii. Βαιτάνη; X. Βατάνη. Syr. Batnon, or Betanon, ie. the Βηθανὶν of Euseb. Onomast., in the hill-country near Hebron. Wolff, who thinks that the writer now passes over to the country east of Jordan, identifies Betane with Bashan. But his “nachexilisch jM2” is dubious; the Aramaic forms being O”3N)2, [Hebrew], and jan; wid. Levy, ‘Chald. Wort.’ The place intended is perhaps MiIU-N3, Beth-anoth, Josh. xv. 59, the present Beit ‘Aniin, about five miles north of Hebron. But A. Scholz says Betania trans Jordanem here marks the E. border, as Halhul the W., and Kadesh the S. Χελλούς; X. Χεσλούς. According to Fritzsche, ainon, Halhbil, Josh. xv. 58; but Lipsius says, certainly not Halhul, but Allus (or Elusa) in Idumea, the Chalutsah of the Talmud, the present E/-Khulasa. So Mihlau, after Reland and Robinson. This is clearly right, as the order of enumeration proceeds from north to south. The Syriac has 2 \\.5, Kalén."
+      "Greek Βετάνη. Cod. ii. Βαιτάνη; X. Βατάνη. Syr. Batnon, or Betanon, ie. the Βηθανὶν of Euseb. Onomast., in the hill-country near Hebron. Wolff, who thinks that the writer now passes over to the country east of Jordan, identifies Betane with Bashan. But his “nachexilisch jM2” is dubious; the Aramaic forms being O”3N)2, בתנייא, and jan; wid. Levy, ‘Chald. Wort.’ The place intended is perhaps MiIU-N3, Beth-anoth, Josh. xv. 59, the present Beit ‘Aniin, about five miles north of Hebron. But A. Scholz says Betania trans Jordanem here marks the E. border, as Halhul the W., and Kadesh the S. Χελλούς; X. Χεσλούς. According to Fritzsche, ainon, Halhbil, Josh. xv. 58; but Lipsius says, certainly not Halhul, but Allus (or Elusa) in Idumea, the Chalutsah of the Talmud, the present E/-Khulasa. So Mihlau, after Reland and Robinson. This is clearly right, as the order of enumeration proceeds from north to south. The Syriac has 2 \\.5, Kalén."
      ],
      "page": 267,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "garbled-reference"
      ]
     },
@@ -24122,7 +24126,7 @@
      "paragraphs": [
       "Not the Nile (Fritzsche and Volkmar), but the Wady-el-Arish, or Rhinokolura, the dividing line between Canaan and Egypt. Heb. [Hebrew], rendered as here ποταμὸς Αἰγύπτου in 1 Kings wii. 65. More correctly ἕως χειμάῤῥου Αἰγύπτου, 2 Chron. vii. 8. Cod. x. has τοὺς χειμάῤῥους here. There is no reference in what follows to “the two divisions of Egypt in the Roman time,” as Volkmar supposes.",
       "Taphnes, and Ramesse, and all the land of Gesem.] J.e. the Delta. The words depend immediately upon 4e sent unto (v. 7). So the Syr. Fritzsche understands τοὺς κατοικοῦν τας again.",
-      "Taphnes is Tahpankes, Jer. xiii. 7, 8,9; or Téhaphnéhes, Ezek. xxx. 18; of which the ruins, at Te/ Defennu, were recently excavated by Mr. Flinders Petrie. The LXX. call the place Τάφναι, as here, and Τάφνη. It is the δάφναι ai Πελούσιαι of [Greek]. ii. 30, or Δάφνη, a fortified border city near Pelusium. Syr. Tahphis. Ramesse — [Greek] — the Raamses of Exod. i. 11, and the Rameses of Gen. xlvii. 11; Exod. xii. 37. (So Syr. here.) In Gen. xlvi. 28 the LXX. has γῆ Ῥαμεσσῆ for Heb. [Hebrew] YIN, the land of Goshen; cf. Gen. xlvi. 11, where the Heb. has Jand of Rameses. Rameses was apparently the capital of Goshen, here called Gesem. (Syr. Goshen.)"
+      "Taphnes is Tahpankes, Jer. xiii. 7, 8,9; or Téhaphnéhes, Ezek. xxx. 18; of which the ruins, at Te/ Defennu, were recently excavated by Mr. Flinders Petrie. The LXX. call the place Τάφναι, as here, and Τάφνη. It is the δάφναι ai Πελούσιαι of [Greek]. ii. 30, or Δάφνη, a fortified border city near Pelusium. Syr. Tahphis. Ramesse — [Greek] — the Raamses of Exod. i. 11, and the Rameses of Gen. xlvii. 11; Exod. xii. 37. (So Syr. here.) In Gen. xlvi. 28 the LXX. has γῆ Ῥαμεσσῆ for Heb. גשן YIN, the land of Goshen; cf. Gen. xlvi. 11, where the Heb. has Jand of Rameses. Rameses was apparently the capital of Goshen, here called Gesem. (Syr. Goshen.)"
      ],
      "page": 267,
      "flags": [
@@ -24192,12 +24196,11 @@
      ],
      "lemma": "all the inhabitants of the land.",
      "paragraphs": [
-      "So the Syr.and Codd. 19, 58, 23, al. Fritzsche edits the hyperbolical, [Greek] the inhabitants of all the land. Cf. ch. ii. 1. The “land” in question is defined in vv. 7-10. Cf. v. 12: “all this country.” The term is collective. Volkmar finds “exaggeration” in this statement of general defiance on the part of the western countries; because, as a matter of fact, it does not fit in with the history of Trajan’s “Parthian” war. _ before them. Te. in their sight, in their Judgment. The Greek [Greek] atray = Heb, [Hebrew] or ond, [Greek] ch. [?]. 203 Viil. PV Oi [Greek]:"
+      "So the Syr.and Codd. 19, 58, 23, al. Fritzsche edits the hyperbolical, [Greek] the inhabitants of all the land. Cf. ch. ii. 1. The “land” in question is defined in vv. 7-10. Cf. v. 12: “all this country.” The term is collective. Volkmar finds “exaggeration” in this statement of general defiance on the part of the western countries; because, as a matter of fact, it does not fit in with the history of Trajan’s “Parthian” war. _ before them. Te. in their sight, in their Judgment. The Greek [Greek] atray = Heb, לפניהם or ond, [Greek] ch. [?]. 203 Viil. PV Oi [Greek]:"
      ],
      "page": 268,
      "flags": [
       "greek-replaced",
-      "hebrew-replaced",
       "uncertain-word",
       "garbled-reference"
      ]
@@ -24302,12 +24305,11 @@
      ],
      "lemma": "Syria.",
      "paragraphs": [
-      "The term is here used, says Fritzsche, in the wider sense of the land which stretches from Taurus and Amanus, between the Mediterranean and Euphrates, to the Arabian Desert and the border of Egypt. Was the Heb. [Hebrew] DIS, Aram of Damascus? (2 Sam. viii. 5.) The Syr. has, Baishan, that is, the Arab. Baisdn, Heb. Beth-shean, the Greek Scythopolis, as in ch. iii. 10, 2 Macc. xii. 29, and so prob. here. The name also denotes the district of Bashan. The Old Lat. Scythiae prob. means Scythopolis, Σκυθῶν πόλις."
+      "The term is here used, says Fritzsche, in the wider sense of the land which stretches from Taurus and Amanus, between the Mediterranean and Euphrates, to the Arabian Desert and the border of Egypt. Was the Heb. רמשק DIS, Aram of Damascus? (2 Sam. viii. 5.) The Syr. has, Baishan, that is, the Arab. Baisdn, Heb. Beth-shean, the Greek Scythopolis, as in ch. iii. 10, 2 Macc. xii. 29, and so prob. here. The name also denotes the district of Bashan. The Old Lat. Scythiae prob. means Scythopolis, Σκυθῶν πόλις."
      ],
      "page": 269,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -24473,7 +24475,7 @@
      ],
      "lemma": "smote him through with his darts.",
      "paragraphs": [
-      "Greek κατηκόντισεν (shot him down) ἐν ταῖς ζιβύναις αὐτοῦ. The ζιβύνη (also ζηβύνη and ζηβήνη) or σιβύνη (also σιβύνης ὁ.; Cf. σιγύνης, Hdt. [?]. 9) was a hunting spear, and gen. a spear or pike (Diod. xviii. 27). Σιβύνιον (Polyb. vi. 23.9). In Jer. vi. 23 it renders Heb. [Hebrew] was a kind of smaller spear, which soldiers carried slung from the shoulders (1 Sam. xvii. 6, 7, 45), 7 use among the Babylonians and Persians (Jer. Vi. 23; i. 42), prob. furnished with a pennon, like the spear of the Uhlans (Gesen. ‘Thes.’ s. v.). In Isa. ii. 4, ζιβύνη renders Heb. [Hebrew] hasta,",
+      "Greek κατηκόντισεν (shot him down) ἐν ταῖς ζιβύναις αὐτοῦ. The ζιβύνη (also ζηβύνη and ζηβήνη) or σιβύνη (also σιβύνης ὁ.; Cf. σιγύνης, Hdt. [?]. 9) was a hunting spear, and gen. a spear or pike (Diod. xviii. 27). Σιβύνιον (Polyb. vi. 23.9). In Jer. vi. 23 it renders Heb. [Hebrew] בידון. [Hebrew] was a kind of smaller spear, which soldiers carried slung from the shoulders (1 Sam. xvii. 6, 7, 45), 7 use among the Babylonians and Persians (Jer. Vi. 23; i. 42), prob. furnished with a pennon, like the spear of the Uhlans (Gesen. ‘Thes.’ s. v.). In Isa. ii. 4, ζιβύνη renders Heb. [Hebrew] hasta,",
       "It is improbable that the author of Judith is here giving the true details of the defeat and death of Phraortes, the second king of the Medes, when assailing the Assyrians of Nineveh (Hdt. 1. 102). Wolff holds that such is the case; and adds that the cruelty of Nebuchadnezzar accounts for the cherished revenge of Cyaxares, who in 607 B.c. had the satisfaction of witnessing the fall of Kineladan’s house and empire. Lipsius may be right in supposing a reminiscence of Darius’ victory at Rhagae over Xatrida, who pretended to descent from Cyaxares, the Arbaces of Ctesias."
      ],
      "page": 269,
@@ -24578,12 +24580,11 @@
      ],
      "lemma": "in the eighteenth year.",
      "paragraphs": [
-      "It appears from ch. i. 1, 13, 16 that this reading is correct. Moreover, there may be here a reminiscence of the historical Nebuchadnezzar, who destroyed Jerusalem in his eighteenth year, according to the true chronology (587 B.c. 2 Kings xxv. 8, Jer. lii. 12, must be corrected by Jer. lii. 29: cf. Joseph. ‘Ant.’ x. 8. 5; ‘contra Apion, i. 21. Lipsius). The Vulg. has anno tertiodecimo; because it passes Over ch. i. 13-16, and thinks of i. 1, 5; while Cod. 58 and the Syr. read: “And in the twenty and eighth year.” The Heb. words for ten and twenty might easily be confused with each other, in a badly written or faded MS.: [Hebrew], ten; ‘WY, twenty. This applies to the next variant also. The Gk. numeral signs [Greek] also might easily, by an error of transposition, be turned into x7’—1B', as Volkmar suggests."
+      "It appears from ch. i. 1, 13, 16 that this reading is correct. Moreover, there may be here a reminiscence of the historical Nebuchadnezzar, who destroyed Jerusalem in his eighteenth year, according to the true chronology (587 B.c. 2 Kings xxv. 8, Jer. lii. 12, must be corrected by Jer. lii. 29: cf. Joseph. ‘Ant.’ x. 8. 5; ‘contra Apion, i. 21. Lipsius). The Vulg. has anno tertiodecimo; because it passes Over ch. i. 13-16, and thinks of i. 1, 5; while Cod. 58 and the Syr. read: “And in the twenty and eighth year.” The Heb. words for ten and twenty might easily be confused with each other, in a badly written or faded MS.: עשרה, ten; ‘WY, twenty. This applies to the next variant also. The Gk. numeral signs [Greek] also might easily, by an error of transposition, be turned into x7’—1B', as Volkmar suggests."
      ],
      "page": 270,
      "flags": [
-      "greek-replaced",
-      "hebrew-replaced"
+      "greek-replaced"
      ]
     },
     {
@@ -24681,12 +24682,11 @@
      ],
      "lemma": "nobles.",
      "paragraphs": [
-      "μεγιστᾶνας. Mark vi. 21. Heb. [Hebrew], bis princes."
+      "μεγιστᾶνας. Mark vi. 21. Heb. שריו, bis princes."
      ],
      "page": 271,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -24717,12 +24717,12 @@
      ],
      "lemma": "concluded the afflicting of the whole earth out of his own mouth.",
      "paragraphs": [
-      "The Gk., συνετέλεσε πᾶσαν κακίαν τῆς γῆς, 15 to be compared with 2 Sam. xx. 5 and xxv. 17: συντετέλεσται ἡ κακία παρ᾽ αὐτοῦ, “Evil is determined on by him;” συντετέλεσται ἡ κακία εἰς τὸν κύριον ἡμῶν, “Evil is determined against our master.” Fritzsche asks: “Legitne interpres male m3\") pro mb?” Volkmar also wrongly renders “Er stellte dar die Bosheit der Erde.” But the Heb. probably was [Hebrew] yoxmbo-by ny 53, and determined evil against all the land out of his mouth, i.e. by his royal decree then uttered."
+      "The Gk., συνετέλεσε πᾶσαν κακίαν τῆς γῆς, 15 to be compared with 2 Sam. xx. 5 and xxv. 17: συντετέλεσται ἡ κακία παρ᾽ αὐτοῦ, “Evil is determined on by him;” συντετέλεσται ἡ κακία εἰς τὸν κύριον ἡμῶν, “Evil is determined against our master.” Fritzsche asks: “Legitne interpres male m3\") pro mb?” Volkmar also wrongly renders “Er stellte dar die Bosheit der Erde.” But the Heb. probably was מפיו yoxmbo-by ny 53, and determined evil against all the land out of his mouth, i.e. by his royal decree then uttered."
      ],
      "page": 271,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced"
+      "garbled-text"
      ]
     },
     {
@@ -24735,12 +24735,10 @@
      ],
      "lemma": "Then they.",
      "paragraphs": [
-      "Emphatic, καὶ αὐτοὶ; the royal counsellors. The Syriac connects this with the last clause of v. 2 thus: “And it that did not obey, 49\"..7 ot οὐκ ἠκολούθησαν; a construction according to the sense, as in Gen. vi. 1323. The Syriac renders, “Those who did not 4earken to the word of the king’s mouth,” which looks as ifthe Heb. must have been [Hebrew] Β Sipa wovend ww."
+      "Emphatic, καὶ αὐτοὶ; the royal counsellors. The Syriac connects this with the last clause of v. 2 thus: “And it that did not obey, 49\"..7 ot οὐκ ἠκολούθησαν; a construction according to the sense, as in Gen. vi. 1323. The Syriac renders, “Those who did not 4earken to the word of the king’s mouth,” which looks as ifthe Heb. must have been המלך Β Sipa wovend ww."
      ],
      "page": 271,
-     "flags": [
-      "hebrew-replaced"
-     ]
+     "flags": []
     },
     {
      "id": "JDT-0073",
@@ -24905,12 +24903,10 @@
      ],
      "lemma": "thou shalt go against.",
      "paragraphs": [
-      "Heb. [Hebrew], and thou shalt go forth to meet... (So Gk. literally.) Cf. note on chap. i. 6."
+      "Heb. לקראת ויצאת, and thou shalt go forth to meet... (So Gk. literally.) Cf. note on chap. i. 6."
      ],
      "page": 272,
-     "flags": [
-      "hebrew-replaced"
-     ]
+     "flags": []
     },
     {
      "id": "JDT-0083",
@@ -24993,12 +24989,10 @@
      ],
      "lemma": "So that their slain shall fill their valleys and brooks.",
      "paragraphs": [
-      "“Their slain” is of τραυματίαι αὐτῶν. Heb. [Hebrew]. Cf. ch. vi.6 infra. The high-flown style of the speech is thoroughly consistent with Oriental grandiloquence. “Valleys and brooks” should be ravines and wadys (or watercourses, gullies). Gk. φάραγγας... χειμάρρους. Heb. perhaps as Ezek. xxxv. 8: “And I will fill his mountains with his slain; in thy hills and in thy valleys, and in all thy rivers shall they fall that are slain with the sword.”"
+      "“Their slain” is of τραυματίαι αὐτῶν. Heb. חלליהם. Cf. ch. vi.6 infra. The high-flown style of the speech is thoroughly consistent with Oriental grandiloquence. “Valleys and brooks” should be ravines and wadys (or watercourses, gullies). Gk. φάραγγας... χειμάρρους. Heb. perhaps as Ezek. xxxv. 8: “And I will fill his mountains with his slain; in thy hills and in thy valleys, and in all thy rivers shall they fall that are slain with the sword.”"
      ],
      "page": 272,
-     "flags": [
-      "hebrew-replaced"
-     ]
+     "flags": []
     },
     {
      "id": "JDT-0088",
@@ -25217,7 +25211,7 @@
      ],
      "lemma": "but accomplish them fully.",
      "paragraphs": [
-      "ἐπιτελῶν ἐπιπλέειν, Heb. [Hebrew]; the Greek participle representing the Heb. adverbial infinitive, as usual in the LXX."
+      "ἐπιτελῶν ἐπιπλέειν, Heb. כלה [Hebrew]; the Greek participle representing the Heb. adverbial infinitive, as usual in the LXX."
      ],
      "page": 273,
      "flags": [
@@ -25235,7 +25229,7 @@
      ],
      "lemma": "defer not to do them.",
      "paragraphs": [
-      "Lit. Thou shalt not prolong (protract) to do them. Heb. [Hebrew]. The Gk. closely follows the Heb. idiom of the complementary verb."
+      "Lit. Thou shalt not prolong (protract) to do them. Heb. [Hebrew] לעשות ולא. The Gk. closely follows the Heb. idiom of the complementary verb."
      ],
      "page": 273,
      "flags": [
@@ -25325,7 +25319,7 @@
      "lemma": "Sor the battle.",
      "paragraphs": [
       "The Greekis [Greek]. Judg. xx. 14. So Syr.",
-      "archers on horseback. ἱππεῖς τοξόται. [Hebrew] Dw; cf x Chr. x.3, 1 Sam. [?] 2: or [Greek] 79g, 2 [Greek], id. xvii. 17. Syr. [Hebrew] shooting with the bow. Wolff finds in this detail a mark of historical truth, because the Assyrian horse were armed with bows. On the other hand, Volkmar is equally confident that the equites Mauri of Trajan’s lieutenant Lusius Quietus, whom he identifies with Holofernes, are indicated by the phrase of the text."
+      "archers on horseback. ἱππεῖς τοξόται. בקשת.’ מורים Dw; cf x Chr. x.3, 1 Sam. [?] 2: or [Greek] 79g, 2 [Greek], id. xvii. 17. Syr. [Hebrew] shooting with the bow. Wolff finds in this detail a mark of historical truth, because the Assyrian horse were armed with bows. On the other hand, Volkmar is equally confident that the equites Mauri of Trajan’s lieutenant Lusius Quietus, whom he identifies with Holofernes, are indicated by the phrase of the text."
      ],
      "page": 274,
      "flags": [
@@ -25436,7 +25430,7 @@
      ],
      "lemma": "And plenty of victual for every man of the army.",
      "paragraphs": [
-      "[Greek]. is the regular word in LXX. for [Hebrew], as in Gen. xlv. 21. εἰς πλῆθος is aa Cod. x. omits ἐξ οἴκου βασιλ. πολ. σφόδρ., but its genuineness is proved by its Heb. cast."
+      "[Greek]. is the regular word in LXX. for [Hebrew], [Hebrew], as in Gen. xlv. 21. εἰς πλῆθος is aa Cod. x. omits ἐξ οἴκου βασιλ. πολ. σφόδρ., but its genuineness is proved by its Heb. cast."
      ],
      "page": 274,
      "flags": [
@@ -25525,7 +25519,7 @@
      ],
      "lemma": "And they went forth of Nineve three days’ journey.",
      "paragraphs": [
-      "So Syr., Cod. 58, &c. Fritzsche edits ἀπῆλθον... ὁδὸν, comparing 2 Sam. iv. 8, [Hebrew], and they went the way of the Arabah. The desert between Egypt and Palestine was a journey of three days, according to Hdt. iii. 5 (about 60 miles); according to Ex. xv. 22 seg., the Israelites took three days in marching from Ain Misa to Howarah (Marah), a distance of 36 miles = 12 miles a day."
+      "So Syr., Cod. 58, &c. Fritzsche edits ἀπῆλθον... ὁδὸν, comparing 2 Sam. iv. 8, [Hebrew] הערבה, and they went the way of the Arabah. The desert between Egypt and Palestine was a journey of three days, according to Hdt. iii. 5 (about 60 miles); according to Ex. xv. 22 seg., the Israelites took three days in marching from Ain Misa to Howarah (Marah), a distance of 36 miles = 12 miles a day."
      ],
      "page": 275,
      "flags": [
@@ -25844,11 +25838,11 @@
      ],
      "lemma": "in the time of wheat harvest.",
      "paragraphs": [
-      "ἐν ἡμέραις θερισμοῦ πυρῶν. Heb. [Hebrew]; Gen. xxx. 14; Judg. xv. 1. The time would be about the beginning of June. Volkmar imagines the 19th year to be indicated by the statement, so as to suit his idea of four successive years of war, representing the 16th to the 19th of the Emperor Trajan. In reality, the Jewish romancer has allowed far too little time (cf. v. 1) for the expeditions of this chapter."
+      "ἐν ἡμέραις θερισμοῦ πυρῶν. Heb. בימי קציר חטים; Gen. xxx. 14; Judg. xv. 1. The time would be about the beginning of June. Volkmar imagines the 19th year to be indicated by the statement, so as to suit his idea of four successive years of war, representing the 16th to the 19th of the Emperor Trajan. In reality, the Jewish romancer has allowed far too little time (cf. v. 1) for the expeditions of this chapter."
      ],
      "page": 278,
      "flags": [
-      "hebrew-replaced"
+      "garbled-text"
      ]
     },
     {
@@ -25898,12 +25892,11 @@
      ],
      "lemma": "also he spoiled their cities.",
      "paragraphs": [
-      "And their cities he spoiled. ἐσκύλευσε, not ἐπρονόμευσε, as in vv. 23, 26,. Cf. 2 Chron. xiv. 14; Heb. [Hebrew]."
+      "And their cities he spoiled. ἐσκύλευσε, not ἐπρονόμευσε, as in vv. 23, 26,. Cf. 2 Chron. xiv. 14; Heb. עכון."
      ],
      "page": 278,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "garbled-reference"
      ]
     },
@@ -25934,12 +25927,11 @@
      ],
      "lemma": "smote.,. sword.",
      "paragraphs": [
-      "A common Heb. phrase: [Hebrew] ie Gh: Numixxisae"
+      "A common Heb. phrase: לפי חרב ie Gh: Numixxisae"
      ],
      "page": 278,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "lemma-fuzzy"
      ]
     },
@@ -26480,7 +26472,7 @@
      ],
      "lemma": "Also he came... Judea.",
      "paragraphs": [
-      "Gk. καὶ ἦλθε κατὰ πρόσωπον ᾿Εσδρηλὼν πλησίον τῆς Δωταίας. Dotaea is clearly [?] Grecized form of the Heb. [Hebrew], Gen. xxxvii. 17. Dothayin is a dual. 2 Kings vi. 13, 5. (The contraction of the ending -ayin into -an is common in Aramaic.) Instead of attacking Judea from the west, as an historical conqueror would have done, Holofernes marches back to the north.",
+      "Gk. καὶ ἦλθε κατὰ πρόσωπον ᾿Εσδρηλὼν πλησίον τῆς Δωταίας. Dotaea is clearly [?] Grecized form of the Heb. [Hebrew]; [Hebrew], Gen. xxxvii. 17. Dothayin is a dual. 2 Kings vi. 13, 5. (The contraction of the ending -ayin into -an is common in Aramaic.) Instead of attacking Judea from the west, as an historical conqueror would have done, Holofernes marches back to the north.",
       "LXX. AwGai(ei)u. So in ch. iv. 63 vii. 3, 18; viii. 3. Syr. there yg,Zo0,, as it should be read. Here Lo}: The place still bears"
      ],
      "page": 281,
@@ -26538,13 +26530,14 @@
      ],
      "lemma": "““Scythopolis,” or Σκυθῶν πόλεως, is the ancient [Greek]",
      "paragraphs": [
-      "[Greek] or Bethshan, i.e. “house of rest” (Josh. xvii. 11; Judg. i. 27). LXX. Βαιθσάν ἥ ἐστι Σκυθῶν πόλις. According to Reland and Gesenius, the place was so called, not from the Scythian occupation (Herod. i. 105), but as the first city of the district of Succoth: Ps. lx. 6. Volkmar explains Σκυτῶν πόλις ‘Schuchhausen;” but JNY is not 18D. The Talmud writes }D'2 = Arab. [Greek]. name). Cf. note on ch. i. 12. The remains are on an elevated spot near a ford of the Jordan. Syr. [Hebrew]. Cf. 2 Macc. xii. 29. _ and there he tarried a whole month.] καὶ ἦν ἐκεῖ μῆνα ἡμερῶν, [Hebrew] I, Syr. χορ, wy»: cf Gen. xxix. 145 or 2 Kings xv. 30. Volkmar assumes that his barbarian general was ravaging the country all this time, in the manner prescribed in ch. ii. 8 sgg., and that this was the real occasion of the public mourning recorded in ch. iv. 9 sqq.; but that the writer omits mention of these sufferings, as unsuitable to a festival piece."
+      "[Greek] or Bethshan, i.e. “house of rest” (Josh. xvii. 11; Judg. i. 27). LXX. Βαιθσάν ἥ ἐστι Σκυθῶν πόλις. According to Reland and Gesenius, the place was so called, not from the Scythian occupation (Herod. i. 105), but as the first city of the district of Succoth: Ps. lx. 6. Volkmar explains Σκυτῶν πόλις ‘Schuchhausen;” but JNY is not 18D. The Talmud writes }D'2 = Arab. [Greek]. name). Cf. note on ch. i. 12. The remains are on an elevated spot near a ford of the Jordan. Syr. [Hebrew]. Cf. 2 Macc. xii. 29. _ and there he tarried a whole month.] καὶ ἦν ἐκεῖ μῆνα ἡμερῶν, שם חדש ימים I, Syr. χορ, wy»: cf Gen. xxix. 145 or 2 Kings xv. 30. Volkmar assumes that his barbarian general was ravaging the country all this time, in the manner prescribed in ch. ii. 8 sgg., and that this was the real occasion of the public mourning recorded in ch. iv. 9 sqq.; but that the writer omits mention of these sufferings, as unsuitable to a festival piece."
      ],
      "page": 282,
      "flags": [
       "verse-inherited",
       "greek-replaced",
       "hebrew-replaced",
+      "garbled-text",
       "lemma-not-found"
      ]
     },
@@ -26714,13 +26707,12 @@
      "lemma": "after the profanation.",
      "paragraphs": [
       "ἐκ τῆς βεβηλώσεως. OMNI. Soin 2 Sam. xi. 4; comp. 2. YIP, Lev. xvi. 19.:",
-      "βεβηλόω renders Sb many times, e.g. Exod. xxxi. 13. In Lev. xxi. 4, βεβηλωσις occurs. Syriac: ‘and the vessels and the altar had lately been hallowed from the uncleanness” (cognate words with Heb. OND and [Hebrew]). Perhaps Lascn, temple, has dropped out, owing to likeness to [ladqn, /ately.",
+      "βεβηλόω renders Sb many times, e.g. Exod. xxxi. 13. In Lev. xxi. 4, βεβηλωσις occurs. Syriac: ‘and the vessels and the altar had lately been hallowed from the uncleanness” (cognate words with Heb. OND and קדש). Perhaps Lascn, temple, has dropped out, owing to likeness to [ladqn, /ately.",
       "The first Return was in 536, under Zerubbabel and Joshua. The rebuilding of the Temple was completed under Darius, 516 B.C. There is a lacuna of about 60 years between first six chaps. of Ezra and what follows. The second colony under Artaxerxes Longimanus was conducted by Ezra, 458 B.C. (Ez. vii.—x.). Nehemiah was sent as governor, 445 B.C. (Neh. i-vii.). Ezra promulgated the Law, and bound the people to observe it (Neh. vii.—x.). Nehemiah paid special attention to the walls of the city. The Festival of Dedication of the new wall is recorded in Neh. xii. The history closes with his second visit to Jerusalem, 432 B.c. The language of our text certainly seems to point to a period immediately subsequent to 516 B.c. Comp. also the account of the purification of the Temple by Judas Maccabeus (1 Mace. iv. 36 5qq.)."
      ],
      "page": 283,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -27032,12 +27024,11 @@
      ],
      "lemma": "by them there was an entrance.",
      "paragraphs": [
-      "Through them was the entrance: δι᾿ αὐτῶν ἢν ἡ εἴσοδος. The reading of Cod. x., ἦν ὁδὸς εἰς, may represent the Heb, 1717) [?] 20 [Hebrew] 3, The place described would seem to be the narrow pass leading up from Jenin, the ancient Ginza (which Ewald identified with Bethulia) on the south side of the plain of Esdraelon, in a S.W. direction to Samaria. Above this pass lie the ruins of Sdnur (Bethulia, according to Grimm)."
+      "Through them was the entrance: δι᾿ αὐτῶν ἢν ἡ εἴσοδος. The reading of Cod. x., ἦν ὁδὸς εἰς, may represent the Heb, 1717) [?] 20 שם 3, The place described would seem to be the narrow pass leading up from Jenin, the ancient Ginza (which Ewald identified with Bethulia) on the south side of the plain of Esdraelon, in a S.W. direction to Samaria. Above this pass lie the ruins of Sdnur (Bethulia, according to Grimm)."
      ],
      "page": 285,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "uncertain-word"
      ]
     },
@@ -27157,15 +27148,14 @@
      ],
      "lemma": "with great fervency... vehemency.",
      "paragraphs": [
-      "Both [Greek]. Jon. iii. 8, ἐκτενῶς = nptna. Here perhaps the Heb. was \"tna SIND. Syriac, “with all their heart,” pad-b53,. Instead of the second éxrevia, Codd. 19, 58, and Old Lat. give νηστείᾳ. Cf. Ps. xxxv. 13, “I humbled my soul with fasting.” Syriac also, “and humbled their soul with a great fast.” Heb. perhaps DUB] [Hebrew] 29»). ταπεινοῦν Ψυχὴν has a special reference to fasting. Sackcloth is mentioned in v. 10, as in the Ps. Vulg. e¢ Aumiliaverunt animas suas in jejuniis et orationibus.",
+      "Both [Greek]. Jon. iii. 8, ἐκτενῶς = nptna. Here perhaps the Heb. was \"tna SIND. Syriac, “with all their heart,” pad-b53,. Instead of the second éxrevia, Codd. 19, 58, and Old Lat. give νηστείᾳ. Cf. Ps. xxxv. 13, “I humbled my soul with fasting.” Syriac also, “and humbled their soul with a great fast.” Heb. perhaps DUB] בצום 29»). ταπεινοῦν Ψυχὴν has a special reference to fasting. Sackcloth is mentioned in v. 10, as in the Ps. Vulg. e¢ Aumiliaverunt animas suas in jejuniis et orationibus.",
       "cloth before the face of the Lord:"
      ],
      "page": 285,
      "flags": [
       "verse-inherited",
       "verse-rekeyed:8→9",
-      "greek-replaced",
-      "hebrew-replaced"
+      "greek-replaced"
      ]
     },
     {
@@ -27279,12 +27269,11 @@
      ],
      "lemma": "the little children.",
      "paragraphs": [
-      "τὰ παιδία, simply the clildren. Syriac, and woman and boy (talya). Heb. [Hebrew], παῖς."
+      "τὰ παιδία, simply the clildren. Syriac, and woman and boy (talya). Heb. נער, παῖς."
      ],
      "page": 286,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -27314,13 +27303,11 @@
      ],
      "lemma": "all with one consent.",
      "paragraphs": [
-      "ὁμοθυμαδόν. Old Lat. unianimes. Syriac, ] a2) 85 one (man),” i.e. together. Heb. ns [Hebrew], one mouth.",
+      "ὁμοθυμαδόν. Old Lat. unianimes. Syriac, ] a2) 85 one (man),” i.e. together. Heb. ns פה, one mouth.",
       "Jon. ii. 8, APIND;"
      ],
      "page": 286,
-     "flags": [
-      "hebrew-replaced"
-     ]
+     "flags": []
     },
     {
      "id": "JDT-0219",
@@ -27384,7 +27371,7 @@
      ],
      "lemma": "fell before the temple.",
      "paragraphs": [
-      "In Heb., as in the Syr. vers.: mm Som [Hebrew] 105)."
+      "In Heb., as in the Syr. vers.: mm Som [Hebrew] לפני 105)."
      ],
      "page": 286,
      "flags": [
@@ -27403,13 +27390,14 @@
      ],
      "lemma": "cast ashes upon their heads.",
      "paragraphs": [
-      "ἐσποδώσαντο τὰς κεφαλὰς αὐτῶν (2 Sam. xi]. 19); Ezek. XXVii. 30, [Hebrew]. Trommius gives only this instance of the verb σποδόω. The Syriac omits the clause."
+      "ἐσποδώσαντο τὰς κεφαλὰς αὐτῶν (2 Sam. xi]. 19); Ezek. XXVii. 30, ויעלו עפר עלראשיהם [Hebrew]. Trommius gives only this instance of the verb σποδόω. The Syriac omits the clause."
      ],
      "page": 286,
      "flags": [
       "verse-inherited",
       "verse-rekeyed:12→11",
-      "hebrew-replaced"
+      "hebrew-replaced",
+      "garbled-text"
      ]
     },
     {
@@ -27498,14 +27486,13 @@
      ],
      "lemma": "before the sanctuary of the Lord Almighty.",
      "paragraphs": [
-      "] Syr. “And fell down before the house of the sanctuary of the mighty Lord.” Cod. x. has [Greek]. The Old Lat. agrees with the Syr. Heb. [Hebrew] A = κύριος παντοκράτωρ in [XOX e.g: 2) Sain. [Greek]. 10; 1 Chr. [Greek]:"
+      "] Syr. “And fell down before the house of the sanctuary of the mighty Lord.” Cod. x. has [Greek]. The Old Lat. agrees with the Syr. Heb. צבאות A = κύριος παντοκράτωρ in [XOX e.g: 2) Sain. [Greek]. 10; 1 Chr. [Greek]:"
      ],
      "page": 287,
      "flags": [
       "verse-inherited",
       "verse-rekeyed:12→13",
-      "greek-replaced",
-      "hebrew-replaced"
+      "greek-replaced"
      ]
     },
     {
@@ -28096,11 +28083,10 @@
      "lemma": "from the place where they sojourned.",
      "paragraphs": [
       "Gk. ἐκ τῆς παροικίας αὐτῶν. παροικία = παροίκησις, the act of sojourning in a foreign land. Here it is the place of sojourning, the land of the πάροικος. In Gen. xii. 1, Mesopotamia is spoken of rather as the permanent home of Abraham’s family. Cf. Deut. xxvi. 5: “A wandering Aramean was my father” (Heb.).",
-      "The Heb. was prob. [Hebrew] PIN, Gen. XXxvi. 7, [?] \"ID ND; cf. the Syr. “from the house of their inheritance.” Cf. also Ps. cxix. 54: ‘WI N23."
+      "The Heb. was prob. מגוריהם PIN, Gen. XXxvi. 7, [?] \"ID ND; cf. the Syr. “from the house of their inheritance.” Cf. also Ps. cxix. 54: ‘WI N23."
      ],
      "page": 290,
      "flags": [
-      "hebrew-replaced",
       "uncertain-word"
      ]
     },
@@ -28200,7 +28186,7 @@
      ],
      "lemma": "with incurable plagues.",
      "paragraphs": [
-      "See Exod. vii. seq. Gk. ἐν ais οὐκ ἦν ἴασις, “in which there was no healing:” Heb. [Hebrew], Jer. xiv. 19; Syr., “to which there was not healing.” Vulg. only plagis variis. There may be a reference to the powerlessness of the magicians, whose arts availed not to avert the more terrible plagues from their own persons (Exod. ix. 11)."
+      "See Exod. vii. seq. Gk. ἐν ais οὐκ ἦν ἴασις, “in which there was no healing:” Heb. ואין [Hebrew]. [Hebrew], Jer. xiv. 19; Syr., “to which there was not healing.” Vulg. only plagis variis. There may be a reference to the powerlessness of the magicians, whose arts availed not to avert the more terrible plagues from their own persons (Exod. ix. 11)."
      ],
      "page": 290,
      "flags": [
@@ -28876,7 +28862,7 @@
      ],
      "lemma": "a prey to be devoured.",
      "paragraphs": [
-      "Literally, for food. The Gk. phrase εἰς κατάβρωμα recurs, ch.x.12. Cf. Num. xiv. 9, ὅτι κατάβρωμα ἡμῖν ἐστιν = Heb, OF aarond ‘[Hebrew]. - 20,22. The LXX.renders the Heb. Pélishtim, Philistines, by ᾿Αλλόφυλοι (Judg. iii. 3; Sam. xiii. 3; 1 Macc. iii. 41). We may therefore understand here the peoples of the coast. The Syriac has only “before all the people.” Vulgate: “Now it came to pass, when they had ceased to speak, Holofernes being exceedingly angry, said unto Achior.”"
+      "Literally, for food. The Gk. phrase εἰς κατάβρωμα recurs, ch.x.12. Cf. Num. xiv. 9, ὅτι κατάβρωμα ἡμῖν ἐστιν = Heb, OF aarond ‘[Hebrew]: [Hebrew]. - 20,22. The LXX.renders the Heb. Pélishtim, Philistines, by ᾿Αλλόφυλοι (Judg. iii. 3; Sam. xiii. 3; 1 Macc. iii. 41). We may therefore understand here the peoples of the coast. The Syriac has only “before all the people.” Vulgate: “Now it came to pass, when they had ceased to speak, Holofernes being exceedingly angry, said unto Achior.”"
      ],
      "page": 294,
      "flags": [
@@ -29794,12 +29780,11 @@
      ],
      "lemma": "that they should remove their camp against Bethulia.",
      "paragraphs": [
-      "Gk. ἀναζευγνύειν ἐπὶ Βετυλούα, “to set out against Betylua;” “to break up camp, and march upon B.” The word answers to the Heb. [Hebrew], Exod. xiv. 15."
+      "Gk. ἀναζευγνύειν ἐπὶ Βετυλούα, “to set out against Betylua;” “to break up camp, and march upon B.” The word answers to the Heb. נסע, Exod. xiv. 15."
      ],
      "page": 300,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -30657,12 +30642,11 @@
      ],
      "lemma": "the cisterns.",
      "paragraphs": [
-      "Gk. of λακκοί; Heb. [Hebrew], pits in which the rain-water was collected. The Syriac hasa word strictly meaning skins (1 Sam. i. 24); but also used of an kind of vesse/ (Luke xxii. 10). Cod. 58 adds: kat οἱ λακκίσκοι αὐτῶν, a word not given in Liddell and Scott. So the Old Lat. putei et cisternae.",
+      "Gk. of λακκοί; Heb. בורות, pits in which the rain-water was collected. The Syriac hasa word strictly meaning skins (1 Sam. i. 24); but also used of an kind of vesse/ (Luke xxii. 10). Cod. 58 adds: kat οἱ λακκίσκοι αὐτῶν, a word not given in Liddell and Scott. So the Old Lat. putei et cisternae.",
       "their [?] Lit. unto fulness: eis πλησμονήν. Heb. [?], Exod. xvi. 3."
      ],
      "page": 305,
      "flags": [
-      "hebrew-replaced",
       "uncertain-word",
       "garbled-text"
      ]
@@ -31138,7 +31122,7 @@
      ],
      "lemma": "Ox.",
      "paragraphs": [
-      "Gk.”0£, which is not Heb. Perhaps the Syriac gives the right form, namely, Uz, Heb. [Hebrew] (Cas), Syr. But cf. 1 Chron. i. 42, where, as in Gen. xxxvi. 28, the LX X. write [Greek] Old Lat. has Ozi, and Cod. 19 \"[?], which may point to Heb. [Hebrew], Uzzi (a Chron. vii. 2). different reading for [Greek]. Which looks original... Syriac: “And in those days there was dwelling in the city Judith,” &c. As she is here mentioned for the first time, her pedigree and personal history up to this point are given (vv. 1-8), and then at verse 9 the thread of the main story is taken up again.",
+      "Gk.”0£, which is not Heb. Perhaps the Syriac gives the right form, namely, Uz, Heb. עוץ (Cas), Syr. But cf. 1 Chron. i. 42, where, as in Gen. xxxvi. 28, the LX X. write [Greek] Old Lat. has Ozi, and Cod. 19 \"[?], which may point to Heb. עזי, Uzzi (a Chron. vii. 2). different reading for [Greek]. Which looks original... Syriac: “And in those days there was dwelling in the city Judith,” &c. As she is here mentioned for the first time, her pedigree and personal history up to this point are given (vv. 1-8), and then at verse 9 the thread of the main story is taken up again.",
       "“Judith,” Gk. Iov8i6 (or ’Iovdet6, according to Codd. iii. x. 58, al., which merely indicates that the zis long), is the Heb. [Hebrew]), “Jewess,” “woman of Judah,” the fem. form of Jehudi, Heb, 9717\", “Jew” or “Judean.” ‘Both occur as proper names in the O.T.. According to Gen. xxvi. 34, Esau married “Judith, d. of Beeri the Hittite;” and in Jer. xxxvi. 14, 21, [?] Jehudi” is a messenger of the princes. of Judah. This being so, we need not take the name of the heroine of our book allegorically. The formal statement of her genealogy, by which the writer obviously meant to give a historical colouring to his narrative, is also against this. Cf. the similar introduction of Ezra ay book which bears his name (Ezra Vil. 1-7).",
       "Volkmar is wrong in stating “M17 ver-Syr. Hanan (1 Chron. iii. 19)... This and the next three members are wanting in the Vatican-MS.1i But Coddsit..x.°23,:52; al, Old Lat., Syriac, and Vulgate contain them."
      ],
@@ -31265,13 +31249,12 @@
      ],
      "lemma": "Salasadai.",
      "paragraphs": [
-      "This should be Sarasadai, or more accurately, Σουρεισαδδαΐ (Cod. 108), i.e. Zurishaddai, Heb. ‘[Hebrew].. Shelumiel, son of Zurishaddai, was tribal prince of Simeon, Num. 1.6; ii. 12. Judith was of the tribe of Simeon, ch. ix: 2.: The Old Lat., Vulg., and Syriac omit this name.’ The Vulg. has, “the son of Simeon, son of Reuben;” the Syr. more correctly,“the son of Simeon, son of Israel.” Bethulia may have been occupied by a Simeonite clan. © Cf. the migrations of that tribe, 1 Chron. iv. 39 seq.",
+      "This should be Sarasadai, or more accurately, Σουρεισαδδαΐ (Cod. 108), i.e. Zurishaddai, Heb. ‘צורישדי.. Shelumiel, son of Zurishaddai, was tribal prince of Simeon, Num. 1.6; ii. 12. Judith was of the tribe of Simeon, ch. ix: 2.: The Old Lat., Vulg., and Syriac omit this name.’ The Vulg. has, “the son of Simeon, son of Reuben;” the Syr. more correctly,“the son of Simeon, son of Israel.” Bethulia may have been occupied by a Simeonite clan. © Cf. the migrations of that tribe, 1 Chron. iv. 39 seq.",
       "In the whole list Ewald thinks there must have originally been, as usual, twenty names: different MSS. omit single members of the lengthy list. But there are twenty-four names from Levi'to Jehozadak in 1 Chron. vi. 1-14. Cf. also the other lists in that chapter. husband Manasses was of her tribe and of her clan, and he died in the days of barley-harvest.” Volkmar observes that Manasses was a favourite name in the age of the Apocrypha. Cf. Tobit xiv. 10, and the Prayer of Manasses. He sees in Judith’s husband the symbol of the virile strength of Judea, which was stricken down in the fatal time of the first great outbreak against Rome, which began in harvest (Joseph. ‘B. J. ii. 14. 3). The word πατριά, A.V. “kindred,” is the rendering of the Heb. IN N° or ANDY, which are synonymous terms denoting father-house or clan, i.e. a collection of kindred. families. Codd. 19, 108, 71, and the Syriac omit καὶ τῆς πατριᾶς αὐτῆς. The Vulg. has only: ‘“‘And her husband was Manasses, who died,” &c. It was the rule for a woman to marry within her own tribe and clan. Cf. Tobit i. 9. The object was to prevent the alienation of land from one tribe to another. Cf. Num. xxxvi."
      ],
      "page": 309,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "lemma-fuzzy"
      ]
     },
@@ -31588,7 +31571,7 @@
      "paragraphs": [
       "The Gk. is τὴν ἅβραν αὐτῆς, perhaps “her pretty one,” “her favourite,” the Lat. de/icata. The word occurs in fragments of Menander. It is commonly connected with ἁβρὸς, “pretty,” “soft,” “dainty,” &c. But some old grammarians call the word foreign, and write it ἄβρα (Liddell and Scott, s.v.). This rather suggests the Assyrian abru, Aramean S130,",
       "TAN, The i; bon ΠΕΡ:",
-      "sodalis, socius. Syriac version here has adapted παραστάτις, ‘helper. oe Cf. Targ. Judg. v. 29. LXX. for Heb. [Hebrew], ancilla: Gen. xxiv. 61; Exod. ii. 5; Esth. it. 9; iv. 4,16. %In Exod. ii. 5 for MIDS, ancilla."
+      "sodalis, socius. Syriac version here has adapted παραστάτις, ‘helper. oe Cf. Targ. Judg. v. 29. LXX. for Heb. [Hebrew]), [Hebrew], ancilla: Gen. xxiv. 61; Exod. ii. 5; Esth. it. 9; iv. 4,16. %In Exod. ii. 5 for MIDS, ancilla."
      ],
      "page": 311,
      "flags": [
@@ -31608,7 +31591,7 @@
      "paragraphs": [
       "Or, who was set over all her belongings. Cf. Eliezer, the steward of Abram (Gen. xv. 2; xxiv. 2); and Joseph as overseer of the house of Potiphar (Gen. xxxix. 4).",
       "For ra ὑπάρχοντα αὑτῆς, cf Gen, xil. [Greek]:",
-      "Heb. [Hebrew], “substance.” [?] Chron; Xxvill.7; Cod. 58 reads, ἐπὶ τοῖς ταμείοις αὐτῆς, “over her [Hebrew],” (Cf. the Syriac emes ae So also Syr., Vet. Lat. (cod. Corb. ), and Vulg. But Ozias w as the chief “governor” of the city (ch. vi. 15), and he answers Judith, v. 28 infra. The Midrash (Jellinek, ii. 12 sgq.) says: “Judith the widow, the daughter of Beeri, when she heard that Uzziah had promised to surrender the city after five days, sent to call the priests Chabri and Carmi.”"
+      "Heb. רכוש, “substance.” [?] Chron; Xxvill.7; Cod. 58 reads, ἐπὶ τοῖς ταμείοις αὐτῆς, “over her [Hebrew],” (Cf. the Syriac emes ae So also Syr., Vet. Lat. (cod. Corb. ), and Vulg. But Ozias w as the chief “governor” of the city (ch. vi. 15), and he answers Judith, v. 28 infra. The Midrash (Jellinek, ii. 12 sgq.) says: “Judith the widow, the daughter of Beeri, when she heard that Uzziah had promised to surrender the city after five days, sent to call the priests Chabri and Carmi.”"
      ],
      "page": 311,
      "flags": [
@@ -32004,7 +31987,7 @@
      ],
      "lemma": "But we know.",
      "paragraphs": [
-      "The we is emphatic, being oppesed to eon fathers.” Gk. ἡμεῖς “δὲ ἔγνωμεν. (Codd. i j Kes 15 25/1 5551585) al.) OF eyva@xKapev’ (Codd. me 44, al.). The common text has ἐπέγνωμεν. The Heb. Sy) [Hebrew]) might be rendered. by either of the verbs; but ἡμεῖς δὲ... οὐκ ἴσμεν would be best. ‘Cf. for the ‘phrdse,: Deut. xxix. 26; XXxil. 17; Isa. xxvi.13. “To know” in this sense is to recognize and regard. ‘“Beside him” (πλὴν αὐτοῦ, Vulg. praeter ipsum) should be added at the end of the clause. Cf. Isa. xliv. 8."
+      "The we is emphatic, being oppesed to eon fathers.” Gk. ἡμεῖς “δὲ ἔγνωμεν. (Codd. i j Kes 15 25/1 5551585) al.) OF eyva@xKapev’ (Codd. me 44, al.). The common text has ἐπέγνωμεν. The Heb. Sy) [Hebrew]) [Hebrew]) might be rendered. by either of the verbs; but ἡμεῖς δὲ... οὐκ ἴσμεν would be best. ‘Cf. for the ‘phrdse,: Deut. xxix. 26; XXxil. 17; Isa. xxvi.13. “To know” in this sense is to recognize and regard. ‘“Beside him” (πλὴν αὐτοῦ, Vulg. praeter ipsum) should be added at the end of the clause. Cf. Isa. xliv. 8."
      ],
      "page": 314,
      "flags": [
@@ -32197,7 +32180,7 @@
      "lemma": "let us shew an example to our brethren, because, &c.",
      "paragraphs": [
       "Fritzsche would translate: “Let us prove to our brethren that their life depends",
-      ".. Let us demonstrate it by our deeds—namely, by saving them and the sanctuary.” But the A.V. seems to give a better sense. The verb ἐπιδείκνυμαι may mean to display one’s powers [Greek] qualities —e.g. σοφίαν, ἀρετήν (cf. Xen. ‘Anab.’ i. 9, 16)—and may be used absolutely (cf. Plat. ‘Phaedo,’ 235 B). Foreé ἡμῶν͵ κρέμαται (ἐκκρέμ.: Codd. το, τοϑ, al.) ἡ ψυχὴ αὐτῶν, cf. Gen. xliv. 30, where the Heb. [Hebrew] WE, “his life is. bound up in his life,” is so rendered by the L.XX. The meaning of Ψυχὴ seems to be the same here; though the Heb. term [Hebrew], Seats “courage,” is sometimes rendered ψυχὴ: cf. Isa:ovil. 2, 45° xi. 7. ihe [Greek] stands the latter sense: “their hearts,” i.e. their courage, “depend on us;” but “the slaughter of our brethren,” v. 22, favours the former, and so the Syriac."
+      ".. Let us demonstrate it by our deeds—namely, by saving them and the sanctuary.” But the A.V. seems to give a better sense. The verb ἐπιδείκνυμαι may mean to display one’s powers [Greek] qualities —e.g. σοφίαν, ἀρετήν (cf. Xen. ‘Anab.’ i. 9, 16)—and may be used absolutely (cf. Plat. ‘Phaedo,’ 235 B). Foreé ἡμῶν͵ κρέμαται (ἐκκρέμ.: Codd. το, τοϑ, al.) ἡ ψυχὴ αὐτῶν, cf. Gen. xliv. 30, where the Heb. [Hebrew] WE, “his life is. bound up in his life,” is so rendered by the L.XX. The meaning of Ψυχὴ seems to be the same here; though the Heb. term [Hebrew], [Hebrew], Seats “courage,” is sometimes rendered ψυχὴ: cf. Isa:ovil. 2, 45° xi. 7. ihe [Greek] stands the latter sense: “their hearts,” i.e. their courage, “depend on us;” but “the slaughter of our brethren,” v. 22, favours the former, and so the Syriac."
      ],
      "page": 316,
      "flags": [
@@ -32585,7 +32568,7 @@
      ],
      "lemma": "godly.",
      "paragraphs": [
-      "Greek εὐσεβής. This word renders [?] ust; [?] 1553. xxiv. [Greek]., But εὐσέβεια is used for “the fear of the Lord” in, 155: [Hebrew]: 2, (Chay PEON. 1-107) Gala the Syr. here has “fearing God.” Probably, therefore, the Heb. was obs nx: cf. Cod. 58, θεοσεβὴς, and Job i. 1,8; ii. 3; ch. xi.17. Vulg. “quoniam mulier sancta es, et timens Deum.” (it omits the rest of the verse. );"
+      "Greek εὐσεβής. This word renders [?] ust; [?] 1553. xxiv. [Greek]., But εὐσέβεια is used for “the fear of the Lord” in, 155: [Hebrew], [Hebrew]: 2, (Chay PEON. 1-107) Gala the Syr. here has “fearing God.” Probably, therefore, the Heb. was obs nx: cf. Cod. 58, θεοσεβὴς, and Job i. 1,8; ii. 3; ch. xi.17. Vulg. “quoniam mulier sancta es, et timens Deum.” (it omits the rest of the verse. );"
      ],
      "page": 318,
      "flags": [
@@ -32969,7 +32952,7 @@
      ],
      "lemma": "loosened the girdle.",
      "paragraphs": [
-      "Greek [Greek] or opened the womb.” The Heb. [Hebrew], “he opened,” is rendered by Av in Isa. v. 27—ovd€ [Greek] elsewhere. But the Heb, Of) nnb, aperuit uterum cs., like its contrary “1 43D, clausit uterum, is apparently used only of ehovah. See Gen.7xxx,'22)s)* 1 Sam. 15, [?] Grotius and others have therefore suggested μίτραν, “girdle,” i.e. the maiden-girdle, or ζώνη, instead of μήτραν (a very slight change, on account of Itacism). The phrase μίτραν λύειν occurs Apoll. Rhod. i. 288; μ. λύσασθαι, Callim. Jov. 21. The word μίτρα occurs chs X.:3 3 Xvi. 8.z2fra; Bar. v. 2;. but-in-the sense of headdress, mitre, tiara, and so in the LXX. generally: e.g. Exod. xxviii. 33; Zech. lii. 5... This is against its use here. Perhaps however the Heb. was [Hebrew] (Isa. v. 27), and was rendered ἔλυσαν μίτραν, according to the classical rather than the LXX. usage of the term. Fritzsche inclines, upon the whole, to pytpav.. Codd. 19, 108. read ἐλυμήναντο μήτρ. Cf. Amos i. 11, ἐλυμήνατο μητέρα, al. lect. μήτραν; Heb. [Greek]; and 4 Macc. xviii. 8. The Midrash has: ‘*who polluted and defiled the nakedness. of Dinah their sister,” and omits the rest of v. 2 and all vv. 3.",
+      "Greek [Greek] or opened the womb.” The Heb. [Hebrew], “he opened,” is rendered by Av in Isa. v. 27—ovd€ [Greek] elsewhere. But the Heb, Of) nnb, aperuit uterum cs., like its contrary “1 43D, clausit uterum, is apparently used only of ehovah. See Gen.7xxx,'22)s)* 1 Sam. 15, [?] Grotius and others have therefore suggested μίτραν, “girdle,” i.e. the maiden-girdle, or ζώνη, instead of μήτραν (a very slight change, on account of Itacism). The phrase μίτραν λύειν occurs Apoll. Rhod. i. 288; μ. λύσασθαι, Callim. Jov. 21. The word μίτρα occurs chs X.:3 3 Xvi. 8.z2fra; Bar. v. 2;. but-in-the sense of headdress, mitre, tiara, and so in the LXX. generally: e.g. Exod. xxviii. 33; Zech. lii. 5... This is against its use here. Perhaps however the Heb. was [Hebrew] אזור (Isa. v. 27), and was rendered ἔλυσαν μίτραν, according to the classical rather than the LXX. usage of the term. Fritzsche inclines, upon the whole, to pytpav.. Codd. 19, 108. read ἐλυμήναντο μήτρ. Cf. Amos i. 11, ἐλυμήνατο μητέρα, al. lect. μήτραν; Heb. [Greek]; and 4 Macc. xviii. 8. The Midrash has: ‘*who polluted and defiled the nakedness. of Dinah their sister,” and omits the rest of v. 2 and all vv. 3.",
       "The Syriac, “they loosened the hair of a maiden,” is surely not, as Fritzsche says, “a quid pro quo” = μήτραν; but rather supports the reading μίτραν, “headdress.”"
      ],
      "page": 320,
@@ -33186,12 +33169,10 @@
      ],
      "lemma": "thy judgments.",
      "paragraphs": [
-      "So Codd. iii. 64, 248. Co. Ald. 58, ai κτίσεις; cf. Syr. and Old Lat. Fritzsche edits ἡ κρίσις σου, “thy judgment.” This does not here mean “Strafgericht,” with special reference to what follows, but “decision,” “judicial determination,” in general; or perhaps, rather, “manner of dealing,” which clears up the parallelism. The Heb. term would be [Hebrew],"
+      "So Codd. iii. 64, 248. Co. Ald. 58, ai κτίσεις; cf. Syr. and Old Lat. Fritzsche edits ἡ κρίσις σου, “thy judgment.” This does not here mean “Strafgericht,” with special reference to what follows, but “decision,” “judicial determination,” in general; or perhaps, rather, “manner of dealing,” which clears up the parallelism. The Heb. term would be משפט,"
      ],
      "page": 321,
-     "flags": [
-      "hebrew-replaced"
-     ]
+     "flags": []
     },
     {
      "id": "JDT-0554",
@@ -33312,7 +33293,7 @@
      ],
      "lemma": "the Lord that breakest the battles, &c.",
      "paragraphs": [
-      "Adapted from the LX X. of Exod. xv. 3, where κύριος συντρίβων πολέμους, κύριος ὄνομα αὐτῷ is the curious rendering of “Jehovah is a man of war ([Hebrew]; cf. 2 Sam. xvii. 8), Jehovah is His name.” Συντρίβω usually meant “to break in pieces;” and accordingly some interpret “who puttest an end to wars” (cf. Ps. xlvi. 9; Ixxvi. 3). Fritzsche says the phrase is a free translation of the Heb. in the sense “who decidest wars.” But the old Heb. phrase certainly conceived Jehovah as himself a warrior (cf. Ps. xxiv. 8-10). The idea appeared inappropriate to later thought. Hence the curious paraphrase or substitution found in the Greek versions. The Syr. has",
+      "Adapted from the LX X. of Exod. xv. 3, where κύριος συντρίβων πολέμους, κύριος ὄνομα αὐτῷ is the curious rendering of “Jehovah is a man of war (איש [Hebrew]; cf. 2 Sam. xvii. 8), Jehovah is His name.” Συντρίβω usually meant “to break in pieces;” and accordingly some interpret “who puttest an end to wars” (cf. Ps. xlvi. 9; Ixxvi. 3). Fritzsche says the phrase is a free translation of the Heb. in the sense “who decidest wars.” But the old Heb. phrase certainly conceived Jehovah as himself a warrior (cf. Ps. xxiv. 8-10). The idea appeared inappropriate to later thought. Hence the curious paraphrase or substitution found in the Greek versions. The Syr. has",
       "“[Greek] 19,9 «com, “the cleaver of wars.” The phrase recurs in ch. xvi. 32. Fritzsche connects κύριος ὄνομά σοι with the next verse—“du heisst und bist der seiende unveranderliche allmichtige Gott. Also solche wirf du nieder;” but this is contrary to the original passage (Exod. xv. 3), and weakens the emphasis of σὺ ῥάξον, which should evidently begin the next sentence."
      ],
      "page": 322,
@@ -34034,13 +34015,12 @@
      ],
      "lemma": "chains.",
      "paragraphs": [
-      "τὰ ψέλια (So Codd. iii. x.; vulgo, ψέλλια). In Isa. iii. 20, as here, this term follows τοὺς χλίδωνας. The word means armlet or anklet. Lat. armilla. In Num. pectinavit (so Old Lat.), and Cod. x. dueEave. The Old Lat. (cod. Corb.) has discriminavit —i.e. she parted. Midrash: [Hebrew] ns yopni, “and she braided the braids of her hair.” The Syriac repeats “she anointed,” Ajo."
+      "τὰ ψέλια (So Codd. iii. x.; vulgo, ψέλλια). In Isa. iii. 20, as here, this term follows τοὺς χλίδωνας. The word means armlet or anklet. Lat. armilla. In Num. pectinavit (so Old Lat.), and Cod. x. dueEave. The Old Lat. (cod. Corb.) has discriminavit —i.e. she parted. Midrash: קלעת שערותיה ns yopni, “and she braided the braids of her hair.” The Syriac repeats “she anointed,” Ajo."
      ],
      "page": 326,
      "flags": [
       "verse-inherited",
-      "verse-rekeyed:3→4",
-      "hebrew-replaced"
+      "verse-rekeyed:3→4"
      ]
     },
     {
@@ -34104,13 +34084,12 @@
      ],
      "lemma": "earrings.",
      "paragraphs": [
-      "τὰ ἐνώτια. The Heb. [Hebrew]) is so rendered by LXX. and Vulgate (inaures), even in Gen. xxiv. 47 and Isa. iii. 21, where it means a nose-ring. It may have had that meaning in the Heb. here. The Syriac has C1a®,5, inaures ejus. Midrash: [Greek]."
+      "τὰ ἐνώτια. The Heb. נזם is so rendered by LXX. and Vulgate (inaures), even in Gen. xxiv. 47 and Isa. iii. 21, where it means a nose-ring. It may have had that meaning in the Heb. here. The Syriac has C1a®,5, inaures ejus. Midrash: [Greek]."
      ],
      "page": 326,
      "flags": [
       "verse-inherited",
-      "greek-replaced",
-      "hebrew-replaced"
+      "greek-replaced"
      ]
     },
     {
@@ -34123,12 +34102,11 @@
      ],
      "lemma": "ornaments.",
      "paragraphs": [
-      "Or adornment—xécpos = *W, Exod. xxxiii. 4-6. Midrash: [Hebrew]’) 751, “and her twenty-four ornaments” (vd. Isa. iii. 18 sqq.)."
+      "Or adornment—xécpos = *W, Exod. xxxiii. 4-6. Midrash: קשוטיה’ 751, “and her twenty-four ornaments” (vd. Isa. iii. 18 sqq.)."
      ],
      "page": 326,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -34195,13 +34173,12 @@
      "lemma": "cruse of [Greek]",
      "paragraphs": [
       "[Greek] 74, 76; vulgo, καμψάκην) ἐλαίου.",
-      "The word is related to κάψα or κάμψα, and occurs in 1 Kings xvii. 12, 14, 16, as the rendering of Heb. [Hebrew], ampulla, “vial” or “cruse” for oil. Κάμψα is a basket, casket (Hesych.). Photius and Suidas write κάψα. Cf. Lat. capsa, capsula. Midrash: mimby."
+      "The word is related to κάψα or κάμψα, and occurs in 1 Kings xvii. 12, 14, 16, as the rendering of Heb. צפחת, ampulla, “vial” or “cruse” for oil. Κάμψα is a basket, casket (Hesych.). Photius and Suidas write κάψα. Cf. Lat. capsa, capsula. Midrash: mimby."
      ],
      "page": 327,
      "flags": [
       "verse-inherited",
-      "greek-replaced",
-      "hebrew-replaced"
+      "greek-replaced"
      ]
     },
     {
@@ -34231,12 +34208,11 @@
      ],
      "lemma": "parched corn.",
      "paragraphs": [
-      "Greek ἀλφίτων, “peeled or pearl-barley,” “barley-groats,” or “‘barley-meal,” the Lat. polenta; and so Old Lat. and Vulg. polentam; Syr. (Asie. The LXX. sometimes has this word for Heb. [Hebrew], tostum, i.e. green ears of corn, wheat or barley, roasted and rubbed out in the hand—a practice still in vogue with the Arabs. See Gesenius, ‘Thesaurus, s.v. Fritzsche says, “’Addurov ist Gerstengraupen, τὰ ἄλφιτα die Brode daraus.” But this is questionable, and “bread” is mentioned in the next line. Midrash: [?], “meal.”"
+      "Greek ἀλφίτων, “peeled or pearl-barley,” “barley-groats,” or “‘barley-meal,” the Lat. polenta; and so Old Lat. and Vulg. polentam; Syr. (Asie. The LXX. sometimes has this word for Heb. קלי, tostum, i.e. green ears of corn, wheat or barley, roasted and rubbed out in the hand—a practice still in vogue with the Arabs. See Gesenius, ‘Thesaurus, s.v. Fritzsche says, “’Addurov ist Gerstengraupen, τὰ ἄλφιτα die Brode daraus.” But this is questionable, and “bread” is mentioned in the next line. Midrash: [?], “meal.”"
      ],
      "page": 327,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "uncertain-word"
      ]
     },
@@ -34457,14 +34433,13 @@
      ],
      "lemma": "and till she had passed.",
      "paragraphs": [
-      "The and is wanting inthe Greek, except in Codd. 19, 108, 249, which read [Greek]. Fritzsche explains 6.7\\6e—“bis sie hindurchging, hin—durchzugehen anfing;” and this is doubtless right. The Heb. was probably an imperfect AVA [Hebrew]. See Gen. xxvii. 44, 45. The Syr. has: “And when the twain had come to the valley, they saw her nomore.” The incident of the townsfolk gazing after the depart-ing heroine is highly dramatic; and the way in which “the mountain” and “the valley” are spoken of seems to indicate a real locality known to the author.",
+      "The and is wanting inthe Greek, except in Codd. 19, 108, 249, which read [Greek]. Fritzsche explains 6.7\\6e—“bis sie hindurchging, hin—durchzugehen anfing;” and this is doubtless right. The Heb. was probably an imperfect AVA עד אשר. See Gen. xxvii. 44, 45. The Syr. has: “And when the twain had come to the valley, they saw her nomore.” The incident of the townsfolk gazing after the depart-ing heroine is highly dramatic; and the way in which “the mountain” and “the valley” are spoken of seems to indicate a real locality known to the author.",
       "Cod. 58 reads: ὡς δὲ διήλθοσαν ἐπὶ τὸν πυλῶνα (an error for αὐλῶνα; repeated in Old Lat. atrium. The Syriac has it correctly)."
      ],
      "page": 328,
      "flags": [
       "verse-inherited",
       "greek-replaced",
-      "hebrew-replaced",
       "garbled-reference",
       "garbled-text"
      ]
@@ -35520,12 +35495,11 @@
      ],
      "lemma": "For their victuals, &c.",
      "paragraphs": [
-      "Lit. “For when the foods failed them, and every (sort of) water was scant, they determined, &c., and all things that God expressly charged them by his laws not to eat, they decided to consume.” Instead of Tap ἐξέλιπεν, Codd. iii. x. 19, 44, and many MSS. have παρεξέλιπεν, —‘“an example,” says Fritzsche, “how well attested mere oversights often are.” See ch. vii. 20. ’Eomavio6n, “was scanty,” is a late use of the passive of σπανίζω, which itself means “to be rare, scarce, scanty,” of things. The late use of the active form as transitive = “to make scarce,” accounts for this use of the passive, which in classical writers means “to be in want of,” indigere. Cf. Job xiv. 11; where “waters depart from the sea” is rendered by LXX.: χρόνῳ σπανίζεται θάλασσα. See ch. viii. ς (σπάνει). “Lay hands upon,” ἐπιβάλλειν in the intransitive sense, found also in the classics: to throw oneself upon, fall upon, attack, irruere (Mace. iv: 22 ch: ‘Gen? saci. [Greek]) “Atter “their cattle” Old Lat. adds et bibere sanguinem eorum; and similarly the Vulg. Compare the Midrash, which, after making Judith state as the reason of her flight, “We have sinned before the Lord our God, and therefore He hath said by the hand of the prophets to the people that He will chastise them for their sins,’ makes her add that owing to thirst “the people have resolved to kill their sheep and to drink their blood, and have determined to loose the holy things ([Hebrew] WAN?), from which they derive no benefit, in corn and in wine and in oil. And if they do this, they will perish, and thou wilt stand.” See Lev. xvii. 10-14; 1 Sam. xiv. 31-34. ‘“Expressly charged” is [Greek]: Mark v. 43."
+      "Lit. “For when the foods failed them, and every (sort of) water was scant, they determined, &c., and all things that God expressly charged them by his laws not to eat, they decided to consume.” Instead of Tap ἐξέλιπεν, Codd. iii. x. 19, 44, and many MSS. have παρεξέλιπεν, —‘“an example,” says Fritzsche, “how well attested mere oversights often are.” See ch. vii. 20. ’Eomavio6n, “was scanty,” is a late use of the passive of σπανίζω, which itself means “to be rare, scarce, scanty,” of things. The late use of the active form as transitive = “to make scarce,” accounts for this use of the passive, which in classical writers means “to be in want of,” indigere. Cf. Job xiv. 11; where “waters depart from the sea” is rendered by LXX.: χρόνῳ σπανίζεται θάλασσα. See ch. viii. ς (σπάνει). “Lay hands upon,” ἐπιβάλλειν in the intransitive sense, found also in the classics: to throw oneself upon, fall upon, attack, irruere (Mace. iv: 22 ch: ‘Gen? saci. [Greek]) “Atter “their cattle” Old Lat. adds et bibere sanguinem eorum; and similarly the Vulg. Compare the Midrash, which, after making Judith state as the reason of her flight, “We have sinned before the Lord our God, and therefore He hath said by the hand of the prophets to the people that He will chastise them for their sins,’ makes her add that owing to thirst “the people have resolved to kill their sheep and to drink their blood, and have determined to loose the holy things (את הקדושים WAN?), from which they derive no benefit, in corn and in wine and in oil. And if they do this, they will perish, and thou wilt stand.” See Lev. xvii. 10-14; 1 Sam. xiv. 31-34. ‘“Expressly charged” is [Greek]: Mark v. 43."
      ],
      "page": 334,
      "flags": [
       "greek-replaced",
-      "hebrew-replaced",
       "garbled-text"
      ]
     },
@@ -35848,12 +35822,11 @@
      ],
      "lemma": "until thou come.",
      "paragraphs": [
-      "This is probably right. = Heb. [?] [Hebrew]; so Cod. [?], and the Syriac. Cod. 58 has until I come."
+      "This is probably right. = Heb. [?] עד; so Cod. [?], and the Syriac. Cod. 58 has until I come."
      ],
      "page": 336,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "uncertain-word"
      ]
     },
@@ -36334,7 +36307,7 @@
      ],
      "lemma": "till midnight.",
      "paragraphs": [
-      "μεχρὶ μεσούσης τῆς νυκτός, a Classical form of expression; cf. ἡμέρα μεσοῦσα, Hdt. iii. 104 3 θέρους μεσοῦντος, Thucyd. v. 57. See also Exod. xii. 29: ἐγενήθη δὲ μεσούσης τῆς νυκτός. Heb. [Hebrew], “in the half of the night.” So Syr. [Hebrew] toward the morning watch.] For πρὸς, “towards,” Cod. iii. has περὶ, “about.” Cf. herself in a fountain of water by the camp. Exod. xiv. 24, P30 [?], “in the watch of the morning.” It was the last night-watch before sunrise. See Judges vii. 19; 1 Sam. xi. 11: (Matt. xiv. 25; Mark xii. 35); uke x11."
+      "μεχρὶ μεσούσης τῆς νυκτός, a Classical form of expression; cf. ἡμέρα μεσοῦσα, Hdt. iii. 104 3 θέρους μεσοῦντος, Thucyd. v. 57. See also Exod. xii. 29: ἐγενήθη δὲ μεσούσης τῆς νυκτός. Heb. [Hebrew] הלילה, “in the half of the night.” So Syr. [Hebrew] toward the morning watch.] For πρὸς, “towards,” Cod. iii. has περὶ, “about.” Cf. herself in a fountain of water by the camp. Exod. xiv. 24, P30 [?], “in the watch of the morning.” It was the last night-watch before sunrise. See Judges vii. 19; 1 Sam. xi. 11: (Matt. xiv. 25; Mark xii. 35); uke x11."
      ],
      "page": 338,
      "flags": [
@@ -36488,7 +36461,7 @@
      "lemma": "And... Holofernes made.",
      "paragraphs": [
       "καὶ ἐγένετο",
-      "-.enoincey [Hebrew]... 7; a common Heb. construction. Feast is πότος, banquet, [?]; cf. Esth. i. 5, 9."
+      "-.enoincey [Hebrew]. [Hebrew]... 7; a common Heb. construction. Feast is πότος, banquet, [?]; cf. Esth. i. 5, 9."
      ],
      "page": 339,
      "flags": [
@@ -36559,11 +36532,10 @@
      ],
      "lemma": "Bagoas.",
      "paragraphs": [
-      "Vulg. Vagao; a name derived from the Persian: see Plin. ‘Hist. Nat.’ xi. 4,9; Quintil. v. 12, 21. Arnald quotes, ““Quem penes est dominam servandi cura Bagoae” (Ovid, ‘Amor.’ ii. 2. 1). The name 42, Bigwai (Ezra 11. 2, 14), may be related to Bagoas (cf. Baywvas, Cod. 58 passim, and Old Persian apdadvya, i.e. sine testibus). Eunuchs were employed by the ancient Assyrian as by other Oriental monarchs; but the name Bagoas indicates that the present passage belongs to post-Persian times. The Midrash writes [Hebrew], “the eunuch,” instead of Bagoas."
+      "Vulg. Vagao; a name derived from the Persian: see Plin. ‘Hist. Nat.’ xi. 4,9; Quintil. v. 12, 21. Arnald quotes, ““Quem penes est dominam servandi cura Bagoae” (Ovid, ‘Amor.’ ii. 2. 1). The name 42, Bigwai (Ezra 11. 2, 14), may be related to Bagoas (cf. Baywvas, Cod. 58 passim, and Old Persian apdadvya, i.e. sine testibus). Eunuchs were employed by the ancient Assyrian as by other Oriental monarchs; but the name Bagoas indicates that the present passage belongs to post-Persian times. The Midrash writes הסרים, “the eunuch,” instead of Bagoas."
      ],
      "page": 339,
      "flags": [
-      "hebrew-replaced",
       "garbled-text"
      ]
     },
@@ -36577,7 +36549,7 @@
      ],
      "lemma": "i will be a shame for our person.",
      "paragraphs": [
-      "αἰσχρὸν τῷ προσώπῳ ἡμῶν. Heb. [Hebrew] 1°, Ezek. vii. 18 (or NWA). The words put into the mouth of Holofernes are strikingly true to nature. Habitual sin of any kind, and sexual licence especially, may have the effect of falsifying the judgment and reversing the moral perceptions, so that a man will call evil good with entire sincerity, and glory in his own unspeakable shame. ‘* When we in our viciousness grow hard",
+      "αἰσχρὸν τῷ προσώπῳ ἡμῶν. Heb. בושה 1°, Ezek. vii. 18 (or NWA). The words put into the mouth of Holofernes are strikingly true to nature. Habitual sin of any kind, and sexual licence especially, may have the effect of falsifying the judgment and reversing the moral perceptions, so that a man will call evil good with entire sincerity, and glory in his own unspeakable shame. ‘* When we in our viciousness grow hard",
       "(O misery on’t !) the wise gods seel our eyes",
       "In our own filth; drop our clear judgments; make us",
       "Adore our errors; laugh at us while we strut",
@@ -36586,7 +36558,6 @@
      ],
      "page": 339,
      "flags": [
-      "hebrew-replaced",
       "lemma-fuzzy"
      ]
     },
@@ -37267,7 +37238,7 @@
      ],
      "lemma": "took away his head.",
      "paragraphs": [
-      "(Cf. ch. xiv. 15. In like manner David beheaded the Philistine with his own sword, 1 Sam. xvii. 51: cf. also [Hebrew]: 2) Wiacetexv. 29): sthenvils The really historic [46] was no doubt in part the prototype of Judith, Judges iv. 21; v. 26. While composing his Haggada, the author may also have remembered the assassination of Eglon by Ehud, Judges iii. 19 sqq. The death of Attila is in some respects a parallel to that of Holofernes. He had married a beautiful girl named Ildico. “Their marriage was celebrated with barbaric pomp and festivity...and_ the monarch, oppressed with wine and _ sleep, retired at a late hour from the banquet to the nuptial bed. His attendants continued to respect his pleasures or his repose the greatest part of the ensuing day, till the unusual silence alarmed their fears and suspicions; and after attempting to awaken Attila by loud and repeated cries, they at length broke into the royal apartment.” “They found the trembling bride sitting by the bedside, hiding her face with her veil, and lamenting her own danger, as well as the death of the king, who had expired during the night.” (Gibbon, chap. xxxv.) He had broken a blood-vessel, and rumour falsely ascribed his death to the knife of Ildico."
+      "(Cf. ch. xiv. 15. In like manner David beheaded the Philistine with his own sword, 1 Sam. xvii. 51: cf. also [Hebrew]: [Hebrew]: 2) Wiacetexv. 29): sthenvils The really historic [46] was no doubt in part the prototype of Judith, Judges iv. 21; v. 26. While composing his Haggada, the author may also have remembered the assassination of Eglon by Ehud, Judges iii. 19 sqq. The death of Attila is in some respects a parallel to that of Holofernes. He had married a beautiful girl named Ildico. “Their marriage was celebrated with barbaric pomp and festivity...and_ the monarch, oppressed with wine and _ sleep, retired at a late hour from the banquet to the nuptial bed. His attendants continued to respect his pleasures or his repose the greatest part of the ensuing day, till the unusual silence alarmed their fears and suspicions; and after attempting to awaken Attila by loud and repeated cries, they at length broke into the royal apartment.” “They found the trembling bride sitting by the bedside, hiding her face with her veil, and lamenting her own danger, as well as the death of the king, who had expired during the night.” (Gibbon, chap. xxxv.) He had broken a blood-vessel, and rumour falsely ascribed his death to the knife of Ildico."
      ],
      "page": 343,
      "flags": [
@@ -37505,12 +37476,11 @@
      ],
      "lemma": "for a light.",
      "paragraphs": [
-      "εἰς φαῦσιν. Gen. i. 15; Ps. Ixxiv. 16. A LXX. term = Heb. “[Hebrew], light-giver or luminary. The scene is natural and graphically sketched."
+      "εἰς φαῦσιν. Gen. i. 15; Ps. Ixxiv. 16. A LXX. term = Heb. “מאור, light-giver or luminary. The scene is natural and graphically sketched."
      ],
      "page": 344,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -38371,7 +38341,7 @@
      ],
      "lemma": "without a head.",
      "paragraphs": [
-      "Lit. and the head is not upon him—Vow [Hebrew]"
+      "Lit. and the head is not upon him—Vow [Hebrew] ראש"
      ],
      "page": 349,
      "flags": [
@@ -38544,12 +38514,10 @@
      ],
      "lemma": "slew them unto Chobai.",
      "paragraphs": [
-      "Lit. were smiting them unto Choba. Cf. 1 Sam. viii. 11. To smite an army is to rout it utterly and to slay the fugitives, Deut. xxix. 7. Cf. Josh. xi. 8: “Israel smote them and chased them unto great Zidon, and unto Mishrephoth-maim, and unto the valley of Mizpeh eastward.” Choba is perhaps the modern e/-Mekhobdi, a ruin with a cliff beside it called “Arrak Khobbi, 12 miles south of Beisdn. But the Midrash has: “they pursued them unto Hormah.” [Hebrew] might easily be confused."
+      "Lit. were smiting them unto Choba. Cf. 1 Sam. viii. 11. To smite an army is to rout it utterly and to slay the fugitives, Deut. xxix. 7. Cf. Josh. xi. 8: “Israel smote them and chased them unto great Zidon, and unto Mishrephoth-maim, and unto the valley of Mizpeh eastward.” Choba is perhaps the modern e/-Mekhobdi, a ruin with a cliff beside it called “Arrak Khobbi, 12 miles south of Beisdn. But the Midrash has: “they pursued them unto Hormah.” חרמה and חובה might easily be confused."
      ],
      "page": 350,
-     "flags": [
-      "hebrew-replaced"
-     ]
+     "flags": []
     },
     {
      "id": "JDT-0863",
@@ -39093,7 +39061,7 @@
      ],
      "lemma": "Begin.",
      "paragraphs": [
-      "[Greek], lead off the song. Cf. note on v. 1. “‘Timbrels” or tabors, or tabrets, were similar toour tambourines. They are figured in very ancient Egyptian mural paintings at Thebes (see Wilkinson ‘Anc. Egypt.,’ i. 93. Cf. Gen. xxxi. 27), and are still a favourite instrument in the East. The Gk. τύμπανον is referred to the root [Hebrew], to deat. Cf. Heb. AM, “tabor,” with [Hebrew], pectus pulsavit. Cymbals also belong to Egyptian antiquity: see Wilkinson, i. 99; and both tabors and cymbals were used in sacred as well as in common music. Midrash: [Hebrew] ON bon."
+      "[Greek], lead off the song. Cf. note on v. 1. “‘Timbrels” or tabors, or tabrets, were similar toour tambourines. They are figured in very ancient Egyptian mural paintings at Thebes (see Wilkinson ‘Anc. Egypt.,’ i. 93. Cf. Gen. xxxi. 27), and are still a favourite instrument in the East. The Gk. τύμπανον is referred to the root [Hebrew], to deat. Cf. Heb. AM, “tabor,” with תפף, pectus pulsavit. Cymbals also belong to Egyptian antiquity: see Wilkinson, i. 99; and both tabors and cymbals were used in sacred as well as in common music. Midrash: יהוה בתוף ON bon."
      ],
      "page": 353,
      "flags": [
@@ -39377,12 +39345,11 @@
      ],
      "lemma": "sons of the Titans.",
      "paragraphs": [
-      "The Gk, viol Τιτάνων may represent Heb. [Hebrew] 323; see 2 Sam. xxi. 10, 18. In 2Sam. v. 18 the valley of Rephaim is called in the LXX. the valley of the Titans; and so in the Hexapla, 2 Sam. xxiii. 13. The Heb. Rephaim is generally rendered Tiyavres in LXX. But possibly the original term here was [?] 95); see Gen. vi. 4; Num. xiii. 33. At all events, the name of an aboriginal race of Canaanites traditiorelly remembered as giants is here used poetically, by the figure called Antonomasia, for the general notion of giants. Cf. also Deut. i. 28; ii, 113 iii. 11; ix. 2. Syr. nor did one of the sons of the strong smite him."
+      "The Gk, viol Τιτάνων may represent Heb. רפא 323; see 2 Sam. xxi. 10, 18. In 2Sam. v. 18 the valley of Rephaim is called in the LXX. the valley of the Titans; and so in the Hexapla, 2 Sam. xxiii. 13. The Heb. Rephaim is generally rendered Tiyavres in LXX. But possibly the original term here was [?] 95); see Gen. vi. 4; Num. xiii. 33. At all events, the name of an aboriginal race of Canaanites traditiorelly remembered as giants is here used poetically, by the figure called Antonomasia, for the general notion of giants. Cf. also Deut. i. 28; ii, 113 iii. 11; ix. 2. Syr. nor did one of the sons of the strong smite him."
      ],
      "page": 355,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "uncertain-word"
      ]
     },
@@ -39396,12 +39363,11 @@
      ],
      "lemma": "high giants.",
      "paragraphs": [
-      "Gk. ὑψηλοὶ Τίγαντες. The Heb. might be either [Hebrew]), Gen. xiv. 5, Josh. xii. 4; or O33, Gen. vi. 4, x. 8, 9. Syr. “men who were tall in stature.” Cf. also Num. xiii. 32; Deut. i. 28; Isa. xlv. 14."
+      "Gk. ὑψηλοὶ Τίγαντες. The Heb. might be either רפאים, Gen. xiv. 5, Josh. xii. 4; or O33, Gen. vi. 4, x. 8, 9. Syr. “men who were tall in stature.” Cf. also Num. xiii. 32; Deut. i. 28; Isa. xlv. 14."
      ],
      "page": 355,
      "flags": [
-      "verse-inherited",
-      "hebrew-replaced"
+      "verse-inherited"
      ]
     },
     {
@@ -39827,7 +39793,7 @@
      ],
      "lemma": "and invincible.",
      "paragraphs": [
-      "(καὶ) ἀνυπέρβλητος, not to be surpassed or outdone: Xen. ‘Cyrop.’ viii. 7, 15. Codd. 19, 108 read: θαυμαστὸς ἐν μεγαλοπρεπείᾳ (= [Greek], Ps. xxi. 6), [Greek] (108, ἀνυπέρβατος, a late word) ἐν ἰσχύϊ. Syr. [Hebrew] (cf. 1 Kings xx. 23, where the Peshito uses the same verb 131). Midrash: [Hebrew]), “And there is none like thee.”"
+      "(καὶ) ἀνυπέρβλητος, not to be surpassed or outdone: Xen. ‘Cyrop.’ viii. 7, 15. Codd. 19, 108 read: θαυμαστὸς ἐν μεγαλοπρεπείᾳ (= [Greek], Ps. xxi. 6), [Greek] (108, ἀνυπέρβατος, a late word) ἐν ἰσχύϊ. Syr. [Hebrew] (cf. 1 Kings xx. 23, where the Peshito uses the same verb 131). Midrash: [Hebrew] דומה לד), “And there is none like thee.”"
      ],
      "page": 357,
      "flags": [
@@ -42565,12 +42531,10 @@
      "paragraphs": [
       "Artaxerxes is the name given by the LXX. to the Ahasuerus (MNIWAN = Akhashverosh) of the Heb. and E, Versions of the canonical Book (see Esther i. 1. In this passage the Greek text B has ᾿Ασύηρος: cp. Tobit xiv. 15; Ezra iv. 6; Dan. ix. 1). ΤΙΣ is the Hebrew form of the Persian Khshayarsha; In Greek, Xerxes. Modern critics are pretty well agreed that the Persian king alluded to in the Book of Esther and in these ‘Additions’ was not Artaxerxes (Longimanus), the son of Xerxes, but Xerxes himself, the son of Darius Hystaspis.",
       "The Rabbinical commentators have a great deal to say about him. They extract fanciful meanings from this or that portion of his name, and they scold him in the most hearty fashion. He was called Ahasuerus, says one, because he blackened (NWN) the faces of the Israelites; or, according to another, because he macerated (U\"NINW) their heads; or, once more, because he made them drink gall (mayo) WIT MIN πρῶτ). He was “brother” to (i.e. akin in character and act to) Nebuchadnezzar, because if the latter destroyed the temple of Jerusalem, the former hindered its restoration; he was a man who destroyed his wife (Vashti) at the bidding of his friend (Memucan = Haman; cp. Esther i. 15 &c.), and his friend (Haman) at the bidding of his wife (Esther; cp. Esther vii. 8). In the original of Esther i. I the emphatic Nin before WINWNN is taken to point him out as one of the five ad men similarly emphasised, viz. Nimrod, Esau, Dathan and Abiram (taken as one), and king Ahaz: cp. 2 Chron. xxviii. 22. (N.B. With laudable breadth of view the Rabbis specify also five good men thus singled out, viz. Abraham, Moses and Aaron (taken as one), David, Hezekiah, and Ezra.) Consequently he is that (boastful) man who ordered wines from the 127 lands of his 127 subject kings (Esther i. 1), that each might drink what was his wont: tat unjust king, that fool, who exclaimed, “I had sooner my kingdom wasshattered than that my decree should remain uncompleted:” ¢4at Ahasuerus whose demands were so foolish (e.g. in the case of Vashti), and whose decrees were so unjust (eg. in that which commanded the destruction of the Jews), &c. &c. After a tempest of similar reproaches, one redeeming point is found for him: “Before Ahasuerus married Esther he was Ahasuerus; after his marriage with her, he behaved not unseemly.” Cp. Wiinsche, pp. 10, 11; Cassel, pp. 242-4.",
-      "Mordecai! The Targums on Esther ii. 5 and the Midrash give to the name an Aramaic etymology 837 [Hebrew] = fine Myrrh (cp. Bloch, p- 28), and thereby express his character and position: “As the myrrh is the chief of spices, so was Mordecai the head of the just men of his day” (Midrash, p. 43). “He was like the star Nogah, that star so brilliant among stars, and like the early dawn which precedes the full day. Hewas the Master of the Jews; he devoted himself to their greatness, worked for their welfare, and promised peace to the whole of his race” (ep. Targum Sheni on Esther x. 3; Cassel, p. 298; Midrash, p. 73). Rabbi Berachia, comment-ing upon Leviticus xxv. 47, discovers in the “sojourner or stranger who waxes rich,” the Amalekite Haman who offered the king 10,000 talents of silver for permission to destroy Israel (Esther iii. 9), the “brother that waxeth poor,” and in Mordecai the “one of his (the Jatter’s) brethren who redeems him.” Similarly Gen. xlix. 2 is made to furnish a characteristic application. Benjamin, the ravening wolf who “in the morning devours the prey,” is king Saul, the first King of Israel, or the “morning” of Israel, and a descendant of Benjamin, who plundered the Amalekites. The wolf who “at even divides the spoil” is Mordecai, “of the tribe of Benjamin,” who in the “evening” hour (1.6. the captivity) of Israel’s existence divided with Esther the spoil of Haman (Esther Vili. 7)."
+      "Mordecai! The Targums on Esther ii. 5 and the Midrash give to the name an Aramaic etymology 837 מרא = fine Myrrh (cp. Bloch, p- 28), and thereby express his character and position: “As the myrrh is the chief of spices, so was Mordecai the head of the just men of his day” (Midrash, p. 43). “He was like the star Nogah, that star so brilliant among stars, and like the early dawn which precedes the full day. Hewas the Master of the Jews; he devoted himself to their greatness, worked for their welfare, and promised peace to the whole of his race” (ep. Targum Sheni on Esther x. 3; Cassel, p. 298; Midrash, p. 73). Rabbi Berachia, comment-ing upon Leviticus xxv. 47, discovers in the “sojourner or stranger who waxes rich,” the Amalekite Haman who offered the king 10,000 talents of silver for permission to destroy Israel (Esther iii. 9), the “brother that waxeth poor,” and in Mordecai the “one of his (the Jatter’s) brethren who redeems him.” Similarly Gen. xlix. 2 is made to furnish a characteristic application. Benjamin, the ravening wolf who “in the morning devours the prey,” is king Saul, the first King of Israel, or the “morning” of Israel, and a descendant of Benjamin, who plundered the Amalekites. The wolf who “at even divides the spoil” is Mordecai, “of the tribe of Benjamin,” who in the “evening” hour (1.6. the captivity) of Israel’s existence divided with Esther the spoil of Haman (Esther Vili. 7)."
      ],
      "page": 375,
-     "flags": [
-      "hebrew-replaced"
-     ]
+     "flags": []
     },
     {
      "id": "ESG-A006",
@@ -42877,7 +42841,7 @@
       "(2.) The writer uses such thoroughly classical phrases as ἀγῶνα νικᾶν (iv. 2) and διεβίβασεν αὐτοὺς θάλασσαν ἐρυθράν (x. 15), and was evidently a master of Greek vocabulary. He even knew Greek well enough to be able to deal with it autocratically and in an independent manner. He is fond of compound words, such as κακόμοχθος, XV. 8; ὁμοιοπαθής, Vil. 335 yuyevys, Vil. 13 πολυχρόνιος, 1103 ὀλιγοχρόνιος, axe 55 πετροβόλος, V. 223 παντεπίσκοπος, Vil. 23; φιλάνθρωπος, i. 6; κακότεχνος, 1. 43 δυσδιήγητος, XVil. I; γενεσιουργός, Xill. 5, &c. He uses some words which are almost or entirely peculiar to himself, such aS ἀκηλίδωτος, ἵν. 9; νηπιοκτόνος, xi. 7; τεκνοφόνος, xiv. 22; γενεσιάρχης, xi]. 3; βραχυτελής, XV. 93 [Greek], Xvi. 21; εἰδέχθεια, xv]. 2. Of some words, such as [Greek], and the powerful but strange word ῥεμβασμός, lv. 12, he was probably the inventor. Some of his expressions, such as “a hope full of tmmortality” (iii. 4), and“O Lord, thou Lover of souls” (xi. 26), are so happy and suggestive that they have passed into the current religious language of the world.",
       "STYLE.—1. The style of the writer shews that he was naturally of a poetic temperament, and that he had been a student of Greek lyric and tragic poetry.",
       "a, To this we owe such expressions as ἀδελφοκτόνοις συναπώλετο θυμοῖς, X. 3; λυθρῶδες αἷμα, xi. 6; ἀμβροσία τροφή, pax",
-      "21; ἀπότομος (Vv. 20, 22; vi. 5, EL 3 ΧΙ Ἐπ ἘΠῚ 93 XVill. 1s); κνώδαλα, ΧΙ τε: 16; G@parosy [Hebrew] Eespecially the lyric outbursts in 11. 7-11; V. 9-13; xi. 8-10; Xill. 17-19; xvii.",
+      "21; ἀπότομος (Vv. 20, 22; vi. 5, EL 3 ΧΙ Ἐπ ἘΠῚ 93 XVill. 1s); κνώδαλα, ΧΙ τε: 16; G@parosy [Hebrew]) [Hebrew] Eespecially the lyric outbursts in 11. 7-11; V. 9-13; xi. 8-10; Xill. 17-19; xvii.",
       "[Greek]. He is familiar with such Greek customs as initiation into the mysteries (viii. 4), the use of garlands at banquets (ii. 8), of wreaths to crown the victors in games (iv. 2), of little shrines (aediculae) for domestic deities (xiii. 15), and of the images of protecting gods at the prow or stern of vessels (xiv. 1). He uses such purely Greek terms as στεφανηφορεῖν, Bpa-Betov, [Greek], y. Among Greek figures of speech he constantly employs C/zasmus, a means of giving emphasis to words by introversion of position, of which we have an instance in the first verse (see note), and in almost every chapter.",
       "6. In one passage he shews that he was familiar with the Sorites of the logicians. See notes on vi. 17-20.",
       "[Greek]. In some Greek poets (especially in fEschylus) we find an accumulation of epithets to a single substantive (πύργωσις ἐπιθετῶν). Philo, and other writers of the Alexandrian and later epochs, have imitated this peculiarity. A specimen of this occurs in vii. 22, 23, where there are twenty-one epithets to the word Wisdom. But the zumdber of the epithets (37) is decided by Kabbalistic considerations.",
@@ -42940,7 +42904,7 @@
       "(2.) The ¢reatment of Scripture material is different. The author of the Book of Wisdom is more of a Hagadist than Philo; z.e he makes greater use of the Jewish Hagadoth, or traditional extensions of the Mosaic history. Philo allegorises rather than exaggerates. Pseudo-Solomon exaggerates rather than allegorises. It seems strange that any commentator who is at all familiar with Philo’s habitual method of dealing with Scripture should suppose that he could possibly have written a book of which the method is so un-Philonian as that of the Book of Wisdom.* (3.) Philo rarely quotes the Psalms or the Prophets. In pseudo-Solomon there are frequent allusions to both.",
       "(4.) The manner of the two writers is different. In reading Philo we are sailing amid “a dead sea of icy abstractions;” in reading pseudo-Solomon we move amid a series of burning pictures.",
       "(5.) The przlosophy of the two writers is different. In Pseudo-Solomon we find no trace of two conceptions which in Philo’s writings are predominant and fundamental—namely, the trichotomy of human nature (see notes viii. 193; ix. 15, &c.)! and the doctrine of ideas.",
-      "(6.) The terminology of the writers is different. In pseudo-Solomon the word ‘Logos’ has none of the prominence which it has in Philo. There is no speculation about the Logos, nor is it to the same extent hypostatised. In ix. 2, Xl [Hebrew], xviii 15, pseudo-Solomon hardly goes beyond the limits of the Old Testament.",
+      "(6.) The terminology of the writers is different. In pseudo-Solomon the word ‘Logos’ has none of the prominence which it has in Philo. There is no speculation about the Logos, nor is it to the same extent hypostatised. In ix. 2, Xl [Hebrew], [Hebrew], xviii 15, pseudo-Solomon hardly goes beyond the limits of the Old Testament.",
       "(7.) The twowritersare not evenagreed in their view of Wisdom, for in Philo Wisdom is almost identical with the Logos (Ginorersy = Philos? oi 213) sivsee)-sluer. Allegg.’ [Opp. 1. 56]; ‘Det. pot. insid,’ § 31 [Opp. 1.213]; ‘De profug.’ §-205 Siegfried, ‘Philo,’ p. 222)—a thought on which the author of ‘Wisdom’ does not touch.",
       "(8.) The ¢heology of the two writers is different. Both recognise the predominant love of God, but pseudo-Solomon believes in an evil spirit (ii. 24), whom Philo ignores. They take different views of the Serpent in Paradise (ii. 24, Philo, ‘De Mund. Opif.’ 56; ‘De Agric.’ 22; ‘Leg. Allegg.’ iii, 21), and of the brazen serpent, which pseudo-Solomon takes literally (xvi. 5, 7), and Philo regards as a symbol of sober-mindedness (‘De Agric.’ 21; ‘Leg. Allegg.’ ii. 20).",
       "(9.) Further, there are several minor discrepancies between Philo and this devil (ii. 24); or describes the brazen serpent as ‘a symbol of salvation” (xvi. 5-7); or calls the pillar of salt “a monument of an unbelieving soul” (x.7). He goes a little farther in passages like x. 10-17; xvii. 21: but even there he scarcely approaches the manner of Philo. The nearest resemblance is in xviii. 24.",
@@ -44069,7 +44033,7 @@
      ],
      "lemma": "neither hath he pleasure.",
      "paragraphs": [
-      "See xi. 24; Ezek. [Hebrew]"
+      "See xi. 24; Ezek. [Hebrew], [Hebrew]"
      ],
      "page": 429,
      "flags": [
@@ -45259,12 +45223,11 @@
      ],
      "lemma": "the end of the just.",
      "paragraphs": [
-      "He asserts that the just will always be happy at the last. The neut. adj. ἔσχατα represents the Hebrew [Hebrew], as in Is. Ixvi. 24 (Symmachus); Ecclus. i. 13, vii. 35. For the sentiment, see Prov. x. 7; Dan. [?] 7, CCG:"
+      "He asserts that the just will always be happy at the last. The neut. adj. ἔσχατα represents the Hebrew NN, as in Is. Ixvi. 24 (Symmachus); Ecclus. i. 13, vii. 35. For the sentiment, see Prov. x. 7; Dan. [?] 7, CCG:"
      ],
      "page": 435,
      "flags": [
       "verse-inherited",
-      "hebrew-replaced",
       "uncertain-word"
      ]
     },
@@ -46223,7 +46186,7 @@
      ],
      "lemma": "to his saints.",
      "paragraphs": [
-      "Rather, “among his holy ones,” if we adopt the reading ἐν τοῖς ὁσίοις αὐτοῦ. There are many variations of reading which do not in any important way affect the sense, and which may be partly owing to the fact that an exactly similar passage occurs at iv.15. This title, “the holy” (ὅσιος), is given to the Israelites [Hebrew] UE is not found in the N. T."
+      "Rather, “among his holy ones,” if we adopt the reading ἐν τοῖς ὁσίοις αὐτοῦ. There are many variations of reading which do not in any important way affect the sense, and which may be partly owing to the fact that an exactly similar passage occurs at iv.15. This title, “the holy” (ὅσιος), is given to the Israelites [Hebrew]; [Hebrew] UE is not found in the N. T."
      ],
      "page": 440,
      "flags": [
@@ -56715,7 +56678,7 @@
      ],
      "lemma": "rough.",
      "paragraphs": [
-      "ἀποτόμῳ. See note onv. 20, 22 (the word is a favourite one with the writer); Wil 53 [Hebrew]:"
+      "ἀποτόμῳ. See note onv. 20, 22 (the word is a favourite one with the writer); Wil 53 [Hebrew], [Hebrew]: [Hebrew]:"
      ],
      "page": 493,
      "flags": [
@@ -60534,7 +60497,7 @@
      ],
      "lemma": "a living spirit.",
      "paragraphs": [
-      "The term is a mere variation for “active soul.” The writer only recognises a twofold, not a tripartite nature of man—namely, body and soul: see notes on offend above all others. [Hebrew] 1x, £5. Here, and>jn xvi. 14, “soul” and “spirit” are used to express the same thing; as they also are in vv. 8, 16 of this chapter. The adj. ζωτικὸν is rare, but is used by Plato and by Philo (‘Quod det. pot.’ Opp. i. 207). The fact that the spirit is imbreathed by God (Gen. ii. 7) does not militate against the pre-existence of souls, which the writer has already implied. (See note on Vill. 20.)"
+      "The term is a mere variation for “active soul.” The writer only recognises a twofold, not a tripartite nature of man—namely, body and soul: see notes on offend above all others. [Hebrew] 4° [Hebrew] 1x, £5. Here, and>jn xvi. 14, “soul” and “spirit” are used to express the same thing; as they also are in vv. 8, 16 of this chapter. The adj. ζωτικὸν is rare, but is used by Plato and by Philo (‘Quod det. pot.’ Opp. i. 207). The fact that the spirit is imbreathed by God (Gen. ii. 7) does not militate against the pre-existence of souls, which the writer has already implied. (See note on Vill. 20.)"
      ],
      "page": 510,
      "flags": [
@@ -63910,7 +63873,7 @@
      ],
      "lemma": "they might afterwards be of good cheer.",
      "paragraphs": [
-      "These seven words represent the one word ἐπευθυμήσωσι, “they might be gladdened thereby,” i.e. by the oaths on which it was thus shewn that they might rely. The ‘“‘oaths” were those which promised to them the inheritance of Canaan: Ex. xiii. 5-16; [Hebrew]."
+      "These seven words represent the one word ἐπευθυμήσωσι, “they might be gladdened thereby,” i.e. by the oaths on which it was thus shewn that they might rely. The ‘“‘oaths” were those which promised to them the inheritance of Canaan: Ex. xiii. 5-16; [Hebrew] 315) [Hebrew]."
      ],
      "page": 526,
      "flags": [

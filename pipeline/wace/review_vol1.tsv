@@ -168,7 +168,7 @@ book	note_id	page	kjv	problem	detail
 1ES	1ES-intro	5		intro:garbled-text	2 “Hujus libri ne Greecum quidem codicem, nedum Hebrzeum, nemini, quod sciam, videre conti
 1ES	1ES-intro	5		intro:garbled-text	Clementine Vulgate of 1592, written by Bellarmin, follows the same line as that of 1588, w
 1ES	1ES-intro	5		intro:uncertain	What remains to be said under this heading may be summed up in a few words. Luther did not
-1ES	1ES-intro	6		intro:hebrew-replaced	(0.) ai. [Hebrew] 1. I-15.
+1ES	1ES-intro	6		intro:hebrew-replaced	(0.) ai. [Hebrew], [Hebrew], 235 [Hebrew] 1. I-15.
 1ES	1ES-intro	7		intro:uncertain	(4) [?]. 7-73 = Ezraii.—iv. 5, 24.
 1ES	1ES-intro	7		intro:greek-replaced	1 This might appear’a complete and natural ending; but in the original the last words are 
 1ES	1ES-intro	8		intro:greek-replaced	The chronological and other diffculties involved in this account, and the connection with 
@@ -457,7 +457,6 @@ TOB	TOB-0037	190	1:21	garbled-reference	over his father’s accounts
 TOB	TOB-A001	190	1:2	uncertain-word	Exemessar
 TOB	TOB-A001	190	1:2	garbled-text	Exemessar
 TOB	TOB-A003	191	1:21	greek-replaced	Achiacharus
-TOB	TOB-A003	191	1:21	hebrew-replaced	Achiacharus
 TOB	TOB-0041	191	2:1	verse-number-without-stop	sat down
 TOB	TOB-0041	191	2:1	greek-replaced	sat down
 TOB	TOB-0043	191	2:3	garbled-text	strangled
@@ -538,7 +537,7 @@ TOB	TOB-A006	213	6:15	greek-replaced	The Vulgate presents an entirely different 
 TOB	TOB-A006	213	6:15	uncertain-word	The Vulgate presents an entirely different report of the Angel’s conversation with Tobias 
 TOB	TOB-A006	213	6:15	garbled-text	The Vulgate presents an entirely different report of the Angel’s conversation with Tobias 
 TOB	TOB-A007	214	6:16	greek-replaced	After the words, “when thou shalt come into the marriage chamber” (with her), the Chaldee 
-TOB	TOB-A007	214	6:16	hebrew-replaced	After the words, “when thou shalt come into the marriage chamber” (with her), the Chaldee 
+TOB	TOB-A007	214	6:16	garbled-text	After the words, “when thou shalt come into the marriage chamber” (with her), the Chaldee 
 TOB	TOB-0154	214	7:1	garbled-text	Sara met them
 TOB	TOB-0157	214	7:3	uncertain-word	According to the Chald., Heb., and Itala, it is Edna who asks these questions, not Raguel.
 TOB	TOB-0157	214	7:3	garbled-reference	According to the Chald., Heb., and Itala, it is Edna who asks these questions, not Raguel.
@@ -688,16 +687,15 @@ TOB	TOB-intro	164		intro:greek-replaced	(1) The language of St. Jerome is suffic
 TOB	TOB-intro	165		intro:garbled-text	There is no need to deny the fact that St. Jerome’s mode of supplying the want was peculia
 TOB	TOB-intro	165		intro:hebrew-replaced,uncertain	(a) 1.13. The words of the E.V., “grace and favour,” find their parallel in the 837 NTDM o
 TOB	TOB-intro	165		intro:greek-replaced,uncertain	(8) 1. 22, [?] Sevrepds. Fritzsche (i. /.), supplying the word χώρας or τάξεως, would make
-TOB	TOB-intro	165		intro:greek-replaced,hebrew-replaced,uncertain	(y) [?]. 18, ἀργύριον τῷ ἀργυρίῳ μὴ φθάσαι. The last words are Hebrew in cast = [Hebrew]; 
+TOB	TOB-intro	165		intro:greek-replaced,hebrew-replaced,uncertain,garbled-text	(y) [?]. 18, ἀργύριον τῷ ἀργυρίῳ μὴ φθάσαι. The last words are Hebrew in cast = יקדם" [Heb
 TOB	TOB-intro	165		intro:greek-replaced,garbled-text	([Greek]) vi. 15 (E.V. 14), κατάξω τὴν Conv τοῦ πατρός μου.. - - εἰς τὸν τάφον: 80 Itala, 
-TOB	TOB-intro	165		intro:greek-replaced,hebrew-replaced	(ce) vi. 10, προσήγγισαν τῇ Ῥάγῃ. The other Versions (see note in /Joco) read more correct
+TOB	TOB-intro	165		intro:greek-replaced	(ce) vi. 10, προσήγγισαν τῇ Ῥάγῃ. The other Versions (see note in /Joco) read more correct
 TOB	TOB-intro	165		intro:greek-replaced,uncertain	([Greek] v. 15. In the sentence τίνα cot ἔσομαι μισθὸν διδόναι, ἔσομαι διδόναι is not so m
 TOB	TOB-intro	165		intro:greek-replaced	([Greek]) xiii. 6, τίς γινώσκει, εἰ θελήσει ἡμᾶς. The first two words recall 9) 11" “2, wi
-TOB	TOB-intro	166		intro:greek-replaced,hebrew-replaced	([Greek] vii. 13, ἔγραψε συγγραφὴν καὶ ἐσφραγίσατο. On the ground that such sealing was no
+TOB	TOB-intro	166		intro:greek-replaced,garbled-text	([Greek] vii. 13, ἔγραψε συγγραφὴν καὶ ἐσφραγίσατο. On the ground that such sealing was no
 TOB	TOB-intro	166		intro:hebrew-replaced	(A.) ii. 14, ποῦ εἰσὶν ai ἐλεημοσύναι σου καὶ at δικαιοσύναι σου; What, asks Rosenthal (p.
 TOB	TOB-intro	166		intro:greek-replaced	([Greek]. 6, καὶ εὐλόγησε Τωβίας τὴν γυναῖκα αὐτοῦ. See Additional Note to this passage. H
 TOB	TOB-intro	166		intro:uncertain	(v.) X. 5, οὐ μέλει μοι, τέκνον, ὅτι ἀφῆκά σε κιτιλ. In the note to this passage are given
-TOB	TOB-intro	167		intro:hebrew-replaced	(c) <Achiacharus (i. 21). The name can of course be put into Hebrew letters (7P*PS), but i
 TOB	TOB-intro	167		intro:uncertain	(a) The birthplace of Tobit (i. 2; see note) has always been a crux to critics. Three neig
 TOB	TOB-intro	167		intro:greek-replaced,uncertain	([Greek] Gee: note). Phe Greek text’ ([?] adds καὶ ἦλθον εἰς Καισάρειαν, ἣ ἐστι ἀπέναντι τ
 TOB	TOB-intro	168		intro:greek-replaced,uncertain,garbled-text	(a) The fluctuations in the text of A (supported in its first half by a very literal Syria
@@ -706,12 +704,10 @@ TOB	TOB-intro	169		intro:uncertain	i. What are these texts? Some details have be
 TOB	TOB-intro	169		intro:hebrew-replaced,uncertain	(a) Gratz (p. 387) does not consider the Bodleian Chaldee an original text at all, but an 
 TOB	TOB-intro	170		intro:uncertain	What can be said as regards the possibility or impossibility of the Chaldee being a transl
 TOB	TOB-intro	170		intro:uncertain	Again, the interesting reading in vi. 2, wont ond bos: (cp. the Heb., where ond is omitted
-TOB	TOB-intro	170		intro:hebrew-replaced	It has already been noticed that in the narrative of the transactions between Tobit and Ga
 TOB	TOB-intro	170		intro:greek-replaced	I saiah applied to something very different ‘rom what is intended by χειρόγραφον, and Raa 
-TOB	TOB-intro	171		intro:hebrew-replaced	reckoned more modern than the Talmudical period. It is not the Hebrew of the Mishnah (ann 
 TOB	TOB-intro	171		intro:greek-replaced	The same conclusion of priority on the part of the Chaldee is affirmed on other grounds. (
 TOB	TOB-intro	171		intro:garbled-text	It is, however, to be remarked that this judgment upon the character of the diction affect
-TOB	TOB-intro	171		intro:hebrew-replaced	2 A few such words exist in the Constantinopolitan Hebrew; ¢.g. 1,2) ([Hebrew]), 122 (μαμμ
+TOB	TOB-intro	171		intro:hebrew-replaced	2 A few such words exist in the Constantinopolitan Hebrew; ¢.g. 1,2) ([Hebrew]), אושפיש ([
 TOB	TOB-intro	172		intro:uncertain	(2.) The teaching of the Apocrypha is a development of the teaching of the canonical Books
 TOB	TOB-intro	173		intro:uncertain	1 Cp. Delitzsch “5. 2. ENGEL in Riehm’s “[?]. W. B.,’ and the Excursus on Angelology in th
 TOB	TOB-intro	173		intro:greek-replaced,uncertain	[Greek] Halévy, ‘Documents religieux de l’Assyrie et de la Babylonie,’ p. 19. Cp. also the
@@ -736,21 +732,20 @@ TOB	TOB-intro	177		intro:hebrew-replaced,uncertain	Bind it round the neck of the
 TOB	TOB-intro	178		intro:garbled-text	A rough kind of hierarchy is to be traced in Accadian and Assyrian demonology,® and classe
 TOB	TOB-intro	178		intro:greek-replaced	7 See above, Part I., [Greek],
 TOB	TOB-intro	178		intro:possible-footnote-in-text	1 Ch. vi. This interpretation of Gen. vi. I &c. is found in Philo, ‘De Gig.’ i. 2; Josephu
-TOB	TOB-intro	178		intro:hebrew-replaced,uncertain	2 [?] or [Hebrew] (see Buxtorf, ‘Lex. Chald. et Talm.’s. 2.), the Samgasai of the Targ. of
+TOB	TOB-intro	178		intro:uncertain	2 [?] or שמחזאי (see Buxtorf, ‘Lex. Chald. et Talm.’s. 2.), the Samgasai of the Targ. of J
 TOB	TOB-intro	178		intro:garbled-refs	7 Cp. Oecehler,. ‘Theology of the O. T.’ §§ 140, 201. Schultz,* pp. 437, 608. Griinbaum, ‘
 TOB	TOB-intro	179		intro:greek-replaced	In the ‘Parables’ the presentment of demonology, if not dissimilar,® is less detailed, and
 TOB	TOB-intro	179		intro:possible-footnote-in-text	3 Ch. Ixxxviii. Cp. ch. Ixxxvi. Commentators are agreed that in these chapters the binder 
 TOB	TOB-intro	179		intro:greek-replaced	[Greek] The subject is very obscure. See ch. xvi. and the notes of Dillmann and Schodde, b
 TOB	TOB-intro	179		intro:uncertain	1 Ch. xl. See above, Part I. [?] 4.
 TOB	TOB-intro	179		intro:greek-replaced	* ppd. Cp. Part I. § 5; Buxtorf’s and Levy’s Lexx. s. 2. It is the word given in their quo
-TOB	TOB-intro	179		intro:hebrew-replaced	6 [Hebrew] (κατήγοροΞ). τ NID JNO. Cp. Kohut, pp. 68, 69. The Rabbinic history of Abraham 
 TOB	TOB-intro	180		intro:uncertain	* Sometimes they were arranged into four classes; morning- spirits, mid - day - spirits, e
 TOB	TOB-intro	180		intro:greek-replaced	the attributes affirmed of the latter lend support to the assumption that Ashmedai as the 
 TOB	TOB-intro	180		intro:possible-footnote-in-text	1 Kohut, p. 80.
 TOB	TOB-intro	181		intro:possible-footnote-in-text	1 Shamir is variously represented to have been @ worm, a plant, and a mineral (Griinbaum, 
 TOB	TOB-intro	181		intro:uncertain	? The moor-cock, or, according to others, the lapwing or the eagle (Griinbaum, ‘Z. 4. [?].
 TOB	TOB-intro	181		intro:possible-footnote-in-text	* Solomon is said to have been ever afterwards afraid of demons (Griinbaum, ‘Z. d. D. M. G
-TOB	TOB-intro	181		intro:greek-replaced,hebrew-replaced	[Greek] and 58; Weber, p. 166, 5. [Hebrew], Taw, ndpp. Mekalle. Two others, perhaps the mo
+TOB	TOB-intro	181		intro:greek-replaced	[Greek] and 58; Weber, p. 166, 5. כזף, משחית, Taw, ndpp. Mekalle. Two others, perhaps the 
 TOB	TOB-intro	181		intro:uncertain	1 [?] and nid.
 TOB	TOB-intro	181		intro:greek-replaced	4 Cp. Brecher, pp. 171, n. 89 (and Tobit ii. 10, note), 177; Griinbaum, ‘Z. [Greek]. M. G!
 TOB	TOB-intro	182		intro:garbled-text	(2) The second remedy is one based upon the imagined possibility of transferring disease o
@@ -798,13 +793,11 @@ JDT	JDT-0030	266	1:7	uncertain-word	upon the sea coast.
 JDT	JDT-0031	266	1:8	hebrew-replaced	And to those among the nations, b'c.] The Greek is: καὶ τοὺς ἐν τοῖς ἔθνεσι τοῦ Καρμήλου..
 JDT	JDT-0032	267	1:8	hebrew-replaced	the great plain of Esdrelom.
 JDT	JDT-0034	267	1:9	greek-replaced	beyond Jordan.
-JDT	JDT-0035	267	1:9	hebrew-replaced	Betane.
 JDT	JDT-0035	267	1:9	garbled-reference	Betane.
 JDT	JDT-0037	267	1:9	greek-replaced	the river of Egypt.
 JDT	JDT-0037	267	1:9	hebrew-replaced	the river of Egypt.
 JDT	JDT-0038	268	1:10	greek-replaced	Until ye come.
 JDT	JDT-0041	268	1:11	greek-replaced	all the inhabitants of the land.
-JDT	JDT-0041	268	1:11	hebrew-replaced	all the inhabitants of the land.
 JDT	JDT-0041	268	1:11	uncertain-word	all the inhabitants of the land.
 JDT	JDT-0041	268	1:11	garbled-reference	all the inhabitants of the land.
 JDT	JDT-0042	268	1:11	hebrew-replaced	as one man.
@@ -813,7 +806,6 @@ JDT	JDT-0043	268	1:11	hebrew-replaced	and they sent away... with disgrace.
 JDT	JDT-0043	268	1:11	garbled-text	and they sent away... with disgrace.
 JDT	JDT-0044	268	1:12	greek-replaced	that he would surely be avenged upon.
 JDT	JDT-0046	268	1:12	greek-replaced	Damascus.
-JDT	JDT-0047	269	1:12	hebrew-replaced	Syria.
 JDT	JDT-0048	269	1:12	greek-replaced	the inhabitants of the land of Moab.
 JDT	JDT-0051	269	1:13	greek-replaced	Then he marched in battle array, [Greek] And he drew up in line, to give battle. Syr. and 
 JDT	JDT-0051	269	1:13	garbled-text	Then he marched in battle array, [Greek] And he drew up in line, to give battle. Syr. and 
@@ -824,19 +816,14 @@ JDT	JDT-0057	269	1:15	uncertain-word	smote him through with his darts.
 JDT	JDT-0060	270	1:16	hebrew-replaced	all his company of sundry nations.
 JDT	JDT-0061	270	1:16	uncertain-word	being a very great multitude,
 JDT	JDT-0063	270	2:1	greek-replaced	in the eighteenth year.
-JDT	JDT-0063	270	2:1	hebrew-replaced	in the eighteenth year.
 JDT	JDT-0066	271	2:1	uncertain-word	all the earth.
-JDT	JDT-0069	271	2:2	hebrew-replaced	nobles.
 JDT	JDT-0070	271	2:2	greek-replaced	communicated with them his secret counsel.
-JDT	JDT-0071	271	2:2	hebrew-replaced	concluded the afflicting of the whole earth out of his own mouth.
-JDT	JDT-0072	271	2:3	hebrew-replaced	Then they.
+JDT	JDT-0071	271	2:2	garbled-text	concluded the afflicting of the whole earth out of his own mouth.
 JDT	JDT-0074	271	2:4	hebrew-replaced	Holofernes.
 JDT	JDT-0076	271	2:4	hebrew-replaced	which was next unto him.
 JDT	JDT-0078	272	2:5	uncertain-word	thou shalt go forth from my presence.
-JDT	JDT-0082	272	2:6	hebrew-replaced	thou shalt go against.
 JDT	JDT-0084	272	2:7	verse-recovered:1→7 (lemma+order)	that they prepare for me earth and water.
 JDT	JDT-0084	272	2:7	garbled-reference	that they prepare for me earth and water.
-JDT	JDT-0087	272	2:8	hebrew-replaced	So that their slain shall fill their valleys and brooks.
 JDT	JDT-0090	272	2:9	greek-replaced	to the utmost parts of all the earth.
 JDT	JDT-0091	273	2:10	greek-replaced	Thou therefore shalt go forth, and take beforehand for 776} ive 4.57 Vil. 1, 15:
 JDT	JDT-0092	273	2:10	greek-replaced	all their coasts.
@@ -884,13 +871,11 @@ JDT	JDT-0131	277	2:25	greek-replaced	the borders of Japheth.
 JDT	JDT-0132	277	2:26	greek-replaced	He compassed also all the children of Madian.
 JDT	JDT-0132	277	2:26	uncertain-word	He compassed also all the children of Madian.
 JDT	JDT-0134	278	2:26	greek-replaced	spoiled their sheepcotes.
-JDT	JDT-0135	278	2:27	hebrew-replaced	in the time of wheat harvest.
+JDT	JDT-0135	278	2:27	garbled-text	in the time of wheat harvest.
 JDT	JDT-0136	278	2:27	greek-replaced	destroyed.
 JDT	JDT-0137	278	2:27	greek-replaced	their flocks and herds.
 JDT	JDT-0137	278	2:27	uncertain-word	their flocks and herds.
-JDT	JDT-0138	278	2:27	hebrew-replaced	also he spoiled their cities.
 JDT	JDT-0138	278	2:27	garbled-reference	also he spoiled their cities.
-JDT	JDT-0140	278	2:27	hebrew-replaced	smote.,. sword.
 JDT	JDT-0143	278	2:28	hebrew-replaced	Sur.
 JDT	JDT-0144	278	2:28	uncertain-word	Ocina.
 JDT	JDT-0147	279	2:28	uncertain-word	Ascalon.
@@ -921,12 +906,12 @@ JDT	JDT-0172	281	3:9	uncertain-word	over against the great strait of Judea.
 JDT	JDT-0173	281	3:10	uncertain-word	Geba and Scythopolis.
 JDT	JDT-0174	282	3:10	greek-replaced	““Scythopolis,” or Σκυθῶν πόλεως, is the ancient [Greek]
 JDT	JDT-0174	282	3:10	hebrew-replaced	““Scythopolis,” or Σκυθῶν πόλεως, is the ancient [Greek]
+JDT	JDT-0174	282	3:10	garbled-text	““Scythopolis,” or Σκυθῶν πόλεως, is the ancient [Greek]
 JDT	JDT-0174	282	3:10	lemma-not-found	““Scythopolis,” or Σκυθῶν πόλεως, is the ancient [Greek]
 JDT	JDT-0175	282	3:10	garbled-text	carriages.
 JDT	JDT-0179	282	4:2	greek-replaced	Therefore they were exceedingly afraid of him.
 JDT	JDT-0182	282	4:3	hebrew-replaced	all the people of Judea were lately gathered together.
 JDT	JDT-0182	282	4:3	uncertain-word	all the people of Judea were lately gathered together.
-JDT	JDT-0184	283	4:3	hebrew-replaced	after the profanation.
 JDT	JDT-0190	283	4:4	hebrew-replaced	Choba.
 JDT	JDT-0192	283	4:4	greek-replaced	the valley of Salem.
 JDT	JDT-0193	284	4:5	greek-replaced	fortified.
@@ -940,7 +925,6 @@ JDT	JDT-0197	284	4:6	garbled-text	Bethulia.
 JDT	JDT-0198	284	4:6	uncertain-word	Betomestham.
 JDT	JDT-0199	285	4:6	greek-replaced	which is over against Esdraelon.
 JDT	JDT-0201	285	4:7	greek-replaced	to keep the passages.
-JDT	JDT-0202	285	4:7	hebrew-replaced	by them there was an entrance.
 JDT	JDT-0202	285	4:7	uncertain-word	by them there was an entrance.
 JDT	JDT-0203	285	4:7	greek-replaced	them that would come up.
 JDT	JDT-0206	285	4:8	greek-replaced	with the ancients of all the people of Israel.
@@ -949,16 +933,14 @@ JDT	JDT-0208	285	4:8	hebrew-replaced	Oversea: 30.-'God.
 JDT	JDT-0208	285	4:8	lemma-not-found	Oversea: 30.-'God.
 JDT	JDT-0209	285	4:9	verse-rekeyed:8→9	with great fervency... vehemency.
 JDT	JDT-0209	285	4:9	greek-replaced	with great fervency... vehemency.
-JDT	JDT-0209	285	4:9	hebrew-replaced	with great fervency... vehemency.
 JDT	JDT-0212	286	4:10	hebrew-replaced	every stranger and hireling.
 JDT	JDT-0213	286	4:10	greek-replaced	servants bought with money.
 JDT	JDT-0213	286	4:10	hebrew-replaced	servants bought with money.
-JDT	JDT-0216	286	4:11	hebrew-replaced	the little children.
-JDT	JDT-0218	286	4:12	hebrew-replaced	all with one consent.
 JDT	JDT-0222	286	4:11	verse-rekeyed:12→11	fell before the temple.
 JDT	JDT-0222	286	4:11	hebrew-replaced	fell before the temple.
 JDT	JDT-0223	286	4:11	verse-rekeyed:12→11	cast ashes upon their heads.
 JDT	JDT-0223	286	4:11	hebrew-replaced	cast ashes upon their heads.
+JDT	JDT-0223	286	4:11	garbled-text	cast ashes upon their heads.
 JDT	JDT-0224	286	4:11	verse-rekeyed:12→11	and spread out their sackcloth before the face of the Lord.
 JDT	JDT-0225	286	4:13	verse-rekeyed:12→13	their prayers.
 JDT	JDT-0225	286	4:13	garbled-text	their prayers.
@@ -968,7 +950,6 @@ JDT	JDT-0227	287	4:13	verse-rekeyed:12→13	for the people fasted.
 JDT	JDT-0227	287	4:13	hebrew-replaced	for the people fasted.
 JDT	JDT-0228	287	4:13	verse-rekeyed:12→13	before the sanctuary of the Lord Almighty.
 JDT	JDT-0228	287	4:13	greek-replaced	before the sanctuary of the Lord Almighty.
-JDT	JDT-0228	287	4:13	hebrew-replaced	before the sanctuary of the Lord Almighty.
 JDT	JDT-0232	287	4:14	greek-replaced	with the vows and free gifts.
 JDT	JDT-0232	287	4:14	hebrew-replaced	with the vows and free gifts.
 JDT	JDT-0234	287	4:15	verse-rekeyed:14→15	that he would look upon all the house of Israel graciously.
@@ -990,7 +971,6 @@ JDT	JDT-0255	289	5:7	garbled-text	"[Greek] would not follow.
 JDT	JDT-0257	289	5:7	greek-replaced	which were in the land of Chaldea.
 JDT	JDT-0258	289	5:8	garbled-text	For (and) they left the way of their ances= tors.
 JDT	JDT-0259	289	5:8	greek-replaced	the God of heaven.
-JDT	JDT-0262	290	5:9	hebrew-replaced	from the place where they sojourned.
 JDT	JDT-0262	290	5:9	uncertain-word	from the place where they sojourned.
 JDT	JDT-0265	290	5:10	greek-replaced	while they were nourished.
 JDT	JDT-0265	290	5:10	uncertain-word	while they were nourished.
@@ -1054,7 +1034,6 @@ JDT	JDT-0353	299	6:19	lemma-not-found	The meaning is depressed condition. Cf. Lu
 JDT	JDT-0354	299	6:19	uncertain-word	those that are sanctified unto thee.
 JDT	JDT-0354	299	6:19	garbled-text	those that are sanctified unto thee.
 JDT	JDT-0359	300	7:1	uncertain-word	all his people which were come to take his part.
-JDT	JDT-0360	300	7:1	hebrew-replaced	that they should remove their camp against Bethulia.
 JDT	JDT-0362	300	7:2	uncertain-word	Then their strong men removed their camps.
 JDT	JDT-0365	300	7:2	greek-replaced	and other men that were afoot among them.
 JDT	JDT-0367	301	7:3	hebrew-replaced	they spread themselves in breadth over Dothaim even to Belmaim.
@@ -1087,7 +1066,6 @@ JDT	JDT-0403	305	7:19	hebrew-replaced	their heart failed.
 JDT	JDT-0405	305	7:19	hebrew-replaced	there was no way.
 JDT	JDT-0408	305	7:20	greek-replaced	all their vessels of water failed.
 JDT	JDT-0409	305	7:20	garbled-text	Sour and thirty days.
-JDT	JDT-0410	305	7:21	hebrew-replaced	the cisterns.
 JDT	JDT-0410	305	7:21	uncertain-word	the cisterns.
 JDT	JDT-0410	305	7:21	garbled-text	the cisterns.
 JDT	JDT-0416	306	7:25	uncertain-word	we have no helper.
@@ -1108,7 +1086,6 @@ JDT	JDT-0438	308	8:1	uncertain-word	Ox.
 JDT	JDT-0438	308	8:1	garbled-reference	Ox.
 JDT	JDT-0440	308	8:1	uncertain-word	Raphaim.
 JDT	JDT-0441	309	8:1	hebrew-replaced	Acitho.
-JDT	JDT-0445	309	8:1	hebrew-replaced	Salasadai.
 JDT	JDT-0447	309	8:3	uncertain-word	the heat.
 JDT	JDT-0451	310	8:3	greek-replaced	Balamo.
 JDT	JDT-0451	310	8:3	uncertain-word	Balamo.
@@ -1200,7 +1177,6 @@ JDT	JDT-0549	321	9:4	hebrew-replaced	which were moved with thy zeal.
 JDT	JDT-0552	321	9:5	greek-replaced	The thought of these fine verses is coloured by reminiscences of the “evangelical Prophet:
 JDT	JDT-0552	321	9:5	uncertain-word	The thought of these fine verses is coloured by reminiscences of the “evangelical Prophet:
 JDT	JDT-0552	321	9:5	garbled-reference	The thought of these fine verses is coloured by reminiscences of the “evangelical Prophet:
-JDT	JDT-0553	321	9:6	hebrew-replaced	thy judgments.
 JDT	JDT-0554	321	9:6	hebrew-replaced	in thy foreknowledge.
 JDT	JDT-0556	322	9:7	hebrew-replaced	they are exalted with horse and man.
 JDT	JDT-0557	322	9:7	greek-replaced	they glory in the strength of their footmen.
@@ -1244,18 +1220,13 @@ JDT	JDT-0598	326	10:3	garbled-text	precious ointment.
 JDT	JDT-0599	326	10:4	verse-rekeyed:3→4	put about her her bracelets.
 JDT	JDT-0600	326	10:3	greek-replaced	braided.
 JDT	JDT-0601	326	10:4	verse-rekeyed:3→4	chains.
-JDT	JDT-0601	326	10:4	hebrew-replaced	chains.
 JDT	JDT-0604	326	10:4	greek-replaced	And she took sandals upon her feet.
 JDT	JDT-0605	326	10:4	greek-replaced	earrings.
-JDT	JDT-0605	326	10:4	hebrew-replaced	earrings.
-JDT	JDT-0606	326	10:4	hebrew-replaced	ornaments.
 JDT	JDT-0607	326	10:4	greek-replaced	decked herself bravely.
 JDT	JDT-0607	326	10:4	hebrew-replaced	decked herself bravely.
 JDT	JDT-0608	326	10:4	greek-replaced	to allure.
 JDT	JDT-0608	326	10:4	garbled-text	to allure.
 JDT	JDT-0610	327	10:5	greek-replaced	cruse of [Greek]
-JDT	JDT-0610	327	10:5	hebrew-replaced	cruse of [Greek]
-JDT	JDT-0612	327	10:5	hebrew-replaced	parched corn.
 JDT	JDT-0612	327	10:5	uncertain-word	parched corn.
 JDT	JDT-0613	327	10:5	uncertain-word	lumps of figs.
 JDT	JDT-0614	327	10:5	greek-replaced	[Greek] bread.
@@ -1266,7 +1237,6 @@ JDT	JDT-0620	328	10:8	uncertain-word	to the glory.
 JDT	JDT-0623	328	10:9	garbled-reference	as she had spoken.
 JDT	JDT-0624	328	10:10	greek-replaced	looked after her.
 JDT	JDT-0625	328	10:10	greek-replaced	and till she had passed.
-JDT	JDT-0625	328	10:10	hebrew-replaced	and till she had passed.
 JDT	JDT-0625	328	10:10	garbled-reference	and till she had passed.
 JDT	JDT-0625	328	10:10	garbled-text	and till she had passed.
 JDT	JDT-0627	328	10:11	greek-replaced	the first watch.
@@ -1305,7 +1275,6 @@ JDT	JDT-0681	333	11:10	greek-replaced	can prevail.
 JDT	JDT-0683	333	11:11	garbled-text	that my lord be not defeated and frustrate of his purpose.
 JDT	JDT-0684	333	11:11	greek-replaced	even death [?] now fallen upon them.
 JDT	JDT-0686	334	11:12	greek-replaced	For their victuals, &c.
-JDT	JDT-0686	334	11:12	hebrew-replaced	For their victuals, &c.
 JDT	JDT-0686	334	11:12	garbled-text	For their victuals, &c.
 JDT	JDT-0687	334	11:12	greek-replaced	by his laws.
 JDT	JDT-0687	334	11:12	uncertain-word	by his laws.
@@ -1318,7 +1287,6 @@ JDT	JDT-0695	335	11:16	hebrew-replaced	astonished.
 JDT	JDT-0698	335	11:17	garbled-reference	religious.
 JDT	JDT-0701	335	11:17	greek-replaced	tell.
 JDT	JDT-0702	336	11:18	uncertain-word	shew it unto thee.
-JDT	JDT-0705	336	11:19	hebrew-replaced	until thou come.
 JDT	JDT-0705	336	11:19	uncertain-word	until thou come.
 JDT	JDT-0706	336	11:19	hebrew-replaced	Iwill set.
 JDT	JDT-0709	336	11:19	greek-replaced	told.
@@ -1342,9 +1310,7 @@ JDT	JDT-0737	339	12:8	greek-replaced	came out.
 JDT	JDT-0742	339	12:10	hebrew-replaced	And... Holofernes made.
 JDT	JDT-0742	339	12:10	uncertain-word	And... Holofernes made.
 JDT	JDT-0744	339	12:10	uncertain-word	called...to the banquet.
-JDT	JDT-0746	339	12:11	hebrew-replaced	Bagoas.
 JDT	JDT-0746	339	12:11	garbled-text	Bagoas.
-JDT	JDT-0747	339	12:12	hebrew-replaced	i will be a shame for our person.
 JDT	JDT-0748	340	12:12	hebrew-replaced	if we draw her not unto us.
 JDT	JDT-0749	340	12:13	garbled-reference	drink wine, and be merry with us.
 JDT	JDT-0750	340	12:13	greek-replaced	and be made this day, &c.
@@ -1368,7 +1334,6 @@ JDT	JDT-0788	343	13:9	uncertain-word	tumbled his body down.
 JDT	JDT-0792	343	13:10	garbled-text	unto prayer.
 JDT	JDT-0794	343	13:10	greek-replaced	the mountain of Bethulia.
 JDT	JDT-0797	344	13:11	garbled-reference	to shew his power... and his forces.
-JDT	JDT-0801	344	13:13	hebrew-replaced	for a light.
 JDT	JDT-0806	344	13:17	greek-replaced	bowed themselves, and worshipped.
 JDT	JDT-0808	345	13:18	greek-replaced	blessed... of the most high God, &c.
 JDT	JDT-0810	345	13:19	greek-replaced	For this thy confidence.
@@ -1396,7 +1361,6 @@ JDT	JDT-0855	349	15:2	garbled-reference	And fear... upon them.
 JDT	JDT-0857	349	15:3	greek-replaced	fled away.
 JDT	JDT-0857	349	15:3	hebrew-replaced	fled away.
 JDT	JDT-0857	349	15:3	garbled-text	fled away.
-JDT	JDT-0862	350	15:5	hebrew-replaced	slew them unto Chobai.
 JDT	JDT-0863	350	15:5	greek-replaced	likewise also they that came from Jerusalem.
 JDT	JDT-0868	351	15:6	hebrew-replaced	Spoiled them.
 JDT	JDT-0869	351	15:7	uncertain-word	And the children of Israel that returned, b'c.] But the Israelites, having returned from t
@@ -1427,9 +1391,7 @@ JDT	JDT-0904	354	16:5	greek-replaced	dash...against the ground.
 JDT	JDT-0904	354	16:5	hebrew-replaced	dash...against the ground.
 JDT	JDT-0908	354	16:6	garbled-text	disappointed.
 JDT	JDT-0909	355	16:7	hebrew-replaced	For the mighty one [rather, their champion ] did not fall, 45...) Judith insists on the sh
-JDT	JDT-0910	355	16:7	hebrew-replaced	sons of the Titans.
 JDT	JDT-0910	355	16:7	uncertain-word	sons of the Titans.
-JDT	JDT-0911	355	16:7	hebrew-replaced	high giants.
 JDT	JDT-0912	355	16:7	greek-replaced	but Judith the daughter of Merari.
 JDT	JDT-0913	355	16:7	hebrew-replaced	weakened him.
 JDT	JDT-0918	355	16:9	greek-replaced	Her sandals ravished his eyes.
@@ -1481,11 +1443,11 @@ JDT	JDT-intro	245		intro:possible-footnote-in-text	2 Zunz, ‘Gottesdienstliche 
 JDT	JDT-intro	245		intro:garbled-text	The book can hardly be older than the First Book of Maccabees, which was for the present s
 JDT	JDT-intro	247		intro:greek-replaced	In weaving his didactic romance, the author draws freely upon such historical knowledge as
 JDT	JDT-intro	247		intro:greek-replaced,uncertain,garbled-refs	Again, if Judith be supposed to have been 23 when she killed Holofernes-Nicanor in I61 B.C
-JDT	JDT-intro	247		intro:greek-replaced,hebrew-replaced,uncertain	1 The Syriac has 7arst, i.e. perhaps “shield-bearer,” from Chald. [Hebrew], ¢érés, ““[Gree
+JDT	JDT-intro	247		intro:greek-replaced,hebrew-replaced,uncertain	1 The Syriac has 7arst, i.e. perhaps “shield-bearer,” from Chald. תרים, ¢érés, ““[Greek] s
 JDT	JDT-intro	250		intro:greek-replaced,uncertain	Holofernes, the “chief captain” of the Assyrians, bears a name which resembles Medo-Persic
 JDT	JDT-intro	252		intro:greek-replaced,hebrew-replaced,uncertain,garbled-text	“The story goes that the king of the Gentiles came against Jerusalem with forty thousand m
 JDT	JDT-intro	253		intro:greek-replaced,uncertain	1 Reading [?]. Dr. M772, “in her bosom.” 1 [Greek] has printed
-JDT	JDT-intro	254		intro:greek-replaced,hebrew-replaced,uncertain	Of the next piece, the Midrash [Greek], Dr. Jellinek observes: The Midrash, here printed f
+JDT	JDT-intro	254		intro:greek-replaced,uncertain	Of the next piece, the Midrash [Greek], Dr. Jellinek observes: The Midrash, here printed f
 JDT	JDT-intro	254		intro:uncertain,garbled-refs	“The Rabbis have handed down as follows. In the days of the kingdom of the wicked Javan, t
 JDT	JDT-intro	255		intro:uncertain	1 This one sentence is in Aramaic, not Hebrew. It seems to be borrowed from Sota ix. 13 (T
 JDT	JDT-intro	256		intro:greek-replaced	* * * * * “[Greek] Their sword shall go into their own heart, and their bows shall be brok
@@ -1650,7 +1612,6 @@ ESG	ESG-0015	374	11:4	absorbed-fragment:Gk. text B	He was... one of the captives
 ESG	ESG-0017	374	11:6	greek-replaced	favo great dragons
 ESG	ESG-0018	375	11:8	uncertain-word	Cp. the language of this verse with JeekiiiaaeZephe jie 15 [?]. Matt. xxivi, 20. The affli
 ESG	ESG-0018	375	11:8	garbled-reference	Cp. the language of this verse with JeekiiiaaeZephe jie 15 [?]. Matt. xxivi, 20. The affli
-ESG	ESG-A005	375	11:2	hebrew-replaced	Artaxerxes is the name given by the LXX. to the Ahasuerus (MNIWAN = Akhashverosh) of the H
 ESG	ESG-A006	376	11:5	uncertain-word	It has been already noted that some critics find in this passage an Egyptian colouring (x,
 ESG	ESG-0024	377	12:2	greek-replaced	purposes
 ESG	ESG-0024	377	12:2	uncertain-word	purposes
@@ -1802,7 +1763,6 @@ WIS	WIS-0117	434	2:13	greek-replaced	the child of the Lord.
 WIS	WIS-0117	434	2:13	garbled-reference	the child of the Lord.
 WIS	WIS-0117	434	2:13	garbled-text	the child of the Lord.
 WIS	WIS-0121	434	2:15	garbled-text	his life is not like other men’s.
-WIS	WIS-0126	435	2:16	hebrew-replaced	the end of the just.
 WIS	WIS-0126	435	2:16	uncertain-word	the end of the just.
 WIS	WIS-0136	435	2:20	garbled-reference	by his own saying he shall be respected.
 WIS	WIS-0142	436	2:22	greek-replaced	the wages of righteousness.

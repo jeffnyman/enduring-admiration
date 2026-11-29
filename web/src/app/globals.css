@@ -149,6 +149,7 @@ ruby.gl rt.gl-lex {
 }
 .commentary-body .heb {
   font-family: var(--font-hebrew, "SBL Hebrew", "Noto Serif Hebrew Variable", serif);
+  unicode-bidi: isolate; /* a Hebrew phrase reads right to left without taking in the English punctuation beside it */
 }
 
 /* words a language note is about, while the note is hovered or focused */

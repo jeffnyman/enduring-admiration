@@ -20,7 +20,6 @@ SIR	SIR-0037	45	2	chapter-level	The arrangement of this chapter into three unequ
 SIR	SIR-0040	45	2:3	verse-recovered:8→3 (lemma+order)	depart not.
 SIR	SIR-0040	45	2:3	hebrew-replaced	depart not.
 SIR	SIR-0049	46	2:12	garbled-reference	This verse opens the third stanza. The writer now turns to those who neglect his admonitio
-SIR	SIR-0052	47	2:15	hebrew-replaced	The opposite course is traced as that which characterises the “fear of the Lord.” One of t
 SIR	SIR-0052	47	2:15	garbled-reference	The opposite course is traced as that which characterises the “fear of the Lord.” One of t
 SIR	SIR-0056	47	3	garbled-reference	This chapter seems to be arranged into four stanzas. After an introductory line, the first
 SIR	SIR-0056	47	3	chapter-level	This chapter seems to be arranged into four stanzas. After an introductory line, the first
@@ -99,13 +98,11 @@ SIR	SIR-0239	68	9:9	greek-replaced	through thy desire.
 SIR	SIR-0243	69	9:13	garbled-reference	If vv. 11, 12 had indicated what a man should not seek for nor wish, @. 13 con tinues the 
 SIR	SIR-0249	69	10	garbled-reference	The second line of chap. ix. 17 evidently leads up to chap. x., which treats of rulers, bo
 SIR	SIR-0249	69	10	chapter-level	The second line of chap. ix. 17 evidently leads up to chap. x., which treats of rulers, bo
-SIR	SIR-0252	70	10:3	hebrew-replaced	unwise.
-SIR	SIR-0253	70	10:4	hebrew-replaced	in the hand of the Lord (is) the dominion of the (whole) earth.
 SIR	SIR-0257	70	10:6	lemma-not-found	and do not anything at all in works of violence.
 SIR	SIR-0258	70	10:7	uncertain-word	Hateful before God and before men is pride
 SIR	SIR-0260	71	10:9	greek-replaced	All the calamities mentioned in =. 8 are really the consequences of that pride to which vv
-SIR	SIR-0260	71	10:9	hebrew-replaced	All the calamities mentioned in =. 8 are really the consequences of that pride to which vv
 SIR	SIR-0260	71	10:9	garbled-reference	All the calamities mentioned in =. 8 are really the consequences of that pride to which vv
+SIR	SIR-0260	71	10:9	garbled-text	All the calamities mentioned in =. 8 are really the consequences of that pride to which vv
 SIR	SIR-0261	71	10:10	uncertain-word	a Jong disease, the physician jokes.
 SIR	SIR-0261	71	10:10	garbled-reference	a Jong disease, the physician jokes.
 SIR	SIR-0267	72	10:16	hebrew-replaced	countries of the heathen.
@@ -121,7 +118,6 @@ SIR	SIR-0291	74	11:9	lemma-not-found	of sinners.
 SIR	SIR-0293	74	11:10	lemma-not-found	Sor if thou ecompletest.
 SIR	SIR-0294	74	11:11	garbled-reference	This verse further illustrates the latter part of w. 10, while vv. 12, 13 refer to the fir
 SIR	SIR-0300	75	11:19	greek-replaced	The A. V. and commentators close v. 18 with a colon, and regard vv. 19 as indicating what 
-SIR	SIR-0300	75	11:19	hebrew-replaced	The A. V. and commentators close v. 18 with a colon, and regard vv. 19 as indicating what 
 SIR	SIR-0300	75	11:19	garbled-reference	The A. V. and commentators close v. 18 with a colon, and regard vv. 19 as indicating what 
 SIR	SIR-0303	76	11:22	uncertain-word	The blessing of the Lord is for reward.
 SIR	SIR-0304	76	11:22	hebrew-replaced	suddenly.
@@ -136,8 +132,6 @@ SIR	SIR-0315	20	12	garbled-reference	The chapter with which, as previously state
 SIR	SIR-0315	20	12	chapter-level	The chapter with which, as previously stated, the concluding stanza of ch. xi. should have
 SIR	SIR-0318	78	12:4	garbled-reference	This verse presents a sad contrast to the words of our Lord, St. Matt. v. 42-48. But the s
 SIR	SIR-0320	78	12:5	lemma-not-found	Joavly.
-SIR	SIR-0321	78	12:5	hebrew-replaced	hold back.
-SIR	SIR-0322	78	12:5	hebrew-replaced	thy bread.
 SIR	SIR-0322	78	12:5	garbled-reference	thy bread.
 SIR	SIR-0324	78	12:7	garbled-reference	Another stanza begins with the same heading as the former (vv. 4).
 SIR	SIR-0327	79	12:9	lemma-not-found	avtll depart
@@ -157,7 +151,6 @@ SIR	SIR-0352	81	13:8	hebrew-replaced	Beavare lest thou be led astray.
 SIR	SIR-0352	81	13:8	lemma-not-found	Beavare lest thou be led astray.
 SIR	SIR-0359	82	13:13	garbled-text	Keep thyself [ =take care of thyself], and take good heed, for thou walkest [goest about—B
 SIR	SIR-0361	82	13:15	garbled-text	This verse begins Part II. (see introductory remarks), shewing the reasonableness and the 
-SIR	SIR-0366	82	13:19	hebrew-replaced	The prey of lions (are) wild asses in [of] the wilderness [Hebrew], Job xxiv. 5, LXX. ὄνοι
 SIR	SIR-0368	82	13:21	greek-replaced	beginning to fall
 SIR	SIR-0371	83	13:24	lemma-not-found	Good are riches to which no sin attaches.
 SIR	SIR-0375	84	14	garbled-reference	There is a close sequence between this chapter and the previous one. The latter had ended 
@@ -167,7 +160,6 @@ SIR	SIR-0380	85	14:6	garbled-reference	There is nonemore evil [or else wretched]
 SIR	SIR-0382	85	14:8	lemma-in-neighbour:14:9	Wicked (is he) who is evil of eye.
 SIR	SIR-0385	85	14:10	garbled-text	Some misreading of the Hebrew must have caused the Syr. rendering: Oculus nequam multiplic
 SIR	SIR-0392	86	14:16	hebrew-replaced	The more than doubtful sentiment of this verse led to early attempts at emendation. Grotiu
-SIR	SIR-0394	86	14:18	hebrew-replaced	Mesh and blood
 SIR	SIR-0397	87	14:20	lemma-not-found	and discourseth (about it) in Ais understanding.
 SIR	SIR-0400	87	14:23	lemma-not-found	He prieth in... and listeneth.
 SIR	SIR-0401	87	14:24	garbled-reference	In pursuit of the same object: “He lodgeth... and fasteneth the peg in her walls.” The peg
@@ -178,10 +170,8 @@ SIR	SIR-0404	87	15	garbled-reference	This chapter forms a natural and easy conti
 SIR	SIR-0404	87	15	chapter-level	This chapter forms a natural and easy continuation of the preceding, and a progression upo
 SIR	SIR-0407	88	15:3	garbled-reference	Fritzsche explains the simile: as bread and water are the ordinary daily food, so wisdom s
 SIR	SIR-0412	89	15:11	uncertain-word	With this verse Part II. begins (see introductory remarks). The connexion between this ver
-SIR	SIR-0414	89	15:13	hebrew-replaced	The Lord hateth every abomination, and it is not loved by [not loveable to] them that fear
 SIR	SIR-0415	89	15:14	hebrew-replaced	Similar evidence of direct translation from the Hebrew original comes to us from the use h
 SIR	SIR-0415	89	15:14	garbled-reference	Similar evidence of direct translation from the Hebrew original comes to us from the use h
-SIR	SIR-0417	89	15:15	hebrew-replaced	Rather, “If thou wilt, thou shalt [canst] keep the commandments, [in ?] working [doing] ac
 SIR	SIR-0419	90	15:18	verse-recovered:16→18 (order)	stretch forth.
 SIR	SIR-0419	90	15:18	lemma-in-neighbour:15:16	stretch forth.
 SIR	SIR-0420	90	15:17	verse-number-without-stop	b. and whichever he liketh.
@@ -238,7 +228,6 @@ SIR	SIR-0502	101	18:17	hebrew-replaced	better than a gift.
 SIR	SIR-0505	101	18:18	garbled-text	A fool will upbraid ungraciously, and the gift of a churl [βάσκανος, Ecclus. xiv. 3, and o
 SIR	SIR-0508	101	18:20	verse-recovered:90→20 (range)	Before judgment
 SIR	SIR-0510	102	18:22	garbled-reference	The second clause may refer to the practice of delaying to perform a vow till just before 
-SIR	SIR-0512	102	18:24	hebrew-replaced	The Syr. here paraphrases what the translator either did not or else would not understand.
 SIR	SIR-0526	104	19	garbled-reference	From what seems a confusion in the text of vv. 3-5, it is not easy to arrange the chapter.
 SIR	SIR-0526	104	19	chapter-level	From what seems a confusion in the text of vv. 3-5, it is not easy to arrange the chapter.
 SIR	SIR-0530	104	19:3	lemma-not-found	and a reckless soul shall be destroyed.
@@ -279,10 +268,8 @@ SIR	SIR-0609	113	21:12	garbled-reference	taught.
 SIR	SIR-0613	113	21:14	verse-recovered:11→14 (order)	Omit in first clause the words “of the Lord.” Thus corrected, the A. V. expresses one mode
 SIR	SIR-0614	113	21:13	verse-rekeyed:14→13	pure fountain of life.
 SIR	SIR-0614	113	21:13	hebrew-replaced	pure fountain of life.
-SIR	SIR-0618	114	21:15	hebrew-replaced	a skilful man.
 SIR	SIR-0623	114	21:16	lemma-not-found	the avise.
 SIR	SIR-0624	114	21:17	lemma-not-found	The mouth of the prudent will be sought.
-SIR	SIR-0625	114	21:18	hebrew-replaced	As a house destroyed.
 SIR	SIR-0626	114	21:19	lemma-not-found	Another triplet. Fetters on the feet (so is) instruction to those without understanding.
 SIR	SIR-0629	115	21:20	lemma-not-found	a avise man.
 SIR	SIR-0630	115	21:21	lemma-not-found	Instruction is to a man of understanding.
@@ -323,7 +310,6 @@ SIR	SIR-0677	121	23:4	verse-rekeyed:2→4	but turn away, &c.
 SIR	SIR-0680	121	23:4	verse-rekeyed:6→4	a proud look
 SIR	SIR-0680	121	23:4	absorbed-fragment:occurs either as a substantive or a verb	a proud look
 SIR	SIR-0680	121	23:4	absorbed-fragment:vowel- -points nor final letters, nor ye	a proud look
-SIR	SIR-0680	121	23:4	hebrew-replaced	a proud look
 SIR	SIR-0681	121	23:7	hebrew-replaced	This verse begins a new stanza. In the text of the LXX. we have here the inscription: “Dis
 SIR	SIR-0692	123	23:14	garbled-reference	The admonition in regard to the tongue is now applied in a different direction. Fritzsche 
 SIR	SIR-0693	123	23:15	hebrew-replaced	A man who is accustomed [who accustoms himself |] #70 words of reproach [viz. towards his 
@@ -332,7 +318,6 @@ SIR	SIR-0697	124	23:17	lemma-in-neighbour:23:18	not refer to this
 SIR	SIR-0706	125	24	garbled-reference	Once more the closing lines of the preceding chapter form a transition to this, which is a
 SIR	SIR-0706	125	24	chapter-level	Once more the closing lines of the preceding chapter form a transition to this, which is a
 SIR	SIR-0709	126	24:3	verse-rekeyed:1→3	cloud.
-SIR	SIR-0711	126	24:5	hebrew-replaced	The figure is further developed. Amidst the solemn silence and solitude prevailing Him.” T
 SIR	SIR-0715	126	24:5	verse-rekeyed:6→5	alone
 SIR	SIR-0719	127	24:9	greek-replaced	from tke beginning.
 SIR	SIR-0719	127	24:9	garbled-reference	from tke beginning.
@@ -341,7 +326,6 @@ SIR	SIR-0721	127	24:10	hebrew-replaced	was I established.
 SIR	SIR-0721	127	24:10	garbled-reference	was I established.
 SIR	SIR-0724	128	24:13	lemma-not-found	This verse begins a new stanza. I awas exalted.
 SIR	SIR-0726	128	24:14	hebrew-replaced	in En-gaddi.
-SIR	SIR-0737	129	24:22	hebrew-replaced	not do amiss.
 SIR	SIR-0737	129	24:22	garbled-text	not do amiss.
 SIR	SIR-0738	129	24:23	hebrew-replaced	The Greek is here peculiarly interesting. Literally it reads: “All these [with reference t
 SIR	SIR-0741	130	24:25	hebrew-replaced	in the time of the nea fruits.
@@ -357,7 +341,6 @@ SIR	SIR-0761	133	25:9	hebrew-replaced	Beatitudes 6 and 7. Happy he who findeth [
 SIR	SIR-0761	133	25:9	garbled-text	Beatitudes 6 and 7. Happy he who findeth [=attaineth] prudence—cppdryots, in the sense of 
 SIR	SIR-0764	133	25:11	lemma-not-found	The fear of the Lord surpasseth above every thing.
 SIR	SIR-0770	134	25:15	greek-replaced	This verse is one of the most curious and interesting from the exegetical point of view. S
-SIR	SIR-0770	134	25:15	hebrew-replaced	This verse is one of the most curious and interesting from the exegetical point of view. S
 SIR	SIR-0772	134	25:17	garbled-text	ber face.
 SIR	SIR-0774	134	25:19	hebrew-replaced	Ail
 SIR	SIR-0774	134	25:19	lemma-not-found	Ail
@@ -385,7 +368,6 @@ SIR	SIR-0815	140	27:2	verse-out-of-sequence:4>2	As a peg is driven in [made fast
 SIR	SIR-0816	140	27:5	greek-replaced	in his reasoning.
 SIR	SIR-0822	141	27:11	hebrew-replaced	always with aisdom.
 SIR	SIR-0835	142	27:18	verse-out-of-sequence:20>18	/lost.
-SIR	SIR-0835	142	27:18	hebrew-replaced	/lost.
 SIR	SIR-0839	142	27:23	lemma-not-found	but afterwards he will turn about his speech.
 SIR	SIR-0841	143	27:24	hebrew-replaced	JSor.
 SIR	SIR-0841	143	27:24	lemma-not-found	JSor.
@@ -394,7 +376,6 @@ SIR	SIR-0850	143	28	garbled-reference	This chapter stands in close internal conn
 SIR	SIR-0850	143	28	chapter-level	This chapter stands in close internal connexion with the preceding. It deals with that to 
 SIR	SIR-0859	144	28:7	hebrew-replaced	bear no malice to.
 SIR	SIR-0860	145	28:8	lemma-not-found	A new stanza: strife.
-SIR	SIR-0862	145	28:9	hebrew-replaced	disquicteth.
 SIR	SIR-0866	145	28:10	verse-out-of-sequence:12>10	The clauses of this verse are evidently misplaced in the Vat. The Sin., Alex., and many ot
 SIR	SIR-0866	145	28:10	hebrew-replaced	The clauses of this verse are evidently misplaced in the Vat. The Sin., Alex., and many ot
 SIR	SIR-0869	146	28:15	greek-replaced	wirtuous awvomen.
@@ -424,7 +405,6 @@ SIR	SIR-0921	151	30	garbled-reference	This chapter, which in its present positio
 SIR	SIR-0921	151	30	chapter-level	This chapter, which in its present position in the Vat. and other Codd. is misplaced (see 
 SIR	SIR-0922	151	30	verse-unknown	in the end.
 SIR	SIR-0923	151	30:2	verse-recovered:9→2 (lemma+order)	He that chastiseth.
-SIR	SIR-0927	152	30:6	hebrew-replaced	Compare here the previous remarks in the note on @.
 SIR	SIR-0927	152	30:6	lemma-not-found	Compare here the previous remarks in the note on @.
 SIR	SIR-0928	152	30:6	lemma-in-neighbour:30:7	shall bind up his awounds.
 SIR	SIR-0929	152	30:7	verse-rekeyed:6→7	and his bowels.
@@ -432,9 +412,7 @@ SIR	SIR-0930	152	30:6	lemma-in-neighbour:30:7	is troubled at ewery cry.
 SIR	SIR-0931	152	30:7	greek-replaced	He that maketh too much of.
 SIR	SIR-0931	152	30:7	uncertain-word	He that maketh too much of.
 SIR	SIR-0931	152	30:7	garbled-text	He that maketh too much of.
-SIR	SIR-0932	152	30:9	hebrew-replaced	Cocker thy child
 SIR	SIR-0934	153	30:13	lemma-not-found	leavd bebaviour.
-SIR	SIR-0938	153	30:18	hebrew-replaced	For “poured” (better, ‘poured out”) the Syr.—which the Vet. Lat. follows —reads “covered.”
 SIR	SIR-0943	154	30:25	hebrew-replaced	The chapter closes with what in all the Greek MSS., except 248, which has it in its right 
 SIR	SIR-0943	154	30:25	uncertain-word	The chapter closes with what in all the Greek MSS., except 248, which has it in its right 
 SIR	SIR-0943	154	30:25	garbled-text	The chapter closes with what in all the Greek MSS., except 248, which has it in its right 
@@ -478,7 +456,6 @@ SIR	SIR-1032	164	33:2	garbled-reference	the laaw.
 SIR	SIR-1032	164	33:2	garbled-text	the laaw.
 SIR	SIR-1033	164	33:3	verse-recovered:8→3 (lemma+order)	as an oracle
 SIR	SIR-1037	164	33:5	garbled-text	like a cartavhbeel.
-SIR	SIR-1038	164	33:5	hebrew-replaced	and his thoughts are like a rolling axle-tree.
 SIR	SIR-1043	164	33:7	lemma-not-found	avhen as.
 SIR	SIR-1051	165	33:12	hebrew-replaced	brought low, and turned out of their places.
 SIR	SIR-1059	166	33:16	hebrew-replaced	I profited.
@@ -486,7 +463,6 @@ SIR	SIR-1064	166	33:19	greek-replaced	and thou intreat for the same again.
 SIR	SIR-1066	166	33:21	lemma-in-neighbour:33:22	292. keep to thyself the preeminence
 SIR	SIR-1067	166	33:22	verse-rekeyed:21→22	leave not.
 SIR	SIR-1070	167	33:24	lemma-not-found	— = Cramer, ‘Moral der Apocryphen,”
-SIR	SIR-1077	167	33:29	hebrew-replaced	But be not excessive toward any.
 SIR	SIR-1080	167	33:31	hebrew-replaced	aith a price
 SIR	SIR-1080	167	33:31	lemma-in-neighbour:33:30	aith a price
 SIR	SIR-1081	167	33:31	hebrew-replaced	as a brother.
@@ -496,6 +472,7 @@ SIR	SIR-1087	168	34:3	verse-recovered:38→8 (range)	the resemblance of one thin
 SIR	SIR-1087	168	34:3	verse-recovered:8→3 (lemma+order)	the resemblance of one thing to another, ¢9c.
 SIR	SIR-1087	168	34:3	greek-replaced	the resemblance of one thing to another, ¢9c.
 SIR	SIR-1090	169	34:6	hebrew-replaced	in thy wisitation.
+SIR	SIR-1090	169	34:6	garbled-text	in thy wisitation.
 SIR	SIR-1093	169	34:5	verse-number-ocr:S→5	Divinations, {>c.
 SIR	SIR-1093	169	34:5	verse-out-of-sequence:8>5	Divinations, {>c.
 SIR	SIR-1093	169	34:5	greek-replaced	Divinations, {>c.
@@ -505,13 +482,9 @@ SIR	SIR-1094	169	34:9	hebrew-replaced	A man that hath travelled knoaveth many th
 SIR	SIR-1095	170	34:9	garbled-text	be that hath much experience will declare avis-dom.
 SIR	SIR-1096	170	34:10	hebrew-replaced	but he that hath travelled is full of prudence.
 SIR	SIR-1098	170	34:11	garbled-text	and I understand more than I can express.
-SIR	SIR-1099	170	34:12	hebrew-replaced	yet I aas delivered because of these things.
 SIR	SIR-1099	170	34:12	garbled-reference	yet I aas delivered because of these things.
 SIR	SIR-1100	170	34:13	hebrew-replaced	The spirit of those that fear the Lord shall live
 SIR	SIR-1101	170	34:13	lemma-not-found	for their hope is towards their Saviour.
-SIR	SIR-1104	170	34:15	hebrew-replaced	strength.
-SIR	SIR-1106	170	34:17	hebrew-replaced	Raising up the soul,and lightening the eyes.] Syr. “the joy of the soul.” Heb. probably [H
-SIR	SIR-1109	171	34:18	hebrew-replaced	the gifts of unjust men are not accepted.
 SIR	SIR-1112	171	34:21	lemma-in-neighbour:34:22	99. He that taketh away,{sc.
 SIR	SIR-1115	172	35	garbled-reference	The reference in chap. xxxiv. to heathenism and to Judaism, whether pure or corrupt, leads
 SIR	SIR-1115	172	35	chapter-level	The reference in chap. xxxiv. to heathenism and to Judaism, whether pure or corrupt, leads
@@ -554,10 +527,12 @@ SIR	SIR-1240	184	38	verse-unknown	i. abich ye may have of him.
 SIR	SIR-1240	184	38	garbled-text	i. abich ye may have of him.
 SIR	SIR-1241	184	38	verse-unknown	Sor the Lord hath created him.
 SIR	SIR-1242	184	38:2	hebrew-replaced	For of the most High cometh healing, (5°c.] Syr. “for by God is a physician taught.” It is
+SIR	SIR-1242	184	38:2	garbled-text	For of the most High cometh healing, (5°c.] Syr. “for by God is a physician taught.” It is
 SIR	SIR-1248	184	38:5	uncertain-word	that the power thereof might be knoawn.
 SIR	SIR-1249	184	38:7	hebrew-replaced	With such doth he heal men, and taketh away their pains.] Syr. “[Hebrew] the physician rel
 SIR	SIR-1249	184	38:7	garbled-text	With such doth he heal men, and taketh away their pains.] Syr. “[Hebrew] the physician rel
 SIR	SIR-1250	185	38:8	hebrew-replaced	Of such doth the apothecary make a con-Section.
+SIR	SIR-1250	185	38:8	garbled-text	Of such doth the apothecary make a con-Section.
 SIR	SIR-1252	185	38:15	greek-replaced	See introductory remarks. 9. be not negligent.
 SIR	SIR-1252	185	38:15	lemma-not-found	See introductory remarks. 9. be not negligent.
 SIR	SIR-1257	185	38:15	greek-replaced	The Armenian Version here recommences. The Syr. renders: “because he that sinneth...is giv
@@ -569,22 +544,18 @@ SIR	SIR-1262	186	38:24	garbled-text	and he that hath little business
 SIR	SIR-1270	186	38:28	hebrew-replaced	aasteth.
 SIR	SIR-1270	186	38:28	uncertain-word	aasteth.
 SIR	SIR-1277	187	38:30	verse-recovered:80→30 (range)	He fashioneth the clay avith bis arm.
-SIR	SIR-1277	187	38:30	hebrew-replaced	He fashioneth the clay avith bis arm.
 SIR	SIR-1278	187	38:30	garbled-text	Jeet.
 SIR	SIR-1280	187	38:31	verse-recovered:81→31 (range)	Ail these trust to their hands.
 SIR	SIR-1280	187	38:31	hebrew-replaced	Ail these trust to their hands.
-SIR	SIR-1281	187	38:31	hebrew-replaced	and every one is aise.
 SIR	SIR-1283	187	38:32	lemma-not-found	they shall not davell awbere they awill.
 SIR	SIR-1284	188	38:33	uncertain-word	They shall not be sought for in publick counsel.
 SIR	SIR-1284	188	38:33	garbled-reference	They shall not be sought for in publick counsel.
 SIR	SIR-1285	188	38:33	hebrew-replaced	nor sit high in the congregation.
 SIR	SIR-1285	188	38:33	garbled-text	nor sit high in the congregation.
 SIR	SIR-1290	188	38:33	uncertain-word	they shall not be found avhere parables are spoken.
-SIR	SIR-1291	188	38:34	hebrew-replaced	But they avill maintain the state of the aorld.
 SIR	SIR-1293	188	39	garbled-reference	This is, perhaps, one of the most interesting chapters in the book. It gives insight into 
 SIR	SIR-1293	188	39	chapter-level	This is, perhaps, one of the most interesting chapters in the book. It gives insight into 
 SIR	SIR-1305	190	39:6	lemma-not-found	he shall pour out avise sentences as showers.
-SIR	SIR-1308	190	39:8	hebrew-replaced	that avhich he hath learned.
 SIR	SIR-1309	190	39:8	lemma-not-found	the secrets of grave sentences.
 SIR	SIR-1310	190	39:11	greek-replaced	If be die.
 SIR	SIR-1310	190	39:11	garbled-text	If be die.
@@ -612,25 +583,19 @@ SIR	SIR-1350	195	40:13	verse-recovered:18→13 (lemma+order)	shall be dried up l
 SIR	SIR-1355	195	40:16	lemma-not-found	The aveed.
 SIR	SIR-1356	195	40:17	hebrew-replaced	is as a most fruitful garden
 SIR	SIR-1357	195	40:18	greek-replaced	Here begins the second part of this chapter (see introductory remarks). The Syriac Version
-SIR	SIR-1358	196	40:19	hebrew-replaced	Children and the building of a city.
 SIR	SIR-1362	196	40:22	garbled-text	corn avbile it is green.
-SIR	SIR-1363	196	40:23	hebrew-replaced	newer meet amiss.
-SIR	SIR-1364	196	40:24	hebrew-replaced	Brethren and help are against time of trouble.
+SIR	SIR-1363	196	40:23	garbled-text	newer meet amiss.
 SIR	SIR-1367	196	40:25	lemma-in-neighbour:40:26	i.e. it needeth not.
 SIR	SIR-1372	197	40:29	greek-replaced	that dependeth.
 SIR	SIR-1376	197	41	garbled-reference	The chapter consists of two parts (the first ending with @. 13), which are connected by su
 SIR	SIR-1376	197	41	chapter-level	The chapter consists of two parts (the first ending with @. 13), which are connected by su
-SIR	SIR-1380	198	41:1	hebrew-replaced	that hath nothing to vex him.
 SIR	SIR-1381	198	41:1	greek-replaced	to receive meat.
-SIR	SIR-1381	198	41:1	hebrew-replaced	to receive meat.
 SIR	SIR-1383	198	41:2	greek-replaced	that is now in the last age.
 SIR	SIR-1385	198	41:2	hebrew-replaced	that despaireth.
 SIR	SIR-1390	198	41:5	greek-replaced	and they that are conversant in the dawelling of the ungodly.
 SIR	SIR-1391	198	41:6	hebrew-replaced	inberitance.
 SIR	SIR-1405	199	41:16	greek-replaced	neither is it altogether approved in every thing.
 SIR	SIR-1408	199	41:19	garbled-reference	of theft in regard of the place abere thou sojournest, and in regard of the truth of God a
-SIR	SIR-1410	200	41:19	hebrew-replaced	of scorning to give and take
-SIR	SIR-1412	200	41:21	hebrew-replaced	to turn away thy face from.
 SIR	SIR-1413	200	41:21	hebrew-replaced	take away a portion or a gift.
 SIR	SIR-1416	200	41:23	verse-out-of-sequence:24>23	of iterating and speaking again that avhich thou hast beard.
 SIR	SIR-1418	200	42	garbled-reference	Having in the previous chapter indicated what a man should be ashamed to do, the writer ma
@@ -638,14 +603,12 @@ SIR	SIR-1418	200	42	chapter-level	Having in the previous chapter indicated what 
 SIR	SIR-1421	201	42:2	garbled-text	and of judgment to justify the ungodly.
 SIR	SIR-1422	201	42:3	hebrew-replaced	Of reckoning avith thy partners.
 SIR	SIR-1422	201	42:3	garbled-text	Of reckoning avith thy partners.
-SIR	SIR-1425	202	42:5	hebrew-replaced	of merchants’ indifferent selling.
 SIR	SIR-1427	202	42:6	garbled-reference	The suggestion of Gaab that vv. 6, 7 should be placed after =. 8 seems recommended on synt
 SIR	SIR-1428	202	42:6	garbled-text	Sure keeping.
 SIR	SIR-1440	203	42:12	hebrew-replaced	Behold not every body's beauty.
 SIR	SIR-1441	203	42:12	greek-replaced	and sit not.
 SIR	SIR-1455	204	42:18	hebrew-replaced	and considereth their crafty devices.
 SIR	SIR-1456	204	42:19	verse-rekeyed:18→19	and revealeth the steps of hidden things.
-SIR	SIR-1458	204	42:21	hebrew-replaced	and he is from everlasting to everlasting.
 SIR	SIR-1459	204	42:21	lemma-in-neighbour:42:18	all that may be knoawn.
 SIR	SIR-1460	204	42:21	lemma-in-neighbour:42:18	and he beboldeth the signs of the avorld.
 SIR	SIR-1461	204	42:19	verse-out-of-sequence:21>19	He declareth.
@@ -659,24 +622,20 @@ SIR	SIR-1466	205	42:24	verse-rekeyed:23→24	imperfect.
 SIR	SIR-1468	205	43	garbled-reference	Before giving an outline of this chapter, we have to remark that we can only do so in rega
 SIR	SIR-1468	205	43	chapter-level	Before giving an outline of this chapter, we have to remark that we can only do so in rega
 SIR	SIR-1474	206	43:4	garbled-reference	A man blowing a furnace is in aorks of heat.
-SIR	SIR-1475	206	43:4	hebrew-replaced	breathing out fiery vapours.
 SIR	SIR-1475	206	43:4	uncertain-word	breathing out fiery vapours.
 SIR	SIR-1477	206	43:6	uncertain-word	He made the moon also to serve in ber season.
 SIR	SIR-1478	206	43:6	garbled-reference	Jor a declaration of times.
 SIR	SIR-1481	206	43:7	hebrew-replaced	a light that decreaseth in her perfection.
 SIR	SIR-1482	207	43:8	hebrew-replaced	The month is called after her name, increasing wonderfully in her changing.] The first cla
-SIR	SIR-1486	207	43:10	hebrew-replaced	in their order.
 SIR	SIR-1487	207	43:10	greek-replaced	and never faint in their aatches.
 SIR	SIR-1497	208	43:17	verse-number-without-stop	a. The noise of the thunder maketh the earth to tremble.
 SIR	SIR-1498	208	43:16	verse-number-without-stop	a. at his sight the mountains are shaken.
 SIR	SIR-1499	208	43:16	verse-number-without-stop	b. and at his will the south aind bloaeth.
 SIR	SIR-1500	208	43:17	verse-number-without-stop	b, &c. so doth the northern storm and the awhirlwind.
-SIR	SIR-1500	208	43:17	hebrew-replaced	b, &c. so doth the northern storm and the awhirlwind.
-SIR	SIR-1502	208	43:17	hebrew-replaced	he scattereth.
+SIR	SIR-1500	208	43:17	garbled-text	b, &c. so doth the northern storm and the awhirlwind.
 SIR	SIR-1503	208	43:17	hebrew-replaced	lighting of grasshoppers.
 SIR	SIR-1504	208	43:18	garbled-text	at the raining of it.
 SIR	SIR-1510	208	43:22	uncertain-word	A present remedy of all is a mist coming speedily.
-SIR	SIR-1513	209	43:23	hebrew-replaced	and planteth islands therein.
 SIR	SIR-1513	209	43:23	uncertain-word	and planteth islands therein.
 SIR	SIR-1513	209	43:23	garbled-text	and planteth islands therein.
 SIR	SIR-1526	210	43:33	verse-recovered:38→33 (range)	aisdom.
@@ -693,28 +652,27 @@ SIR	SIR-1532	211	44:2	hebrew-replaced	The Lord hath arought great glory by them.
 SIR	SIR-1533	211	44:4	verse-rekeyed:2→4	and by their knowledge of learning meet for the people.
 SIR	SIR-1534	212	44:2	lemma-not-found	avise and eloquent in their instructions.
 SIR	SIR-1538	212	44:6	hebrew-replaced	furnished avith ability
+SIR	SIR-1538	212	44:6	garbled-text	furnished avith ability
 SIR	SIR-1538	212	44:6	lemma-not-found	furnished avith ability
 SIR	SIR-1542	212	44:8	verse-out-of-sequence:9>8	that their praises might be reported.
 SIR	SIR-1543	212	44:10	garbled-text	The difference is due to the use made by them severally of their privileges; the latter su
 SIR	SIR-1546	212	44:11	hebrew-replaced	With their seed shall continually remain a good inheritance, {>°c.] There is some confusio
 SIR	SIR-1546	212	44:11	garbled-reference	With their seed shall continually remain a good inheritance, {>°c.] There is some confusio
 SIR	SIR-1547	213	44:16	garbled-text	being an example of repentance.
-SIR	SIR-1550	213	44:18	hebrew-replaced	everlasting covenant
 SIR	SIR-1551	213	44:20	garbled-text	and aas.
 SIR	SIR-1551	213	44:20	lemma-in-neighbour:44:21	and aas.
-SIR	SIR-1552	213	44:20	hebrew-replaced	be established the covenant in bis flesh.
 SIR	SIR-1552	213	44:20	uncertain-word	be established the covenant in bis flesh.
 SIR	SIR-1552	213	44:20	lemma-not-found	be established the covenant in bis flesh.
 SIR	SIR-1554	213	44:21	hebrew-replaced	be assured him by an oath.
 SIR	SIR-1555	213	44:19	verse-out-of-sequence:21>19	a great father, &c.
-SIR	SIR-1555	213	44:19	hebrew-replaced	a great father, &c.
+SIR	SIR-1555	213	44:19	garbled-text	a great father, &c.
 SIR	SIR-1557	213	44:21	verse-rekeyed:19→21	that he would bless the nations in his seed.
 SIR	SIR-1558	214	44:21	verse-rekeyed:19→21	as the dust of the earth.
 SIR	SIR-1559	214	44:21	verse-rekeyed:19→21	exalt his seed as the stars.
 SIR	SIR-1560	214	44:19	lemma-in-neighbour:44:21	and cause them to inkerit,(>'c.
 SIR	SIR-1561	214	44:19	lemma-not-found	29. did be establish.
 SIR	SIR-1562	214	44:19	lemma-in-neighbour:44:22	the blessing of all men and the covenant.
-SIR	SIR-1564	214	44:23	hebrew-replaced	He acknowledged him in bis blessing.
+SIR	SIR-1564	214	44:23	garbled-text	He acknowledged him in bis blessing.
 SIR	SIR-1567	214	45	garbled-reference	A continuation of the previous chapter. The subjects of praise are Moses (vv. 1-5), Aaron 
 SIR	SIR-1567	214	45	chapter-level	A continuation of the previous chapter. The subjects of praise are Moses (vv. 1-5), Aaron 
 SIR	SIR-1572	215	45:2	uncertain-word	he made him glorious in the sight of kings.
@@ -725,7 +683,6 @@ SIR	SIR-1578	215	45:5	verse-rekeyed:3→5	of life.
 SIR	SIR-1579	216	45:5	verse-rekeyed:3→5	that he might teach, &c.
 SIR	SIR-1583	216	45:7	greek-replaced	he beautified him ith comely ornaments.
 SIR	SIR-1586	216	45:8	hebrew-replaced	and strengthened him vith rich garments.
-SIR	SIR-1592	216	45:10	hebrew-replaced	breastplate of judgment.
 SIR	SIR-1593	217	45:12	lemma-not-found	avberein avas engraved Holiness.
 SIR	SIR-1596	217	45:15	uncertain-word	Moses consecrated him.
 SIR	SIR-1599	217	45:15	hebrew-replaced	so long as the heavens
@@ -733,9 +690,7 @@ SIR	SIR-1606	217	45:16	lemma-not-found	Jor his peaple.
 SIR	SIR-1607	217	45:17	hebrew-replaced	He gawe unto him his commandments.
 SIR	SIR-1608	217	45:17	hebrew-replaced	in the statutes of judgments.
 SIR	SIR-1617	218	45:19	uncertain-word	he did avonders.
-SIR	SIR-1622	218	45:20	hebrew-replaced	the firstfruits of the increase.
 SIR	SIR-1628	218	45:22	absorbed-fragment:because be bad zeal in the fear of the L	2.3. The third in glory.
-SIR	SIR-1628	218	45:22	hebrew-replaced	2.3. The third in glory.
 SIR	SIR-1628	218	45:22	lemma-in-neighbour:45:23	2.3. The third in glory.
 SIR	SIR-1629	218	45:22	lemma-in-neighbour:45:23	and stood up with good courage of heart avben the people aere turned back.
 SIR	SIR-1633	219	45:24	hebrew-replaced	dignity of the priesthood
@@ -745,7 +700,6 @@ SIR	SIR-1637	219	46	chapter-level	This chapter treats of Joshua, Caleb, the Judg
 SIR	SIR-1644	219	46:3	uncertain-word	for the Lord himself brought his enemies unto him.
 SIR	SIR-1645	220	46:4	greek-replaced	go back.
 SIR	SIR-1649	220	46:6	lemma-not-found	And avith hailstones.
-SIR	SIR-1654	220	46:6	hebrew-replaced	and be followed the Mighty One.
 SIR	SIR-1657	221	46:7	hebrew-replaced	and appeased the wicked murmuring.
 SIR	SIR-1661	221	46:9	greek-replaced	he entered upon the high places of the land.
 SIR	SIR-1667	221	46:12	hebrew-replaced	and let the name of them that aere honoured be continued upon their children.
@@ -757,34 +711,27 @@ SIR	SIR-1683	223	47:6	hebrew-replaced	So the people honoured him with ten thousa
 SIR	SIR-1685	223	47:7	hebrew-replaced	and brought to nought
 SIR	SIR-1707	224	47:21	lemma-not-found	292. take away.
 SIR	SIR-1708	224	47:21	lemma-in-neighbour:47:22	any of his avorks.
-SIR	SIR-1709	224	47:23	hebrew-replaced	the foolishness of the people.
 SIR	SIR-1712	225	48	garbled-reference	The subject of the first stanza (vw. 1-11) is Elijah; that of the second (vv. 12-1 6), Eli
 SIR	SIR-1712	225	48	chapter-level	The subject of the first stanza (vw. 1-11) is Elijah; that of the second (vv. 12-1 6), Eli
 SIR	SIR-1715	225	48:2	lemma-not-found	by bis zeal.
 SIR	SIR-1721	226	48:6	uncertain-word	from their bed.
-SIR	SIR-1722	226	48:7	hebrew-replaced	Who heardest the rebuke of the Lord in Sinai
 SIR	SIR-1726	226	48:10	hebrew-replaced	day of the Lord cometh.”
 SIR	SIR-1726	226	48:10	lemma-not-found	day of the Lord cometh.”
 SIR	SIR-1729	226	48:11	greek-replaced	Blessed are they that saa thee, and slept in love.] The best Greek [Greek] have * were ado
-SIR	SIR-1729	226	48:11	hebrew-replaced	Blessed are they that saa thee, and slept in love.] The best Greek [Greek] have * were ado
 SIR	SIR-1730	226	48:11	lemma-not-found	Sor ave shall surely live.
-SIR	SIR-1731	227	48:12	hebrew-replaced	awas covered with a whirlwind
 SIR	SIR-1731	227	48:12	garbled-reference	awas covered with a whirlwind
 SIR	SIR-1733	227	48:12	lemma-not-found	abhilst be lived, {o>c.
 SIR	SIR-1745	228	48:22	hebrew-replaced	aas strong in.
 SIR	SIR-1746	228	48:23	lemma-not-found	In bis time.
 SIR	SIR-1750	228	49	garbled-reference	This chapter consists of four stanzas. The subject of the first (vv. 1-3) is pious king Jo
 SIR	SIR-1750	228	49	chapter-level	This chapter consists of four stanzas. The subject of the first (vv. 1-3) is pious king Jo
-SIR	SIR-1753	228	49:1	hebrew-replaced	the composition of the perfume.
 SIR	SIR-1755	229	49:1	garbled-reference	as musick, ¢oc.
 SIR	SIR-1761	229	49:6	verse-rekeyed:5→6	according to the prophecy.
-SIR	SIR-1761	229	49:6	hebrew-replaced	according to the prophecy.
 SIR	SIR-1765	229	49:9	hebrew-replaced	For he made mention of the enemies under the figure of the rain.
 SIR	SIR-1766	230	49:9	greek-replaced	and directed them that went right.
 SIR	SIR-1769	230	49:10	garbled-reference	for they comforted
 SIR	SIR-1770	230	49:10	garbled-reference	and delivered them by assured hope
 SIR	SIR-1780	231	49:14	lemma-not-found	avas no man.
-SIR	SIR-1783	231	49:15	hebrew-replaced	avhose bones avere regarded of the Lord.
 SIR	SIR-1783	231	49:15	lemma-not-found	avhose bones avere regarded of the Lord.
 SIR	SIR-1785	231	50	garbled-reference	This chapter describes the services of the Temple in the time of Simon I., whose character
 SIR	SIR-1785	231	50	chapter-level	This chapter describes the services of the Temple in the time of Simon I., whose character
@@ -797,10 +744,8 @@ SIR	SIR-1788	232	50:1	hebrew-replaced	thor
 SIR	SIR-1788	232	50:1	uncertain-word	thor
 SIR	SIR-1788	232	50:1	garbled-text	thor
 SIR	SIR-1788	232	50:1	lemma-not-found	thor
-SIR	SIR-1789	232	50:1	hebrew-replaced	repaired the house.
 SIR	SIR-1789	232	50:1	garbled-text	repaired the house.
 SIR	SIR-1791	232	50:2	greek-replaced	And by him awas built, {°c.] This verse is obscure, and precise historical details are wan
-SIR	SIR-1802	233	50:7	hebrew-replaced	As the sun shining upon the temple of the most High
 SIR	SIR-1813	233	50:11	uncertain-word	When he put on the robe of honour.
 SIR	SIR-1813	233	50:11	garbled-reference	When he put on the robe of honour.
 SIR	SIR-1816	234	50:12	lemma-not-found	compassed aith his brethren round about.
@@ -820,7 +765,6 @@ SIR	SIR-1858	238	51:1	lemma-not-found	aith ber.
 SIR	SIR-1861	238	51:24	lemma-not-found	and avhat say ye of these things.
 SIR	SIR-intro	1		intro:possible-footnote-in-text	3 On the contention that Ecclesiasticus is older than our canonical Daniel, so confidently
 SIR	SIR-intro	2		intro:hebrew-replaced	! So not only the Alex., but the import: MS. 248 [Fritzsche]. The Syr. omits what eu Seira
-SIR	SIR-intro	3		intro:hebrew-replaced	! Possibly to this may be due the later Rabbinic miswriting AMD or [Hebrew] (Wolfs, 2. s.,
 SIR	SIR-intro	3		intro:greek-replaced	Of the outward circumstances of Ben Sira little is known. Omitting entirely groundless spe
 SIR	SIR-intro	6		intro:uncertain,garbled-text	2. Of much greater importance than the other is the inquiry whether the Simon son of Onias
 SIR	SIR-intro	6		intro:uncertain	1 Gritz (“Gesch. d. Juden,’ ii. p. 233, note) ingeniously, and as I believe rightly, argue
@@ -829,7 +773,7 @@ SIR	SIR-intro	14		intro:greek-replaced	2 No doubt can attach to this that the Si
 SIR	SIR-intro	15		intro:garbled-refs	But the older Siracide was simply a Predestinarian (comp. here such statements: as\ xvi). 
 SIR	SIR-intro	16		intro:greek-replaced	In this sense it occurs several times, as also in that of “favour,” “thanks,” ‘“praise.” I
 SIR	SIR-intro	17		intro:greek-replaced	! Characteristic are the designations of Wisdom and the Wise, marking the different aspect
-SIR	SIR-intro	18		intro:greek-replaced,hebrew-replaced	In Hebrew the book had borne the title own, Proverbs (in Aram. [Hebrew]). Jerome (u. s.) e
+SIR	SIR-intro	18		intro:greek-replaced,hebrew-replaced	In Hebrew the book had borne the title own, Proverbs (in Aram. מתלין). Jerome (u. s.) expr
 SIR	SIR-intro	18		intro:greek-replaced,garbled-text	5 See Lagarde, ‘Libri Vet. Test. Apocr. Syriace.’ ¢ Jerome (Ls. 1.): ““Fertur et πανάρετος
 SIR	SIR-intro	19		intro:greek-replaced,garbled-text	Part I., chaps. i-xxili. Wisdom is introduced, ch. i. 1-10. Throughout this Part Wisdom is
 SIR	SIR-intro	21		intro:uncertain	Passing from the form to the contents of the book, a similar correspondence exists between
@@ -837,10 +781,10 @@ SIR	SIR-intro	21		intro:uncertain	2. The Epistle of St James.— In general, the
 SIR	SIR-intro	22		intro:greek-replaced,uncertain	We conclude by collating some from the many parallels between our book and the Epistle of 
 SIR	SIR-intro	24		intro:uncertain	' So for example the rendering by λόγος of 937 in its common later meaning of *‘a thing” o
 SIR	SIR-intro	25		intro:greek-replaced	The Codices just enumerated were used by O. F. Fritzsche in his Commentary on Ecclus. (‘Ku
-SIR	SIR-intro	27		intro:greek-replaced,hebrew-replaced	Reference has already been made to the absence of the Prologue from the Syriac Version. Po
+SIR	SIR-intro	27		intro:greek-replaced	Reference has already been made to the absence of the Prologue from the Syriac Version. Po
 SIR	SIR-intro	28		intro:hebrew-replaced	Ecclus. xiv. 94. The Greek has: “aicked injustice drieth up the soul;” the Syr., “he that 
 SIR	SIR-intro	28		intro:hebrew-replaced	Ecclus. xxi. 8 (see the notes). The Greek seems to have read [Hebrew], “winter;” the Syr. 
-SIR	SIR-intro	28		intro:greek-replaced,hebrew-replaced	Ecclus. xxi. 18 (see notes). The Greek, [Greek] N13; “a house destroyed;” the Syr., [Hebre
+SIR	SIR-intro	28		intro:greek-replaced	Ecclus. xxi. 18 (see notes). The Greek, [Greek] N13; “a house destroyed;” the Syr., משלר M
 SIR	SIR-intro	28		intro:garbled-text	Our further remarks must be brief. Although on a comparison of the differences between the
 SIR	SIR-intro	30		intro:hebrew-replaced	The conjecture that the Latin Version was derived from a Hebrew [Hebrew] from a Codex diff
 SIR	SIR-intro	31		intro:greek-replaced	Welte (u. s., p. 216), who seems on the whole inclined to regard the Vet. Lat. as primaril
@@ -916,7 +860,6 @@ BAR	BAR-A002	260	1:17	greek-replaced	ὧν ἡμάρτομεν] The construction
 BAR	BAR-A003	260	1:19	greek-replaced	éoyedudoaper.
 BAR	BAR-A003	260	1:19	lemma-not-found	éoyedudoaper.
 BAR	BAR-0079	260	2:2	lemma-not-found	under the avhole beawen.
-BAR	BAR-0080	260	2:3	hebrew-replaced	The reference is to Lev. xxvi. 29, and Deut. xxviii. 53—passages which are recalled in Jer
 BAR	BAR-0086	261	2:5	garbled-reference	Thus ae avere cast down.
 BAR	BAR-0086	261	2:5	lemma-not-found	Thus ae avere cast down.
 BAR	BAR-0091	261	2:7	garbled-reference	See the Additional Note. If we retain the reading of the chief MSS. (Vatican and Alexandri
@@ -1048,7 +991,6 @@ S3Y	S3Y-0002	310	1	verse-unknown	TITLE.—The Song of the Three Holy Children
 S3Y	S3Y-0002	310	1	hebrew-replaced	TITLE.—The Song of the Three Holy Children
 S3Y	S3Y-0003	310	1:2	garbled-text	Then Azarias stood up and prayed.
 S3Y	S3Y-0004	310	1:3	verse-recovered:8→3 (order)	Blessed art thou, O Lord God of our fathers.] A common formula of Jewish prayer. Cf. 1 Chr
-S3Y	S3Y-0005	310	1:3	hebrew-replaced	thy name is aorthy to be praised.
 S3Y	S3Y-0005	310	1:3	garbled-reference	thy name is aorthy to be praised.
 S3Y	S3Y-0005	310	1:3	garbled-text	thy name is aorthy to be praised.
 S3Y	S3Y-0006	311	1:4	garbled-reference	For thou art righteous in all the things.
@@ -1065,14 +1007,12 @@ S3Y	S3Y-0019	312	1:12	uncertain-word	Sor thy beloved Abrabam’s sake.
 S3Y	S3Y-0021	313	1:14	greek-replaced	For ave... are become less than any nation.
 S3Y	S3Y-0023	313	1:15	garbled-text	Neither is there at this time.
 S3Y	S3Y-0025	313	1:15	greek-replaced	or place to sacrifice... and to find mercy.
-S3Y	S3Y-0025	313	1:15	hebrew-replaced	or place to sacrifice... and to find mercy.
 S3Y	S3Y-0026	313	1:16	greek-replaced	contrite heart
 S3Y	S3Y-0028	314	1:17	greek-replaced	and grant that ae may avholly go after thee.
 S3Y	S3Y-0029	314	1:17	greek-replaced	they shall not be confounded.
 S3Y	S3Y-0030	314	1:19	greek-replaced	lowingkindness.
 S3Y	S3Y-0031	314	1:20	lemma-not-found	thy marvellous avorks.
 S3Y	S3Y-0033	314	1:20	greek-replaced	let all them that do thy servants hurt be ashamed.
-S3Y	S3Y-0033	314	1:20	hebrew-replaced	let all them that do thy servants hurt be ashamed.
 S3Y	S3Y-0033	314	1:20	garbled-text	let all them that do thy servants hurt be ashamed.
 S3Y	S3Y-0036	315	1:22	greek-replaced	thou art Lord, the only Ged.
 S3Y	S3Y-0036	315	1:22	uncertain-word	thou art Lord, the only Ged.
@@ -1087,14 +1027,12 @@ S3Y	S3Y-0042	315	1:26	hebrew-replaced	came doavn into... together avith.
 S3Y	S3Y-0042	315	1:26	lemma-not-found	came doavn into... together avith.
 S3Y	S3Y-0044	315	1:26	lemma-not-found	tie
 S3Y	S3Y-0045	315	1:27	uncertain-word	a moist alg aind.
-S3Y	S3Y-0047	316	1:29	hebrew-replaced	exalted above all.
 S3Y	S3Y-0047	316	1:29	garbled-reference	exalted above all.
 S3Y	S3Y-0049	316	1:31	garbled-reference	the temple of thine holy glory.
 S3Y	S3Y-0050	316	1:32	verse-recovered:82→32 (range)	For “depths” ([Greek] MIN; so the Syriac texts) see Ps. xxxiii. 7; Ixxvii. 16. In classica
 S3Y	S3Y-0050	316	1:32	greek-replaced	For “depths” ([Greek] MIN; so the Syriac texts) see Ps. xxxiii. 7; Ixxvii. 16. In classica
 S3Y	S3Y-0056	316	1:36	verse-recovered:86→36 (range)	O ye heavens
 S3Y	S3Y-0059	317	1:39	greek-replaced	O all ye powers of the Lord.
-S3Y	S3Y-0059	317	1:39	hebrew-replaced	O all ye powers of the Lord.
 S3Y	S3Y-0061	318	1:41	hebrew-replaced	O ye stars.
 S3Y	S3Y-0062	318	1:43	verse-recovered:45→43 (order)	avinter and summer.
 S3Y	S3Y-0062	318	1:43	garbled-reference	avinter and summer.
@@ -1103,7 +1041,6 @@ S3Y	S3Y-0062	318	1:43	lemma-in-neighbour:1:45	avinter and summer.
 S3Y	S3Y-0064	318	1:46	greek-replaced	deavs and storms of snow.
 S3Y	S3Y-0064	318	1:46	garbled-reference	deavs and storms of snow.
 S3Y	S3Y-0070	320	1:53	hebrew-replaced	O ye mountains and little hills.
-S3Y	S3Y-0072	320	1:55	hebrew-replaced	O ye fountains.
 S3Y	S3Y-0074	320	1:57	hebrew-replaced	O ye awhales, and all that move in the avaters.] κήτη, Old Lat. and Vulg. cete, denotes th
 S3Y	S3Y-0075	320	1:58	hebrew-replaced	O all ye foals of the air.
 S3Y	S3Y-0076	321	1:59	hebrew-replaced	beasts and cattle.
@@ -1118,12 +1055,10 @@ S3Y	S3Y-0086	322	1:66	verse-rekeyed:67→66	delivered us out of the midst.
 S3Y	S3Y-0087	322	1:66	verse-rekeyed:67→66	even out of the midst of the fire.
 S3Y	S3Y-intro	305		intro:uncertain	! Apud Dr. Aug. Wiinsche’s © Bibliotheca Rabbinica.’ order to fulfil that which is written
 S3Y	S3Y-intro	306		intro:uncertain	Sanhedrin, 93 A (referred to in the Introd. to Susanna), makes Nebuchadnezzar reply to his
-S3Y	S3Y-intro	308		intro:hebrew-replaced	? ¢Einleit. ind. Apokr. Schr.,’ p. 419; ¢Einleit ind." A. T.,’ iv, 530. mind, might just a
 S3Y		315		possible-dropped-line	τὶς, 1s properly “ vine-twigs:” cf. Thucyd. vii.
 S3Y		315		possible-kjv-text-in-notes	27. a moist alg aind.] Lit., ¥
 S3Y		316	1	verse-number-out-of-range:382, 33	382, 33. Fritzsche transposes these two verses, after LXX., Syr. H., Vulg.
 SUS	SUS-0001	332	1	chapter-level	Verses 1-5a belong to Theodotion, and Cod. Chisian. and Syr. H. have marked them as. added
-SUS	SUS-0002	332	1:1	hebrew-replaced	Joacim.
 SUS	SUS-0006	332	1:4	greek-replaced	a great rich man.
 SUS	SUS-0006	332	1:4	hebrew-replaced	a great rich man.
 SUS	SUS-0008	333	1:4	garbled-reference	resorted.
@@ -1167,16 +1102,17 @@ SUS	SUS-0072	342	1:57	lemma-not-found	paramours
 SUS	SUS-0077	342	1:62	garbled-reference	Thus the innocent blood.
 SUS	SUS-0078	343	1:63	greek-replaced	dishonesty.
 SUS	SUS-0078	343	1:63	hebrew-replaced	dishonesty.
+SUS	SUS-0078	343	1:63	garbled-text	dishonesty.
 SUS	SUS-intro	323		intro:greek-replaced	T= piece is not so intimately connected with the canonical Book of Daniel as the preceding
 SUS	SUS-intro	323		intro:greek-replaced,hebrew-replaced,garbled-text	! ¢ Africani ad Orig. Epist.” p. 10, apud Migne, xi. col. 44. Solomon as related in 1 King
 SUS	SUS-intro	324		intro:hebrew-replaced	D2", “‘he will not forgive thee.” MN, ‘“palm,” tke Babylonian tree par excellence; [Hebrew
 SUS	SUS-intro	325		intro:garbled-text	For many centuries the matter lay where Africanus and Origen had left it. After the Reform
 SUS	SUS-intro	325		intro:greek-replaced	What else Origen heard about these Elders may be given in hisown words: Kai ἕτερον δὲ 0100
 SUS	SUS-intro	326		intro:greek-replaced,garbled-text	ἡμερῶν κακῶν (7. 52), and the second with [Greek]. (2. 57). St. Jerome also was acquainted
-SUS	SUS-intro	326		intro:hebrew-replaced,uncertain	The same story occurs in the Talmud Babli Sankedrin 93 A, where the same passage of Jeremi
+SUS	SUS-intro	326		intro:hebrew-replaced,uncertain,garbled-text	The same story occurs in the Talmud Babli Sankedrin 93 A, where the same passage of Jeremi
 SUS	SUS-intro	326		intro:hebrew-replaced,garbled-text	“By doing what? by going to Nebuchadnezzar’s daug/ter. Ahab said to her, Thus saith the Lo
 SUS	SUS-intro	327		intro:hebrew-replaced	In the Pesigfe again (Ed. Buber), No. 25, p. 164 f., the story is further modified:—WDE NA
-SUS	SUS-intro	328		intro:hebrew-replaced,uncertain	We have now to consider the intervention of Daniel, and his examination of the two false w
+SUS	SUS-intro	328		intro:hebrew-replaced,uncertain,garbled-text	We have now to consider the intervention of Daniel, and his examination of the two false w
 SUS	SUS-intro	329		intro:greek-replaced	And here we may add another remarkable coincidence. Simon ben Shetach, the well-known Pres
 SUS		332		possible-kjv-text-in-notes	Jjoining.] Joining” is γειτνιῶν, ¢ neighbour-
 SUS		334	1	verse-number-out-of-range:138	138. And the one said.] Something seems to have fallen out of the text. Syr. W,.
@@ -1185,9 +1121,9 @@ BEL	BEL-0002	351	1	verse-unknown	lions’ den.
 BEL	BEL-0004	351	1:2	greek-replaced	And Daniel conversed «vith the king.
 BEL	BEL-0006	351	1:3	hebrew-replaced	Bel
 BEL	BEL-0007	352	1:3	greek-replaced	there avere spent upon him every day.
-BEL	BEL-0007	352	1:3	hebrew-replaced	there avere spent upon him every day.
 BEL	BEL-0007	352	1:3	uncertain-word	there avere spent upon him every day.
 BEL	BEL-0007	352	1:3	garbled-reference	there avere spent upon him every day.
+BEL	BEL-0007	352	1:3	garbled-text	there avere spent upon him every day.
 BEL	BEL-0009	352	1:4	hebrew-replaced	Daniel avorshipped.
 BEL	BEL-0010	352	1:5	uncertain-word	Who answered and said, {oc.
 BEL	BEL-0012	353	1:5	greek-replaced	hath sovereignty over all flesh.
@@ -1200,7 +1136,6 @@ BEL	BEL-0015	353	1:7	garbled-reference	be not deceived.
 BEL	BEL-0017	353	1:8	greek-replaced	Iyeiiellime not
 BEL	BEL-0017	353	1:8	garbled-reference	Iyeiiellime not
 BEL	BEL-0017	353	1:8	lemma-not-found	Iyeiiellime not
-BEL	BEL-0018	353	1:8	hebrew-replaced	expences.
 BEL	BEL-0019	353	1:10	greek-replaced	Noav the priests of Bel
 BEL	BEL-0019	353	1:10	garbled-reference	Noav the priests of Bel
 BEL	BEL-0020	354	1:11	lemma-not-found	ave go out.
@@ -1224,7 +1159,7 @@ BEL	BEL-0051	359	1:34	greek-replaced	the angel of the Lord.
 BEL	BEL-0052	359	1:36	verse-recovered:86→36 (range)	through the vebemency of his spirit.
 BEL	BEL-0054	359	1:39	greek-replaced	set...again.
 BEL	BEL-0055	359	1:40	greek-replaced	LXX.: “But the king went forth afterthese things, bewailing Daniel, and having stooped dow
-BEL	BEL-intro	344		intro:hebrew-replaced	12) Dp [Hebrew] written, Bel boweth down, Nebo stoopeth.”—San/edr. 63 B, 1. 30..
+BEL	BEL-intro	344		intro:hebrew-replaced	12) Dp דשריא [Hebrew] בל written, Bel boweth down, Nebo stoopeth.”—San/edr. 63 B, 1. 30..
 BEL	BEL-intro	344		intro:possible-footnote-in-text	3 Midrashic literature supplies evidence that the stories of Bel and the Dragon existed in
 BEL	BEL-intro	345		intro:uncertain	The Midrash Béréshith Rabbak, § 68, contains the following reference to the story of the D
 BEL	BEL-intro	346		intro:garbled-text	It is natural to ask whether the cuneiform inscriptions contribute anything to the elucida
@@ -1252,12 +1187,10 @@ MAN	MAN-0011	367	1:6	verse-from-phrase	but thy merciful promise
 MAN	MAN-0011	367	1:6	garbled-reference	but thy merciful promise
 MAN	MAN-0012	367	1:6	verse-from-phrase	unmeasurable and unsearchable.
 MAN	MAN-0013	367	1:7	verse-from-phrase	Jor thou art the most high Lord
-MAN	MAN-0013	367	1:7	hebrew-replaced	Jor thou art the most high Lord
 MAN	MAN-0014	367	1:7	verse-from-phrase	of great compassion.
 MAN	MAN-0015	367	1:7	verse-from-phrase	and repentest of the evils of men.
 MAN	MAN-0015	367	1:7	greek-replaced	and repentest of the evils of men.
 MAN	MAN-0016	368	1:8	verse-from-phrase	Thou therefore.
-MAN	MAN-0016	368	1:8	hebrew-replaced	Thou therefore.
 MAN	MAN-0017	368	1:8	verse-from-phrase	unto me.
 MAN	MAN-0018	368	1:8	verse-from-phrase	that am a sinner.
 MAN	MAN-0019	368	1:9	verse-from-phrase	Jor I have sinned.
@@ -1287,7 +1220,6 @@ MAN	MAN-0030	370	1:13	lemma-not-found	and (Cod. III. omits) destroy me not avith
 MAN	MAN-0031	370	1:13	verse-from-phrase	neither condemn me into.
 MAN	MAN-0031	370	1:13	uncertain-word	neither condemn me into.
 MAN	MAN-0032	370	1:13	verse-from-phrase	For thou art the God.
-MAN	MAN-0032	370	1:13	hebrew-replaced	For thou art the God.
 MAN	MAN-0033	370	1:14	verse-from-phrase	and in me thou wilt shew.
 MAN	MAN-0034	371	1:14	verse-from-phrase	goodness.
 MAN	MAN-0035	371	1:14	verse-from-phrase	thy great mercy.
@@ -1579,12 +1511,11 @@ MAN		368		possible-kjv-text-in-notes	because of. Gen. xxxvi. 7, 3p! : see note o
 1MA	1MA-intro	374		intro:greek-replaced	The work, as we have it, is written in Hellenistic Greek, like the Septuagint and the New 
 1MA	1MA-intro	374		intro:garbled-text	Serious attempts to impugn the authenticity of the history contained in the First Book of 
 1MA	1MA-intro	377		intro:possible-footnote-in-text	1 Tt is impossible fully to exhibit the evidence on which our impression rests, but the fo
-1MA	1MA-intro	377		intro:hebrew-replaced	Ch. i. 1. καὶ ἐγένετο, as an opening phrase, corresponds to the Heb. [Hebrew]) (Judg. i. 1
 1MA	1MA-intro	377		intro:greek-replaced,hebrew-replaced	[Greek] literally renders 22 o7 ᾿Ἐγένοντο εἰς φόρον literally renders Ch. i 4. DIY [Hebrew
 1MA	1MA-intro	377		intro:hebrew-replaced	Ch. i. 12. Διαθέσθαι διαθήκην literally renders [Hebrew]. Κύκλῳ (ἡμῶν) literally renders 2
 1MA	1MA-intro	377		intro:greek-replaced	Ch. 1.16. Ket ἐπράθησαν TOU ποιῆσαι τὸ πονηρόν literally renders 37 [Greek] Mam (2 Kings x
 1MA	1MA-intro	377		intro:greek-replaced,uncertain	Ch. 1. 10. καὶ ἔπεσον τραυματίαι πολλοί literally renders D'27 ohn ΣΕ ᾿Απὸ προσώπου αὐτοῦ 
-1MA	1MA-intro	377		intro:hebrew-replaced	Ch. i. 30. Μετὰ δύο ἔτη ἡμερῶν literally renders [Hebrew] literally renders [Hebrew] Ch. 1
+1MA	1MA-intro	377		intro:hebrew-replaced	Ch. i. 30. Μετὰ δύο ἔτη ἡμερῶν literally renders מקץ [Hebrew] ימים. [Hebrew] literally ren
 1MA	1MA-intro	379		intro:garbled-text	3 See the remarks of Grimm (‘Einleitung,’ § 6, p. xxiil.), “Da der Berichterstatter unter 
 1MA	1MA-intro	381		intro:possible-footnote-in-text	1 Westcott in the ¢Dictionary of the Bible,’ vol. ii. p. 174.
 1MA	1MA-intro	373		intro:drop-cap-restored:HE→THE	

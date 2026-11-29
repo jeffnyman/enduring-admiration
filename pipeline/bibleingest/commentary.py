@@ -571,8 +571,14 @@ def church_fathers(tar_bytes: bytes, allowlist: list[tuple[str, str, int, str]],
 _MARKER = re.compile(r"\[(Greek|Hebrew|\?)\]")
 
 
+_HEB_RUN = re.compile(r"[\u05d0-\u05ea]+(?: [\u05d0-\u05ea]+)*")
+
+
 def _wace_para(text: str) -> str:
-    return _MARKER.sub(lambda m: f'<span class="note">[{m[1]}]</span>', esc(text))
+    """A paragraph of Wace: escaped, the [Greek]/[Hebrew] markers in note style, and Hebrew (a run
+    of Hebrew words) in a span of its own, set in the Hebrew font and isolated for direction."""
+    s = _MARKER.sub(lambda m: f'<span class="note">[{m[1]}]</span>', esc(text))
+    return _HEB_RUN.sub(lambda m: f'<span class="heb">{m[0]}</span>', s)
 
 
 def apply_wace_corrections(data: dict, rows: list[tuple[str, str, str, str]]) -> int:

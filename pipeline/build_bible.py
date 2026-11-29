@@ -973,13 +973,14 @@ def load_commentaries(con, data, report):
 
 WACE_VOLUMES = (
     ("vol1", "holybibleaccordi01waceuoft", "OCR of the University of Toronto scan, parsed by pipeline/curate_wace.py",
-     "hocr.leaves", "Text from the University of Toronto scan on archive.org by OCR, cleaned by this project's "
-     "pipeline; it may contain errors, and [Greek]/[Hebrew] mark words the scan didn't capture."),
-    ("vol2", "holybibleaccordi02waceuoft", "this project's OCR (Tesseract, English and Greek; pipeline/ocr_wace.py) "
+     "hocr.leaves", "Text from the University of Toronto scan on archive.org by OCR (the Hebrew by this project's "
+     "OCR, pipeline/ocr_wace.py), cleaned by this project's pipeline; it may contain errors, Hebrew is shown "
+     "without vowel points, and [Greek]/[Hebrew] mark words the scan didn't capture."),
+    ("vol2", "holybibleaccordi02waceuoft", "this project's OCR (Tesseract, English, Greek and Hebrew; pipeline/ocr_wace.py) "
      "of the University of Toronto scan, parsed by pipeline/curate_wace.py",
      "tess.leaves", "Text read from the University of Toronto scan on archive.org by this project's OCR "
-     "(pipeline/ocr_wace.py) and cleaned by its pipeline; it may contain errors, and [Greek]/[Hebrew] mark "
-     "words that couldn't be read."),
+     "(pipeline/ocr_wace.py) and cleaned by its pipeline; it may contain errors, Hebrew is shown without "
+     "vowel points, and [Greek]/[Hebrew] mark words that couldn't be read."),
 )
 
 
@@ -1620,6 +1621,8 @@ def verify(con, report):
                ON e.id = r.entry_id WHERE e.commentary_id = 'wace' AND e.title = 'On the Prologue'""")[0]
     check(pro[0] >= 5 and pro[1] == pro[2] == S.canon_verse_id("SIR", 1, 1),
           f"Wace's notes on Sirach's Prologue sit on Sirach 1:1 ({pro[0]} notes)")
+    wheb = q("""SELECT COUNT(*) FROM commentary_entry WHERE commentary_id = 'wace' AND body LIKE '%<span class="heb">%'""")[0][0]
+    check(wheb >= 150, f"Wace notes with Hebrew read from the page images: {wheb}")
     say(f"- (info) unfoldingWord notes marked as translation technique (hidden by default): "
         f"{q('SELECT COUNT(*) FROM commentary_entry WHERE minor = 1')[0][0]}")
 
