@@ -13,7 +13,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="flex min-h-full flex-col bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
+      {/* browser extensions (e.g. Grammarly) add attributes to <body> before React loads; this ignores
+          attribute differences on this one element only, not in the page inside it */}
+      <body
+        className="flex min-h-full flex-col bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100"
+        suppressHydrationWarning
+      >
         <header className="sticky top-0 z-20 border-b border-stone-200 bg-stone-50/90 backdrop-blur dark:border-stone-800 dark:bg-stone-950/90">
           <nav className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-2 text-sm">
             <Link href="/read/GEN/1" className="font-semibold tracking-tight">
