@@ -51,7 +51,7 @@ For why these Hebrew and Greek editions were chosen, what each is good and weak 
 - **The Church Fathers.** About 21,700 excerpts from 73 Fathers (Chrysostom, Augustine, Basil and others) in Schaff's public-domain *Ante-Nicene* and *Nicene and Post-Nicene Fathers*. They come from the HistoricalChristianFaith Commentaries-Database, keeping only excerpts whose words match Schaff's text (`pipeline/curate_fathers.py`).
 - **Matthew Henry.** *Commentary on the Whole Bible* (1706–21), the classic devotional commentary (public domain, CrossWire module).
 - **Adam Clarke.** *Commentary and Critical Notes* (1810–26), a Methodist scholar's verse-by-verse commentary (public domain, CrossWire module).
-- **Wace (Apocrypha).** *The Holy Bible ... Apocrypha* (the "Speaker's Commentary", 1888), volume 1: 1–2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom. Made from the archive.org scan's OCR by `pipeline/curate_wace.py` (output committed in `pipeline/wace/`, with a review list of doubtful places).
+- **Wace (Apocrypha).** *The Holy Bible ... Apocrypha* (the "Speaker's Commentary", 1888), volume 1 (1–2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom) and Sirach from volume 2. Volume 1 is made from the archive.org scan's OCR; volume 2's OCR has no Greek, so its page images are read again with Tesseract (English and Ancient Greek) by `pipeline/ocr_wace.py`. Both are parsed by `pipeline/curate_wace.py` (output committed in `pipeline/wace/`, with a review list of doubtful places).
 - **Catena Aurea.** Thomas Aquinas's chain of comments from the Church Fathers on the four Gospels, in the English translation made under J. H. Newman (1841–45; public domain).
 - **Keil & Delitzsch.** C. F. Keil and F. Delitzsch's 19th-century commentary on the Hebrew text of the Old Testament (public domain; transcription from Wikisource via CrossWire).
 
@@ -112,7 +112,7 @@ The smoke test drives Chrome (or `CHROME_PATH`, or a Playwright-managed Chromium
 | `pipeline/build_bible.py` | Full build + verification report |
 | `pipeline/bibleingest/` | Parsers: USFM, MorphHB, Swete TEI, TAGNT, lexicons, TVTMS versification |
 | `pipeline/curate_fathers.py`, `pipeline/fathers_allowlist.tsv` | Chooses the Church Fathers excerpts (only those whose words match Schaff's translation); the build loads only the listed ones |
-| `pipeline/curate_wace.py`, `pipeline/wace/` | Parses Wace's Apocrypha commentary from the scan's OCR; the output, a review list and metrics are committed, and the build reads only the output |
+| `pipeline/curate_wace.py`, `pipeline/ocr_wace.py`, `pipeline/wace/` | Parses Wace's Apocrypha commentary from the scans' OCR (volume 2's made by `ocr_wace.py` with Tesseract); the output, a review list, metrics and hand corrections are committed, and the build reads only the output and corrections |
 | `pipeline/slim_db.py` | Makes the smaller release copy of `bible.db` (checked before use) |
 | `pipeline/versification_overrides.tsv` | Documented numbering fixes TVTMS doesn't cover (each checked at build time) |
 | `web/` | Next.js reader (App Router, built-in node:sqlite, read-only) |

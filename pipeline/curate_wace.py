@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
-"""curate_wace.py: Wace (ed.), *The Holy Bible ... Apocrypha* vol. 1 (London: Murray, 1888;
-the "Speaker's Commentary") -> verse-keyed commentary JSON for 1ES, 2ES, TOB, JDT, ESG, WIS.
+"""curate_wace.py: Wace (ed.), *The Holy Bible ... Apocrypha* (London: Murray, 1888; the
+"Speaker's Commentary") -> verse-keyed commentary JSON: vol. 1 for 1ES, 2ES, TOB, JDT, ESG, WIS;
+vol. 2 (--volume 2) for SIR.
 
-Source: University of Toronto scan on archive.org, `holybibleaccordi01waceuoft` (NOT_IN_COPYRIGHT).
-Only the hOCR byte range for the six books is downloaded (via the item's hOCR page index).
+Source: University of Toronto scans on archive.org, `holybibleaccordi01waceuoft` and
+`holybibleaccordi02waceuoft` (NOT_IN_COPYRIGHT). Volume 1: only the hOCR byte range for the six
+books is downloaded (via the item's hOCR page index). Volume 2: archive.org's OCR of it has no
+Greek, so it is read from the OCR made by pipeline/ocr_wace.py (Tesseract), pinned below; its
+lines are told apart (KJV text or notes) by line pitch, since Tesseract's x_size is noisy.
 
-usage: .venv/bin/python -I pipeline/curate_wace.py
-         (defaults: --cache data/cache/wace, --out pipeline/wace/wace_vol1.json, --review
-          pipeline/wace/review_vol1.tsv, --metrics pipeline/wace/metrics_vol1.json)
+usage: .venv/bin/python -I pipeline/curate_wace.py [--volume 2]
+         (defaults: --cache data/cache/wace, --out pipeline/wace/wace_volN.json, --review
+          pipeline/wace/review_volN.tsv, --metrics pipeline/wace/metrics_volN.json)
 
 The output is committed; the build (build_bible.py) only reads it. Re-run this only to change the
 parsing, and review the diff. pipeline/wace/review_vol1.tsv lists every place a person should
-check against the page images (OCR damage, [Greek]/[Hebrew] markers, uncertain verse keys).
+check against the page images (OCR damage, [Greek]/[Hebrew] markers, uncertain verse keys);
+likewise review_vol2.tsv.
 
 Deterministic: same inputs (verified by sha256) -> byte-identical outputs. Stdlib only.
 Inputs: the downloaded files (pinned sha256 below), the LXX morphology forms used to validate
@@ -49,6 +54,26 @@ PINNED = {
 }
 # archive.org metadata for the full hOCR file (the range is a slice of it)
 HOCR_FULL = {'name': f'{ARCHIVE_ID}_hocr.html', 'bytes': 70794056, 'sha1': '573dc0d7991dd4dd7c19877ab1b40ee05ecc106b'}
+OCR = 'archive'                    # 'archive': archive.org's hOCR; 'tesseract': pipeline/ocr_wace.py
+PAGE_OFFSET = (-60, -40, -52)      # printed page - leaf: plausible range, default
+
+# Volume 2 (--volume 2). archive.org's OCR of it has no Greek, so it is read from the OCR made by
+# pipeline/ocr_wace.py (Tesseract, English + Ancient Greek), pinned here.
+VOLUME2 = {
+    'archive_id': 'holybibleaccordi02waceuoft',
+    'books': [
+        {'book': 'SIR', 'notes_page': 37, 'title': 'Ecclesiasticus', 'contributor': 'A. Edersheim', 'usfm': '46-SIReng-kjv.usfm', 'leaves': (11, 279),
+         # the notes open with the translator's Prologue, which the KJV prints before 1:1 unnumbered
+         'prologue': True,
+         # the KJV's other preface, "A Prologue made by an uncertain Author", is printed in brackets
+         # in small type above the notes, where the layout takes it for one
+         'drop': [(r'^\W{0,3}\S{0,2}\s?Prologue made by an uncertain Author', 'the KJV preface "A Prologue made by an uncertain Author"')]},
+    ],
+    'leaves': (11, 279),
+    'page_offset': (-45, -5, -10),
+    'work': "The Holy Bible according to the Authorized Version (A.D. 1611) ... Apocrypha, ed. Henry Wace, vol. 2 (London: John Murray, 1888)",
+    'pinned': {'holybibleaccordi02waceuoft_tess.leaves11-279.hocr': 'c5839938d4e4685f9d368f89d962e406c1ab4285008fc0d7f1052f79738fc95f'},
+}
 
 
 # ============================================================================ download / verify
@@ -112,8 +137,12 @@ class HocrParser(HTMLParser):
             self.pages[-1]['pars'] += 1
             self.par = {'id': self.pages[-1]['pars'], 'lang': a.get('lang')}
         elif cls in ('ocr_line', 'ocr_header', 'ocr_caption', 'ocr_textfloat'):
-            self.pages[-1]['lines'].append({'cls': cls, 'bbox': _bbox(t), 'xsize': _prop(t, 'x_size') or 0,
-                                            'par': self.par['id'] if self.par else 0, 'words': []})
+            bb = _bbox(t)
+            line = {'cls': cls, 'bbox': bb, 'xsize': _prop(t, 'x_size') or 0, 'par': self.par['id'] if self.par else 0, 'words': []}
+            m = re.search(r'baseline ([-\d.]+) ([-\d.]+)', t)
+            if m and bb:
+                line['base'] = bb[3] + float(m.group(2))
+            self.pages[-1]['lines'].append(line)
         elif cls == 'ocrx_word':
             self.word = {'bbox': _bbox(t), 'conf': _prop(t, 'x_wconf', int), 'text': ''}
 
@@ -166,7 +195,7 @@ def load_kjv(zip_path):
 
 # ============================================================================ layout
 
-HEAD_RE = re.compile(r'(INTRO|ESDRAS|TOBIT|TOB|JUDITH|ESTHER|WISDOM|SOLOMON|ADDITION|\[?v\.|^\[?[vνV]+\.?\s*[\dIl]|\b\d{1,3}\b)', re.I)
+HEAD_RE = re.compile(r'(INTRO|ESDRAS|TOBIT|TOB|JUDITH|ESTHER|WISDOM|SOLOMON|ADDITION|ECCLESIAS|\[?v\.|^\[?[vνV]+\.?\s*[\dIl]|\b\d{1,3}\b)', re.I)
 CHAP_RE = re.compile(r'^\s*(CHAP[A-Z ]*\b|CHAPTER)')
 SIG_RE = re.compile(r'^\s*A\s?poc\.?\s*[-—–]', re.I)      # printer's signature at the page foot
 KJV_H = 48.5        # KJV text x_size ~50-58 px; notes ~42-46
@@ -213,14 +242,89 @@ def columns(pg):
     return cols, [pg['lines'][i] for i in sorted(heads)]
 
 
+KJV_PITCH = (54, 61)   # Tesseract: KJV baselines 56-58 px apart; notes 44-49, 61-70 between paragraphs
+
+
+def pitch_labels(col, lab):
+    """Tesseract pages (volume 2). Tesseract's x_size is too noisy to tell the KJV type from the
+    notes in running text (KJV 45-57, notes 37-46), but the line pitch is exact: KJV baselines are
+    56-58 px apart, the notes' 44-49. KJV lines are found as chains of full-width lines KJV_PITCH
+    apart (marginal references sit between them), as a short block in the larger type at the head
+    of the column, and as the chapter heading (set larger than the notes' own headings) with its
+    summary."""
+    n = len(col)
+    base = [l.get('base', l['bbox'][3]) for l in col]
+    wide = [i for i in range(n) if col[i]['bbox'][2] - col[i]['bbox'][0] >= 300 and not SIG_RE.search(col[i]['text'])]
+    k = 0
+    while k < len(wide):
+        m = k
+        while m + 1 < len(wide) and KJV_PITCH[0] <= base[wide[m + 1]] - base[wide[m]] <= KJV_PITCH[1]:
+            m += 1
+        if m > k and (m - k >= 2 or min(col[wide[x]]['xsize'] for x in range(k, m + 1)) >= 47):
+            for i in range(wide[k], wide[m] + 1):
+                lab[i] = True
+        k = m + 1
+    # a short KJV block at the head of the column (one to three lines, no chain to follow): the
+    # lines above the first wide gap, if set in the larger type
+    top = next((k for k in range(len(wide) - 1) if base[wide[k + 1]] - base[wide[k]] > 90), None)
+    if top is not None and st.median([col[wide[k]]['xsize'] for k in range(top + 1)]) >= 48:
+        for i in range(wide[top] + 1):
+            lab[i] = True if lab[i] is None else lab[i]
+
+    def heading_and_summary(i):
+        """the heading, then the chapter summary below it: small type set tighter than the notes
+        (42-44 px against 46-47), at most six lines; specks and marginal scraps are passed over"""
+        lab[i] = True
+        last, count = base[i], 0
+        for j in range(i + 1, n):
+            if col[j]['bbox'][2] - col[j]['bbox'][0] < 300:
+                continue
+            if base[j] - last > (80 if count == 0 else 44.5) or count == 6 or lab[j] is not None:
+                break
+            lab[j] = True
+            last, count = base[j], count + 1
+
+    def summary_follows(i):         # "1 Of the slothful man, 3 and ...": a verse number, no full stop
+        j = next((j for j in range(i + 1, n) if col[j]['bbox'][2] - col[j]['bbox'][0] >= 300), None)
+        return j is not None and base[j] - base[i] < 80 and bool(re.match(r'^[1Il|]\s+[A-Za-z]', col[j]['text']))
+
+    for i in range(n):              # the KJV's chapter heading: x_size 47-55, the notes' 40-46
+        if CHAP_RE.match(col[i]['text']) and lab[i] is None and \
+                (col[i]['xsize'] >= 50 or (col[i]['xsize'] >= 46.5 and summary_follows(i))):
+            heading_and_summary(i)
+    for i in range(n):              # ... or just above the KJV text
+        if lab[i] is None and CHAP_RE.match(col[i]['text']):
+            nxt = next((j for j in range(i + 1, n) if lab[j] is not None), None)
+            if nxt is not None and lab[nxt] and base[nxt] - base[i] < 500 and nxt - i <= 8:
+                for j in range(i, nxt):
+                    lab[j] = True
+    for i in range(n):
+        if lab[i] is None:
+            lab[i] = False
+
+
+def neighbour_pitch(col):
+    """baseline distance from each line to the previous and next full-width line of its column"""
+    base = [l.get('base', l['bbox'][3]) for l in col]
+    wide = [i for i in range(len(col)) if col[i]['bbox'][2] - col[i]['bbox'][0] >= 300]
+    out = []
+    for i in range(len(col)):
+        p = max((j for j in wide if j < i), default=None)
+        q = min((j for j in wide if j > i), default=None)
+        out.append((base[i] - base[p] if p is not None else None, base[q] - base[i] if q is not None else None))
+    return out
+
+
 def kjv_labels(col):
     """True = line belongs to the KJV text block (larger type, wider line pitch), its chapter
     heading/summary or marginal references; False = commentary."""
     n = len(col)
     lab = [None] * n
     full = [i for i, l in enumerate(col) if l['bbox'][2] - l['bbox'][0] >= 380]
+    if OCR == 'tesseract':
+        pitch_labels(col, lab)
     for i, l in enumerate(col):
-        if CHAP_RE.match(l['text']):
+        if CHAP_RE.match(l['text']) and lab[i] is None:
             lab[i] = l['xsize'] >= KJV_H
     for k, i in enumerate(full):
         l = col[i]
@@ -294,9 +398,9 @@ def page_numbers(pages):
         c = collections.Counter()
         for leaf in range(pg['leaf'] - 6, pg['leaf'] + 7):
             for off in found.get(leaf, []):
-                if -60 <= off <= -40:
+                if PAGE_OFFSET[0] <= off <= PAGE_OFFSET[1]:
                     c[off] += 1
-        off = sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[0][0] if c else -52
+        off = sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[0][0] if c else PAGE_OFFSET[2]
         out[pg['leaf']] = pg['leaf'] + off
     return out
 
@@ -347,9 +451,14 @@ def layout(pages, notes_from, diag):
             if kind == 'notes':
                 body = [l for l, k in zip(col, lab) if not k]
                 diag['kjv_lines'] += sum(lab)
-                for l, k in zip(col, lab):
+                npitch = neighbour_pitch(col) if OCR == 'tesseract' else None
+                for li, (l, k) in enumerate(zip(col, lab)):
                     w = l['bbox'][2] - l['bbox'][0]
-                    if k and l['xsize'] < 45 and w >= 600 and re.search(r'[a-z]{3}', l['text']) and not CHAP_RE.match(l['text']) \
+                    if OCR == 'tesseract':
+                        # a KJV line set at the notes' pitch on both sides
+                        if k and w >= 600 and all(d is not None and 44.5 <= d <= 50 for d in npitch[li]) and not CHAP_RE.match(l['text']):
+                            diag['maybe_dropped'].append((pg['leaf'], l['text']))
+                    elif k and l['xsize'] < 45 and w >= 600 and re.search(r'[a-z]{3}', l['text']) and not CHAP_RE.match(l['text']) \
                             and not re.search(r'\w(eth|doth|est)\b|(^|\s)[\dil]{1,2} [A-Za-z]', l['text']):
                         diag['maybe_dropped'].append((pg['leaf'], l['text']))
             else:
@@ -368,6 +477,7 @@ def layout(pages, notes_from, diag):
                 continue
             left = st.median([l['bbox'][0] for l in body])
             right = st.median([l['bbox'][2] for l in body])
+            npitch = dict(zip(map(id, col), neighbour_pitch(col))) if OCR == 'tesseract' else {}
             for l in body:
                 b = l['bbox']
                 letters = sum(c.isalpha() for c in l['text'])
@@ -375,7 +485,9 @@ def layout(pages, notes_from, diag):
                 if b[0] > right - 60 or b[2] < left + 60 or rule_line or (b[2] - b[0] < 140 and not re.search(r'[A-Za-z]{3}', l['text'])):
                     diag['margin_lines'] += 1
                     continue
-                if kind == 'notes' and l['xsize'] >= 49 and b[2] - b[0] >= 500:
+                if kind == 'notes' and b[2] - b[0] >= 500 and (
+                        all(d is None or KJV_PITCH[0] <= d <= KJV_PITCH[1] for d in npitch[id(l)]) and any(npitch[id(l)]) if OCR == 'tesseract'
+                        else l['xsize'] >= 49):
                     diag['maybe_kjv_leak'].append((pg['leaf'], l['text']))
                 band = sum(1 for y in bands if y <= b[1])
                 spanning = bool(re.match(r'^\s*ADDITI', l['text'])) and b[0] < mid - 80 and b[2] > mid + 80
@@ -391,7 +503,7 @@ def layout(pages, notes_from, diag):
 # ============================================================================ paragraphs
 
 FN_START = re.compile(r'^\s*([\*°¹²³⁴⁵⁶⁷⁸⁹†‡=]|[1-9]\s|[‘\']\s?[A-Z])')
-HEADING = re.compile(r'^\s*(CHAP(?:TER|[A-Z ]{0,5})?(?=[\s.:,;]|$)(?!MAN)|ADDIT[A-Z]+(?:\s+NOTES?)?|EXCURSUS|APPENDIX|[§$]\s*[IVXLl1]+\.?|[IVXL]{1,4}\.\s+(?=[A-Z]))\b')
+HEADING = re.compile(r'^\s*(CHAP(?:TER|[A-Z ]{0,5})?(?=[\s.:,;]|$)(?!MAN)|ADDIT[A-Z]+(?:\s+NOTES?)?|EXCURSUS|APPENDIX|[§$]\s*[IVXLlT1]+\.?|[IVXL]{1,4}\.\s+(?=[A-Z]))\b')
 INDENT = 25
 WORDS = set()
 
@@ -475,12 +587,16 @@ def paragraphs(stream):
             if heading and re.match(r'^\s*([§$]|APPENDIX|EXCURSUS|[IVXL]{1,4}\.\s)', l['text']):
                 letters = [c for c in l['text'] if c.isalpha()]
                 heading = l['indent'] >= 60 or sum(c.isupper() for c in letters) >= 0.4 * len(letters)
-            new = (l['indent'] >= INDENT or heading or (fn and FN_START.match(l['text']) and l['indent'] >= -5)
+            gap = OCR == 'tesseract' and i > 0 and (l['y0'] - g[i - 1]['y0'] > 100     # a wide gap, as after a block set apart
+                                                    or (l['indent'] >= 10 and l['indent'] - g[i - 1]['indent'] >= 30))  # indented past the line above
+            new = (l['indent'] >= INDENT or heading or gap or (fn and FN_START.match(l['text']) and l['indent'] >= -5)
                    or not paras or paras[-1]['heading'] or paras[-1]['fn'] != fn or paras[-1]['kind'] != l['kind'])
             if fn and paras and paras[-1]['fn'] and not FN_START.match(l['text']):
                 new = False
             if new:
                 paras.append({'kind': l['kind'], 'leaf': l['leaf'], 'fn': fn, 'heading': heading, 'lines': []})
+                if gap:
+                    paras[-1]['gap'] = True
             paras[-1]['lines'].append(l)
             if heading:
                 paras[-1]['heading'] = True
@@ -716,7 +832,7 @@ def segment(paras, counts, first_ch, pageno, diag):
             is_new = True
         else:
             lemma, body2 = split_lemma(t)
-            if lemma and p['indent0'] >= INDENT:
+            if lemma and (p['indent0'] >= INDENT or p.get('gap')):
                 body = body2
                 nums = [verse] if (mode == 'notes' and verse) else (list(cur['verses'][:1]) if cur and cur['verses'] else ([verse] if verse else []))
                 is_new = True
@@ -934,7 +1050,7 @@ LOOKALIKE_GREEK = {'pe': 'με', 'pov': 'μου', 'cov': 'σου', 'cou': 'σο�
                    'vids': 'υἱὸς', 'ov': 'οὐ', 'Ta': 'τὰ', 'péya': 'μέγα', 'pou': 'μου', 'ev': 'ἐν'}
 ROMAN_OK = re.compile(r'^(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$')
 CAPS_OK = set('''I A O LXX MS MSS AV RV EV AD BC CHAP CHAPTER NOTE NOTES VERSE VERSES TO OF THE AND ADDITIONAL INTRODUCTION
-TOBIT JUDITH ESDRAS WISDOM ESTHER SOLOMON BOOK BOOKS OT NT II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX
+TOBIT JUDITH ESDRAS WISDOM ESTHER SOLOMON ECCLESIASTICUS SIRACH BOOK BOOKS OT NT II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX
 XXI XXII XXIII XXIV XXV XXX XL L LORD GOD IN ON AT BY IS OR AS BE IT HE WE NO SO UP UK US OUR HIS HER ALL ART ORE'''.split())
 HEB_CONTEXT = re.compile(r'^\(?(Heb|Hebrew|Chald|Chaldee|Aram|Aramaic|Syr|Syriac|Targ|Talm|Rabb|root|word|words|written|reads?|form|Midrash|Megillath)\b', re.I)
 LATIN_FUNC = set('et est in ad quod qui quae que enim sed autem non cum ut ab de ex eum eius ejus sunt esse tibi mihi nos vos sicut super quia illi ille hoc haec me te se'.split())
@@ -1389,6 +1505,19 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
     intro_raw, entries = segment(paras, counts, first_ch, pageno, diag)
     M = Matcher(verses)
     entries = recover(entries, counts, M)
+    review_pre = []
+    for rx, why in cfg.get('drop', []):
+        for e in [e for e in entries if e['paragraphs'] and re.search(rx, e['paragraphs'][0])]:
+            entries.remove(e)
+            review_pre.append([cfg['book'], '', str(e['pages'][0]), '', 'dropped-not-commentary:' + why, e['paragraphs'][0][:90]])
+    if cfg.get('prologue'):
+        # notes before chapter 1's first numbered note are on the Prologue
+        for e in entries:
+            if e['chapter'] != first_ch or e['explicit']:
+                break
+            e['prologue'] = True
+            e['verses'] = []
+            e['flags'] = [f for f in e['flags'] if f not in ('verse-unknown', 'chapter-level')]
 
     # ---- introduction: sections
     intro_raw = repair_intro(intro_raw, diag)
@@ -1413,7 +1542,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
     # ---- notes
     stats = collections.Counter()
     lemma_res = collections.Counter()
-    notes_out, addl_out, review = [], [], []  # review rows
+    notes_out, addl_out, review = [], [], review_pre  # review rows
     ocr = collections.Counter()
     nnote = nadd = 0
     covered = set()
@@ -1463,7 +1592,7 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
         fragment = [ch, e['verses'][0], ch, e['verses'][-1]] if e.get('star') else None
         if vs and vs != list(range(vs[0], vs[-1] + 1)):
             flags.append('verse-list:' + ','.join(map(str, vs)))
-        if e['kind'] == 'chapter-note':
+        if e['kind'] == 'chapter-note' and not e.get('prologue'):
             flags.append('chapter-level')
         # lemma cross-check
         res = None
@@ -1508,6 +1637,9 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
             rec = {'id': oid, 'kjv': kjvref, 'lemma': lemma, 'paragraphs': paras_clean + foot_clean, 'page': page, 'flags': flags}
             if fragment:
                 rec['fragment'] = fragment      # 2 Esdras 7:36*-105* as printed (not in the KJV)
+            if e.get('prologue'):
+                rec['prologue'] = True          # Sirach: on the translator's Prologue (before 1:1)
+                rec['kjv'] = None
             notes_out.append(rec)
         for f in flags:
             if f.startswith(('verse-inherited', 'verse-list', 'lemma-fuzzy')):
@@ -1573,29 +1705,67 @@ def build_book(cfg, pages, pageno, kjv, diag_all):
     return book, metrics, review
 
 
+def use_volume2():
+    global ARCHIVE_ID, IA, BOOKS, LEAF_FIRST, LEAF_LAST, PINNED, OCR, PAGE_OFFSET
+    ARCHIVE_ID = VOLUME2['archive_id']
+    IA = f'https://archive.org/download/{ARCHIVE_ID}/{ARCHIVE_ID}'
+    BOOKS = VOLUME2['books']
+    LEAF_FIRST, LEAF_LAST = VOLUME2['leaves']
+    PINNED = dict(VOLUME2['pinned'], **{k: v for k, v in PINNED.items() if k == 'eng-kjv_usfm.zip'})
+    OCR, PAGE_OFFSET = 'tesseract', VOLUME2['page_offset']
+
+
+def load_tesseract_pages(path):
+    p = HocrParser()
+    p.feed(open(path, encoding='utf-8').read())
+    p.close()
+    for pg in p.pages:
+        for ln in pg['lines']:
+            ln['text'] = ' '.join(w['text'] for w in ln['words'])
+    return [pg for pg in p.pages if LEAF_FIRST <= pg['leaf'] <= LEAF_LAST]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    ap.add_argument('--volume', type=int, choices=(1, 2), default=1)
     ap.add_argument('--cache', default=os.path.join(root, 'data', 'cache', 'wace'))
-    ap.add_argument('--out', default=os.path.join(root, 'pipeline', 'wace', 'wace_vol1.json'))
+    ap.add_argument('--out')
     ap.add_argument('--lxx-morph', default=os.path.join(root, 'data', 'cache', 'qf-lxx-morph'))
     ap.add_argument('--words', default='/usr/share/dict/words')
-    ap.add_argument('--review', default=os.path.join(root, 'pipeline', 'wace', 'review_vol1.tsv'))
-    ap.add_argument('--metrics', default=os.path.join(root, 'pipeline', 'wace', 'metrics_vol1.json'))
-    ap.add_argument('--books', default=','.join(b['book'] for b in BOOKS))
+    ap.add_argument('--review')
+    ap.add_argument('--metrics')
+    ap.add_argument('--books')
     a = ap.parse_args()
+    if a.volume == 2:
+        use_volume2()
+    vol = f'vol{a.volume}'
+    a.out = a.out or os.path.join(root, 'pipeline', 'wace', f'wace_{vol}.json')
+    a.review = a.review or os.path.join(root, 'pipeline', 'wace', f'review_{vol}.tsv')
+    a.metrics = a.metrics or os.path.join(root, 'pipeline', 'wace', f'metrics_{vol}.json')
+    a.books = a.books or ','.join(b['book'] for b in BOOKS)
     os.makedirs(a.cache, exist_ok=True)
     outdir = os.path.dirname(os.path.abspath(a.out))
     review_path = a.review or os.path.join(outdir, 'review.tsv')
     metrics_path = a.metrics or os.path.join(outdir, 'metrics.json')
 
     files = []
-    pi = fetch(IA + '_hocr_pageindex.json.gz', os.path.join(a.cache, f'{ARCHIVE_ID}_hocr_pageindex.json.gz'))
-    files.append(pi)
-    index = json.loads(gzip.decompress(open(os.path.join(a.cache, pi['name']), 'rb').read()))
-    rng = (index[LEAF_FIRST][2], index[LEAF_LAST][3] - 1)
-    hf = fetch(IA + '_hocr.html', os.path.join(a.cache, f'{ARCHIVE_ID}_hocr.leaves{LEAF_FIRST}-{LEAF_LAST}.html'), rng)
-    hf.update({'range': [rng[0], rng[1]], 'slice_of': HOCR_FULL})
+    if OCR == 'archive':
+        pi = fetch(IA + '_hocr_pageindex.json.gz', os.path.join(a.cache, f'{ARCHIVE_ID}_hocr_pageindex.json.gz'))
+        files.append(pi)
+        index = json.loads(gzip.decompress(open(os.path.join(a.cache, pi['name']), 'rb').read()))
+        rng = (index[LEAF_FIRST][2], index[LEAF_LAST][3] - 1)
+        hf = fetch(IA + '_hocr.html', os.path.join(a.cache, f'{ARCHIVE_ID}_hocr.leaves{LEAF_FIRST}-{LEAF_LAST}.html'), rng)
+        hf.update({'range': [rng[0], rng[1]], 'slice_of': HOCR_FULL})
+    else:
+        name = f'{ARCHIVE_ID}_tess.leaves{LEAF_FIRST}-{LEAF_LAST}.hocr'
+        path = os.path.join(a.cache, name)
+        if not os.path.exists(path):
+            raise SystemExit(f'{path} is missing: make it with pipeline/ocr_wace.py')
+        hf = {'name': name, 'bytes': os.path.getsize(path), 'sha256': sha256_file(path),
+              'role': 'OCR of the page images by pipeline/ocr_wace.py (Tesseract, English + Ancient Greek)'}
+        if PINNED.get(name) and PINNED[name] != hf['sha256']:
+            raise SystemExit(f"{name}: sha256 {hf['sha256']} does not match pinned {PINNED[name]}")
     files.append(hf)
     kz = fetch(KJV_URL, os.path.join(a.cache, 'eng-kjv_usfm.zip'))
     files.append(kz)
@@ -1619,7 +1789,8 @@ def main():
     if os.path.exists(parsed):
         pages = json.load(open(parsed, encoding='utf-8'))
     else:
-        pages = load_pages(os.path.join(a.cache, hf['name']), index, rng[0])
+        pages = load_pages(os.path.join(a.cache, hf['name']), index, rng[0]) if OCR == 'archive' \
+            else load_tesseract_pages(os.path.join(a.cache, hf['name']))
         with open(parsed, 'w', encoding='utf-8') as f:
             json.dump(pages, f, ensure_ascii=False)
     pageno = page_numbers(pages)
@@ -1642,7 +1813,7 @@ def main():
         books.append(b); metrics[cfg['book']] = m; review.extend(r)
     out = {'source': {'archive_id': ARCHIVE_ID, 'files': files,
                       'pages': f'{pageno[LEAF_FIRST]}-{pageno[LEAF_LAST]} (scan leaves {LEAF_FIRST}-{LEAF_LAST})',
-                      'work': "The Holy Bible according to the Authorized Version (A.D. 1611) ... Apocrypha, ed. Henry Wace, vol. 1 (London: John Murray, 1888)",
+                      'work': VOLUME2['work'] if a.volume == 2 else "The Holy Bible according to the Authorized Version (A.D. 1611) ... Apocrypha, ed. Henry Wace, vol. 1 (London: John Murray, 1888)",
                       'versification': 'King James Apocrypha, as printed (not converted)'},
            'books': books}
     with open(a.out, 'w', encoding='utf-8') as f:

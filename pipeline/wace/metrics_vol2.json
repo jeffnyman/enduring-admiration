@@ -1,0 +1,392 @@
+{
+ "SIR": {
+  "pages": [
+   1,
+   239
+  ],
+  "intro_pages": [
+   1,
+   36
+  ],
+  "notes_pages": [
+   37,
+   239
+  ],
+  "notes": 1865,
+  "additional_notes": 0,
+  "notes_with_lemma": 1147,
+  "kjv_verses": 1393,
+  "verses_covered": 1225,
+  "verse_coverage": 0.879,
+  "lemma_check": {
+   "exact": 624,
+   "fuzzy": 373,
+   "neighbour": 32,
+   "no-lemma": 680,
+   "not-found": 106
+  },
+  "lemma_keyed_rate": 0.878,
+  "verse_recovered": 28,
+  "verse_rekeyed": 30,
+  "verse_number_ocr_corrected": 2,
+  "out_of_range_numbers": 17,
+  "unplaced_paragraphs": 0,
+  "chapter_heading_mismatch": 11,
+  "notes_with_greek_marker": 79,
+  "notes_with_hebrew_marker": 195,
+  "notes_with_uncertain_word": 45,
+  "greek_marker_rate": 0.042,
+  "greek_spans_kept": 686,
+  "greek_spans_replaced": 92,
+  "hebrew_spans_replaced": 237,
+  "reference_numerals": {
+   "ok": 1008,
+   "auto_fixed": 39,
+   "still_bad": 323
+  },
+  "ocr_nondictionary_rate_english": 0.0516,
+  "tokens": {
+   "cap": 2192,
+   "eng": 100056,
+   "greek": 1025,
+   "junk": 5563,
+   "latin": 9604,
+   "marker": 944,
+   "punct": 456
+  },
+  "intro_repairs": {
+   "footnotes moved": 2,
+   "heading continuation moved": 2,
+   "hyphenated paragraphs joined": 4,
+   "paragraphs joined": 18,
+   "short lines joined": 9
+  },
+  "intro": {
+   "sections": 11,
+   "paragraphs": 154,
+   "footnotes": 45,
+   "words": 24804
+  },
+  "notes_words": 120004,
+  "layout": {
+   "head_lines": 475,
+   "kjv_lines": 6155,
+   "margin_lines": 267,
+   "toc_lines": 32,
+   "notes_from_leaf": 47
+  },
+  "chapter_headings": [
+   [
+    39,
+    "CHAPTER 1",
+    1,
+    null
+   ],
+   [
+    45,
+    "CHAPTER II",
+    2,
+    2
+   ],
+   [
+    47,
+    "CHAPTER IIL",
+    null,
+    3
+   ],
+   [
+    51,
+    "CHAPTER: 1V.",
+    null,
+    4
+   ],
+   [
+    54,
+    "CHAPTER V.",
+    5,
+    5
+   ],
+   [
+    57,
+    "CHAPTER VI.",
+    6,
+    6
+   ],
+   [
+    61,
+    "CHAPTER VIL",
+    null,
+    7
+   ],
+   [
+    65,
+    "CHAPTER VIII.",
+    8,
+    8
+   ],
+   [
+    67,
+    "CHAPTER IX.",
+    9,
+    9
+   ],
+   [
+    69,
+    "CHAPTER X.",
+    10,
+    10
+   ],
+   [
+    73,
+    "CHAPTER XI.",
+    11,
+    11
+   ],
+   [
+    77,
+    "CHAPTER XII.",
+    12,
+    12
+   ],
+   [
+    80,
+    "CHAPTER XIII.",
+    13,
+    13
+   ],
+   [
+    84,
+    "CHAPTER XIV.",
+    14,
+    14
+   ],
+   [
+    87,
+    "CHAPTER XV,",
+    15,
+    15
+   ],
+   [
+    90,
+    "CHAPTER XVi,",
+    16,
+    16
+   ],
+   [
+    95,
+    "CHAPTER XVII",
+    17,
+    17
+   ],
+   [
+    99,
+    "CHAPTER XVIII",
+    18,
+    18
+   ],
+   [
+    104,
+    "CHAPTER XIX.",
+    19,
+    19
+   ],
+   [
+    108,
+    "CHAPTER XX.",
+    20,
+    20
+   ],
+   [
+    111,
+    "CHAPTER XXI.",
+    21,
+    21
+   ],
+   [
+    116,
+    "CHAPTER XXII.",
+    22,
+    22
+   ],
+   [
+    120,
+    "CHAPTER XXiIl.",
+    23,
+    23
+   ],
+   [
+    125,
+    "CHAPTER XXIV.",
+    24,
+    24
+   ],
+   [
+    131,
+    "CHAPTER XXV.",
+    25,
+    25
+   ],
+   [
+    136,
+    "CHAPTER XXXVI.",
+    36,
+    26
+   ],
+   [
+    140,
+    "CHAPTER XXVIIL",
+    null,
+    27
+   ],
+   [
+    143,
+    "CHAPTER XXVIII.",
+    28,
+    28
+   ],
+   [
+    147,
+    "CHAPTER XXIX.",
+    29,
+    29
+   ],
+   [
+    151,
+    "CHAPTER XXX.",
+    30,
+    30
+   ],
+   [
+    154,
+    "CHAPTER XXXI.",
+    31,
+    31
+   ],
+   [
+    159,
+    "CHAPTER XXXII.",
+    32,
+    32
+   ],
+   [
+    163,
+    "CHAPTER XXXIIL",
+    null,
+    33
+   ],
+   [
+    168,
+    "CHAPTER XXXIV.",
+    34,
+    34
+   ],
+   [
+    172,
+    "CHAPTER XXXV,",
+    35,
+    35
+   ],
+   [
+    174,
+    "CHAPTER XXXVI.",
+    36,
+    36
+   ],
+   [
+    178,
+    "CHAPTER XXXVII.",
+    37,
+    37
+   ],
+   [
+    182,
+    "CHAPTER XXXVIII",
+    38,
+    38
+   ],
+   [
+    188,
+    "CHAPTER XXXIX.",
+    39,
+    39
+   ],
+   [
+    193,
+    "CHAPTER XI.",
+    11,
+    40
+   ],
+   [
+    197,
+    "CHAPTER XLI",
+    41,
+    41
+   ],
+   [
+    200,
+    "CHAPTER XLII",
+    42,
+    42
+   ],
+   [
+    205,
+    "CHAPTER XLIII.",
+    43,
+    43
+   ],
+   [
+    210,
+    "CHAPTER XLIV.",
+    44,
+    44
+   ],
+   [
+    214,
+    "CHAPTER XLV.",
+    45,
+    45
+   ],
+   [
+    219,
+    "CHAPTER XLVI.",
+    46,
+    46
+   ],
+   [
+    222,
+    "CHAPTER XI. VII",
+    11,
+    47
+   ],
+   [
+    225,
+    "CHAPTER XLVIIL",
+    null,
+    48
+   ],
+   [
+    228,
+    "CHAPTER XLIX.",
+    49,
+    49
+   ],
+   [
+    231,
+    "CHAPTER '1..",
+    1,
+    50
+   ],
+   [
+    236,
+    "CHAPTER LI.",
+    51,
+    51
+   ]
+  ],
+  "review_items": 903,
+  "intro_markers": {
+   "greek replaced": 17,
+   "hebrew replaced": 11
+  }
+ }
+}

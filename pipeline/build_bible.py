@@ -971,28 +971,40 @@ def load_commentaries(con, data, report):
     report["t_commentary"] = time.time() - t0
 
 
-WACE = HERE / "wace" / "wace_vol1.json"
+WACE_VOLUMES = (
+    ("vol1", "holybibleaccordi01waceuoft", "OCR of the University of Toronto scan, parsed by pipeline/curate_wace.py",
+     "hocr.leaves", "Text from the University of Toronto scan on archive.org by OCR, cleaned by this project's "
+     "pipeline; it may contain errors, and [Greek]/[Hebrew] mark words the scan didn't capture."),
+    ("vol2", "holybibleaccordi02waceuoft", "this project's OCR (Tesseract, English and Greek; pipeline/ocr_wace.py) "
+     "of the University of Toronto scan, parsed by pipeline/curate_wace.py",
+     "tess.leaves", "Text read from the University of Toronto scan on archive.org by this project's OCR "
+     "(pipeline/ocr_wace.py) and cleaned by its pipeline; it may contain errors, and [Greek]/[Hebrew] mark "
+     "words that couldn't be read."),
+)
 
 
 def wace_data(con):
-    """The committed Wace volume 1 notes (pipeline/curate_wace.py), recorded as a source."""
-    raw = WACE.read_bytes()
-    data = json.loads(raw)
-    con.execute("INSERT INTO source VALUES (?,?,?,?,?,?,?,?)", (
-        "wace-vol1", "Wace (ed.), The Holy Bible ... Apocrypha, vol. 1 (1888): OCR of the University of Toronto scan, "
-        "parsed by pipeline/curate_wace.py",
-        "https://archive.org/details/holybibleaccordi01waceuoft",
-        next(f["sha256"] for f in data["source"]["files"] if "hocr.leaves" in f["name"]), "Public Domain",
-        "Henry Wace (ed.), The Holy Bible according to the Authorized Version, with an Explanatory and Critical "
-        "Commentary: Apocrypha, vol. 1 (London: John Murray, 1888), public domain. Text from the University of "
-        "Toronto scan on archive.org by OCR, cleaned by this project's pipeline; it may contain errors, and "
-        "[Greek]/[Hebrew] mark words the scan didn't capture.",
-        hashlib.sha256(raw).hexdigest(), S.now()))
+    """The committed Wace notes (pipeline/curate_wace.py), both volumes, each recorded as a source
+    and corrected by hand from its corrections file."""
     from bibleingest import commentary as C
-    rows = [tuple(line.split("\t")[:4]) for line in (HERE / "wace" / "corrections_vol1.tsv").read_text(encoding="utf-8").splitlines()
-            if line.strip() and not line.startswith("#")]
-    con.execute("INSERT OR REPLACE INTO schema_meta VALUES ('wace_corrections', ?)", (str(C.apply_wace_corrections(data, rows)),))
-    return data
+    books, ncorr = [], 0
+    for vol, archive_id, how, hocr, note in WACE_VOLUMES:
+        raw = (HERE / "wace" / f"wace_{vol}.json").read_bytes()
+        data = json.loads(raw)
+        n = vol[-1]
+        con.execute("INSERT INTO source VALUES (?,?,?,?,?,?,?,?)", (
+            f"wace-{vol}", f"Wace (ed.), The Holy Bible ... Apocrypha, vol. {n} (1888): {how}",
+            f"https://archive.org/details/{archive_id}",
+            next(f["sha256"] for f in data["source"]["files"] if hocr in f["name"]), "Public Domain",
+            "Henry Wace (ed.), The Holy Bible according to the Authorized Version, with an Explanatory and Critical "
+            f"Commentary: Apocrypha, vol. {n} (London: John Murray, 1888), public domain. {note}",
+            hashlib.sha256(raw).hexdigest(), S.now()))
+        rows = [tuple(line.split("\t")[:4]) for line in (HERE / "wace" / f"corrections_{vol}.tsv").read_text(encoding="utf-8").splitlines()
+                if line.strip() and not line.startswith("#")]
+        ncorr += C.apply_wace_corrections(data, rows)
+        books += data["books"]
+    con.execute("INSERT OR REPLACE INTO schema_meta VALUES ('wace_corrections', ?)", (str(ncorr),))
+    return {"books": books}
 
 
 def fathers_allowlist():
@@ -1551,7 +1563,7 @@ def verify(con, report):
     say(f"- {cs}")
     per = dict(q("SELECT commentary_id, COUNT(*) FROM commentary_entry GROUP BY 1"))
     for cid, least in (("tyndale", 17000), ("uw", 90000), ("catena", 800), ("kd", 8500), ("henry", 5000),
-                       ("clarke", 20000), ("fathers", 21000), ("wace", 3700)):
+                       ("clarke", 20000), ("fathers", 21000), ("wace", 5500)):
         check(per.get(cid, 0) >= least, f"{cid}: {per.get(cid, 0)} entries (expected {least}+)")
     skipped = sum(v for k, v in cs.items() if "skipped" in k)
     check(skipped <= 0.005 * sum(per.values()), f"references outside Standard numbering: {skipped}")
@@ -1573,7 +1585,8 @@ def verify(con, report):
                               ("JHN", 1, 1, {"fathers", "catena", "henry", "clarke", "tyndale", "uw"}),
                               ("JON", 1, 17, {"tyndale", "uw", "kd", "henry", "clarke"}),
                               ("PSA", 23, 1, {"tyndale", "uw", "kd", "henry", "clarke", "fathers"}),
-                              ("SIR", 10, 9, {"fathers"}), ("WIS", 7, 26, {"fathers", "wace"}),
+                              ("SIR", 10, 9, {"fathers", "wace"}), ("SIR", 1, 1, {"wace"}), ("SIR", 36, 1, {"wace"}),
+                              ("WIS", 7, 26, {"fathers", "wace"}),
                               ("TOB", 5, 3, {"wace"}), ("JDT", 8, 1, {"wace"}), ("1ES", 3, 1, {"wace"}),
                               ("ESG", 13, 9, {"wace"}), ("2ES", 7, 60, {"wace"}), ("2ES", 7, 111, {"wace"})):
         cid = S.canon_verse_id(book, ch, v)
@@ -1588,14 +1601,18 @@ def verify(con, report):
     check(heb == [(2, 1)], f"Jonah 1:17 language notes link to WLC Jonah 2:1 (got {heb})")
     wace_books = dict(q("SELECT book_id, COUNT(*) FROM commentary_entry WHERE commentary_id = 'wace' GROUP BY 1"))
     check(all(wace_books.get(b, 0) >= n for b, n in (("1ES", 400), ("2ES", 400), ("TOB", 300), ("JDT", 900),
-                                                       ("ESG", 120), ("WIS", 1200))),
-          f"Wace volume 1 notes for each book: {wace_books}")
+                                                       ("ESG", 120), ("WIS", 1200), ("SIR", 1700))),
+          f"Wace notes for each book (volumes 1 and 2): {wace_books}")
     wskip = cs.get("wace: note without a usable verse (skipped)", 0)
     check(wskip <= 0.01 * sum(wace_books.values()), f"Wace notes whose verse couldn't be mapped: {wskip}")
     frag = q("""SELECT MIN(r.start_canon), MAX(r.end_canon) FROM commentary_ref r JOIN commentary_entry e ON e.id = r.entry_id
                 WHERE e.commentary_id = 'wace' AND e.title = 'On the missing fragment'""")[0]
     check(frag[0] and frag[0] >= S.canon_verse_id("2ES", 7, 36) and frag[1] <= S.canon_verse_id("2ES", 7, 105),
           f"Wace's notes on the 2 Esdras missing fragment sit on Standard 7:36-105 ({frag})")
+    pro = q("""SELECT COUNT(*), MIN(r.start_canon), MAX(r.end_canon) FROM commentary_ref r JOIN commentary_entry e
+               ON e.id = r.entry_id WHERE e.commentary_id = 'wace' AND e.title = 'On the Prologue'""")[0]
+    check(pro[0] >= 5 and pro[1] == pro[2] == S.canon_verse_id("SIR", 1, 1),
+          f"Wace's notes on Sirach's Prologue sit on Sirach 1:1 ({pro[0]} notes)")
     say(f"- (info) unfoldingWord notes marked as translation technique (hidden by default): "
         f"{q('SELECT COUNT(*) FROM commentary_entry WHERE minor = 1')[0][0]}")
 

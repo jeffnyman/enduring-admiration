@@ -74,12 +74,12 @@ COMMENTARIES = [
                      "Greek mostly lacks accents."),
     dict(id="wace", source_id="wace-vol1", title="The Apocrypha, with an Explanatory and Critical Commentary",
          short_title="Wace (Apocrypha)",
-         author="ed. Henry Wace; J. H. Lupton, J. M. Fuller, C. J. Ball, F. W. Farrar",
+         author="ed. Henry Wace; J. H. Lupton, J. M. Fuller, C. J. Ball, F. W. Farrar, A. Edersheim",
          written="1888 (the 'Speaker's Commentary')",
          tradition="Church of England scholarship of the 19th century",
          description="The one full commentary on the deuterocanonical books here: introductions and verse-by-verse "
                      "notes by Anglican scholars on the Greek, Latin and Hebrew versions, history and interpretation. "
-                     "So far 1 and 2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom (volume 1). It comments on the "
+                     "So far 1 and 2 Esdras, Tobit, Judith, the Rest of Esther and Wisdom (volume 1) and Sirach (volume 2). It comments on the "
                      "King James Apocrypha, so its quoted phrases are the KJV's. This text was made from scanned pages "
                      "by OCR and may contain errors; [Greek] and [Hebrew] mark words the scan didn't capture."),
     dict(id="kd", source_id="crosswire-kd", title="Biblical Commentary on the Old Testament", short_title="Keil & Delitzsch",
@@ -596,9 +596,10 @@ def apply_wace_corrections(data: dict, rows: list[tuple[str, str, str, str]]) ->
 
 
 def wace(data: dict, kjva: dict, stats) -> list[Entry]:
-    """Notes from pipeline/wace/wace_vol1.json (made by curate_wace.py), keyed in King James
-    Apocrypha numbering and mapped to Standard here. Notes on the 2 Esdras 'missing fragment'
-    (printed 7:36*-105*) are Standard 2 Esdras 7:36-105."""
+    """Notes from pipeline/wace/wace_vol1.json and wace_vol2.json (made by curate_wace.py), keyed
+    in King James Apocrypha numbering and mapped to Standard here. Notes on the 2 Esdras 'missing
+    fragment' (printed 7:36*-105*) are Standard 2 Esdras 7:36-105. Notes on Sirach's Prologue
+    (printed before 1:1, unnumbered) go with 1:1, as each book's introduction does."""
     from .books import canon_verse_id
     entries = []
 
@@ -631,6 +632,8 @@ def wace(data: dict, kjva: dict, stats) -> list[Entry]:
                     c1, v1, c2, v2 = n["fragment"]
                     sp = (canon_verse_id(book, c1, v1), canon_verse_id(book, c2, v2))
                     ref = (book, c1, v1, c2, v2)
+                elif n.get("prologue"):
+                    sp, ref = first, (book, 1, 1, 1, 1)
                 elif n.get("kjv") and n["kjv"][0]:
                     sp = span(book, n["kjv"])
                     c1, v1, c2, v2 = n["kjv"]
@@ -648,7 +651,8 @@ def wace(data: dict, kjva: dict, stats) -> list[Entry]:
                 body += "".join(f"<p>{_wace_para(t)}</p>" for t in paras)
                 if not text_of(body):
                     continue
-                title = n.get("title") if extra else ("On the missing fragment" if n.get("fragment") else None)
+                title = n.get("title") if extra else ("On the missing fragment" if n.get("fragment")
+                                                      else "On the Prologue" if n.get("prologue") else None)
                 entries.append(Entry("wace", "note", [ref], body, title=title, label=bk["contributor"],
                                      sort=len(entries), spans=[sp]))
     return entries

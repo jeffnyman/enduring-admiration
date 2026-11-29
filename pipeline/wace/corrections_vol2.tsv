@@ -1,0 +1,15 @@
+# Hand corrections to pipeline/wace/wace_vol2.json, each checked against the scanned page
+# (archive.org holybibleaccordi02waceuoft). Applied by the build (bibleingest/commentary.py);
+# the build fails if a "find" text no longer occurs exactly once, so a stale line can't hide.
+#
+# Columns: book, where (intro = the book's introduction, or a note id such as SIR-0006), find,
+# replace (may be empty), reason. Letters lost from the scan itself (not just misread) are
+# supplied in [square brackets], the usual editorial convention; [x?] marks a conjecture.
+SIR	intro	ΜΌΝΟ the Jewish sacred writings	AMONG the Jewish sacred writings	drop capital A with small capitals MONG, read as Greek (p. 1)
+SIR	intro	§ I.ti. Ecclesiasticus, the ‘‘ Wisdom 2	§ III. Ecclesiasticus, the “Wisdom” Writings of the Old Testament, and Jewish Hellenistic Literature.	heading misread and its last three lines run into the text (p. 9)
+SIR	intro	WRITINGS OF THE OLD TESTAMENT, AND JEWISH HELLENISTIC LITERA-TURE.: 		the rest of the § III heading, moved to the heading (p. 9)
+SIR	intro	Compares H the New Testa-ment and with (philo.	Comparison with the New Testament and with Philo.	small capitals misread (p. 12)
+SIR	intro	the “vetus Latina.	the “Vetus Latina.”	small capitals; closing quote lost (p. 26)
+SIR	intro	Other Ancient Versions.!	Other Ancient Versions.¹	footnote mark read as ! (p. 32)
+SIR	intro	Authority of Kecclesiasticus	Authority of Ecclesiasticus	small capitals misread (p. 33)
+SIR	intro	Language, Title, and Arrange-ment of	Language, Title, and Arrangement of	line-end hyphen kept when the heading lines were joined (p. 17)
